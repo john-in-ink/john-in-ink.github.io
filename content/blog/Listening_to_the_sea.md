@@ -5,7 +5,7 @@ layout: "post"
 type: "post"
 draft: false
 toc: false
-image: "images/Sea2.png"
+image: "images/Sea.png"
 ---
 
 Look what I found in Florence: Galileo’s middle finger. It points skyward toward the vast cosmos he was prosecuted for defending, forever flipping the middle finger at the dogma that tried to silence him. It’s one of the more unusual ways we try to preserve memory, capturing history in the most unexpected objects—much like the [test tube reputed to hold Thomas Edison’s last breath](https://www.thehenryford.org/collections/explore/artifact/225212?AssetId=THF129663) and jawbones of Baganda kings.
