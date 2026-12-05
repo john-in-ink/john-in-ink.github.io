@@ -5,7 +5,7 @@ layout: "post"
 type: "post"
 draft: false
 toc: false
-image: "images/Sea.png"
+image: "images/crab.JPG"
 ---
 
 {{< wave >}} In a quiet museum gallery, [Karl Gussow’s 1879 oil painting, Listening to the Sea](https://commons.wikimedia.org/wiki/File:Karl_Gussow_-_Listening_to_the_sea-.jpg), has drawn an unlikely crowd {{< /wave >}}
