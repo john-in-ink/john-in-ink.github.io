@@ -69,7 +69,6 @@ image: "images/Sea.png"
     {{< wave >}}<em style="color: #9ca3af;">(whispers)</em>{{< /wave >}} {{< wave >}}"The ocean is a taut string, plucked by the silver hand of the moon, its vibrations echoing as tides on a semidiurnal frequency."{{< /wave >}}
   </dd>
 
-</dl>
 
 
 
