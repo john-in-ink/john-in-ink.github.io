@@ -165,14 +165,21 @@ image: "images/Sea.png"
     {{< wave >}}"The data proves the world is drowning. The ocean—an immense library of deep time holding the planetary memory of past eras, a thermal regulator, a carbon sink, a giant lung for the Earth—has absorbed too much of our excess."{{< /wave >}}
   </dd>
 
+  <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;">
+    <strong>{{< wave >}}Blackbeard the Pirate{{< /wave >}}</strong><br>
+  </dt>
+
+  <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">
+   {{< wave >}}"Aye. Atlantis is no longer a legend—it’s our future."{{< /wave >}} </dd>
+
+
+
+
 </dl>
 
 
 
 
-
-  <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>The Oceanographer</strong><br><em style="color: #9ca3af; font-size: 0.9em;">(obsessed with the works of Walter Munk)</em></dt>
-  <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;">"The data proves the world is drowning. The ocean—an immense library of deep time holding the planetary memory of past eras, a thermal regulator, a carbon sink, a giant lung for the Earth—has absorbed too much of our excess."</dd>
 
   <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;"><strong>Blackbeard the Pirate</strong></dt>
   <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">"Aye. Atlantis is no longer a legend—it’s our future."</dd>
