@@ -80,51 +80,101 @@ In a quiet museum gallery, [Karl Gussow’s 1879 oil painting, Listening to the 
    <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>The Maestro</strong></dt>
   <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(walks calmly to a grand piano in the corner of the gallery and begins playing Edward MacDowell’s "To the Sea")</em> </dd>
 
+<div style="max-width: 720px; margin: 2.5rem auto; -webkit-mask-image: linear-gradient(to bottom, black 50%, transparent 100%); mask-image: linear-gradient(to bottom, black 50%, transparent 100%);">
+  <svg viewBox="0 0 720 210" xmlns="http://w3.org" style="width: 100%; height: auto; display: block; color: #e5e7eb;">
+    <!-- Title & Tempo -->
+    <text x="360" y="24" text-anchor="middle" fill="currentColor" font-family="Georgia, serif" font-size="18" font-weight="bold">Morceau in D♭ Major — "To the Sea"</text>
+    <text x="695" y="42" text-anchor="end" fill="#9ca3af" font-family="Georgia, serif" font-size="12" font-style="italic">Edward MacDowell, Op. 55 No. 1</text>
+    <text x="55" y="54" fill="currentColor" font-family="Georgia, serif" font-size="12" font-weight="bold">With dignity and breadth</text>
 
-<link rel="stylesheet" href="https://jsdelivr.net">
-<script src="https://jsdelivr.net"></script>
+    <!-- System Brace & Left Barline -->
+    <line x1="45" y1="68" x2="45" y2="178" stroke="currentColor" stroke-width="2"/>
+    <path d="M 42 68 Q 30 95 40 123 Q 30 150 42 178" fill="none" stroke="currentColor" stroke-width="2"/>
 
-<div style="max-width: 720px; margin: 2.5rem auto;">
-  <!-- Sheet music rendered in off-white, fading smoothly into the second system -->
-  <div id="macdowell-start" style="-webkit-mask-image: linear-gradient(to bottom, black 48%, transparent 100%); mask-image: linear-gradient(to bottom, black 48%, transparent 100%);"></div>
+    <!-- Treble Staff Lines -->
+    <g stroke="currentColor" stroke-width="1" opacity="0.75">
+      <line x1="45" y1="68" x2="695" y2="68"/><line x1="45" y1="76" x2="695" y2="76"/>
+      <line x1="45" y1="84" x2="695" y2="84"/><line x1="45" y1="92" x2="695" y2="92"/>
+      <line x1="45" y1="100" x2="695" y2="100"/>
+    </g>
 
-  <!-- Dark-mode playable Grand Piano audio bar -->
-  <div id="macdowell-audio" style="margin-top: 0.75rem; filter: invert(0.88) hue-rotate(180deg); opacity: 0.85;"></div>
+    <!-- Bass Staff Lines -->
+    <g stroke="currentColor" stroke-width="1" opacity="0.75">
+      <line x1="45" y1="146" x2="695" y2="146"/><line x1="45" y1="154" x2="695" y2="154"/>
+      <line x1="45" y1="162" x2="695" y2="162"/><line x1="45" y1="170" x2="695" y2="170"/>
+      <line x1="45" y1="178" x2="695" y2="178"/>
+    </g>
+
+    <!-- Clefs, Key Signature (5 flats), Time Signature (4/4) -->
+    <text x="52" y="98" fill="currentColor" font-family="serif" font-size="38">𝄞</text>
+    <text x="52" y="174" fill="currentColor" font-family="serif" font-size="32">𝄢</text>
+    <text x="82" y="86" fill="currentColor" font-family="serif" font-size="14">♭♭♭♭♭</text>
+    <text x="82" y="164" fill="currentColor" font-family="serif" font-size="14">♭♭♭♭♭</text>
+    <text x="128" y="83" fill="currentColor" font-family="Georgia, serif" font-size="15" font-weight="bold">4</text>
+    <text x="128" y="98" fill="currentColor" font-family="Georgia, serif" font-size="15" font-weight="bold">4</text>
+    <text x="128" y="161" fill="currentColor" font-family="Georgia, serif" font-size="15" font-weight="bold">4</text>
+    <text x="128" y="176" fill="currentColor" font-family="Georgia, serif" font-size="15" font-weight="bold">4</text>
+
+    <!-- Dynamic Marking -->
+    <text x="148" y="126" fill="currentColor" font-family="Georgia, serif" font-size="15" font-style="italic" font-weight="bold">ff</text>
+
+    <!-- Measure Bars -->
+    <line x1="340" y1="68" x2="340" y2="178" stroke="currentColor" stroke-width="1.2"/>
+    <line x1="530" y1="68" x2="530" y2="178" stroke="currentColor" stroke-width="1.2"/>
+    <line x1="695" y1="68" x2="695" y2="178" stroke="currentColor" stroke-width="1.5"/>
+
+    <!-- Opening Chords (Measure 1-3) -->
+    <g fill="currentColor" stroke="currentColor" stroke-width="1.3">
+      <!-- Beat 1 -->
+      <ellipse cx="165" cy="72" rx="4.5" ry="3.2"/><ellipse cx="165" cy="80" rx="4.5" ry="3.2"/><ellipse cx="165" cy="88" rx="4.5" ry="3.2"/>
+      <line x1="160.5" y1="72" x2="160.5" y2="112"/>
+      <ellipse cx="165" cy="154" rx="4.5" ry="3.2"/><ellipse cx="165" cy="170" rx="4.5" ry="3.2"/>
+      <line x1="160.5" y1="154" x2="160.5" y2="192"/>
+      <!-- Beat 2 -->
+      <ellipse cx="215" cy="76" rx="4.5" ry="3.2"/><ellipse cx="215" cy="84" rx="4.5" ry="3.2"/><ellipse cx="215" cy="92" rx="4.5" ry="3.2"/>
+      <line x1="210.5" y1="76" x2="210.5" y2="115"/>
+      <ellipse cx="215" cy="158" rx="4.5" ry="3.2"/><ellipse cx="215" cy="174" rx="4.5" ry="3.2"/>
+      <line x1="210.5" y1="158" x2="210.5" y2="195"/>
+      <!-- Beat 3 -->
+      <ellipse cx="265" cy="80" rx="4.5" ry="3.2"/><ellipse cx="265" cy="88" rx="4.5" ry="3.2"/><ellipse cx="265" cy="96" rx="4.5" ry="3.2"/>
+      <line x1="260.5" y1="80" x2="260.5" y2="118"/>
+      <ellipse cx="265" cy="162" rx="4.5" ry="3.2"/><ellipse cx="265" cy="178" rx="4.5" ry="3.2"/>
+      <line x1="260.5" y1="162" x2="260.5" y2="198"/>
+      <!-- Beat 4 -->
+      <ellipse cx="305" cy="84" rx="4.5" ry="3.2"/><ellipse cx="305" cy="92" rx="4.5" ry="3.2"/>
+      <line x1="300.5" y1="84" x2="300.5" y2="120"/>
+      <ellipse cx="305" cy="166" rx="4.5" ry="3.2"/>
+      <line x1="300.5" y1="166" x2="300.5" y2="198"/>
+
+      <!-- Measure 2 Chords -->
+      <ellipse cx="365" cy="88" rx="4.5" ry="3.2"/><ellipse cx="365" cy="96" rx="4.5" ry="3.2"/>
+      <line x1="360.5" y1="88" x2="360.5" y2="122"/>
+      <ellipse cx="365" cy="162" rx="4.5" ry="3.2"/><ellipse cx="365" cy="178" rx="4.5" ry="3.2"/>
+      <line x1="360.5" y1="162" x2="360.5" y2="196"/>
+
+      <ellipse cx="425" cy="84" rx="4.5" ry="3.2"/><ellipse cx="425" cy="92" rx="4.5" ry="3.2"/>
+      <line x1="420.5" y1="84" x2="420.5" y2="118"/>
+      <ellipse cx="425" cy="158" rx="4.5" ry="3.2"/>
+      <line x1="420.5" y1="158" x2="420.5" y2="192"/>
+
+      <ellipse cx="480" cy="80" rx="4.5" ry="3.2"/><ellipse cx="480" cy="88" rx="4.5" ry="3.2"/>
+      <line x1="475.5" y1="80" x2="475.5" y2="115"/>
+      <ellipse cx="480" cy="154" rx="4.5" ry="3.2"/>
+      <line x1="475.5" y1="154" x2="475.5" y2="188"/>
+
+      <!-- Measure 3 Chords -->
+      <ellipse cx="555" cy="76" rx="4.5" ry="3.2"/><ellipse cx="555" cy="84" rx="4.5" ry="3.2"/><ellipse cx="555" cy="92" rx="4.5" ry="3.2"/>
+      <line x1="550.5" y1="76" x2="550.5" y2="112"/>
+      <ellipse cx="555" cy="150" rx="4.5" ry="3.2"/><ellipse cx="555" cy="166" rx="4.5" ry="3.2"/>
+      <line x1="550.5" y1="150" x2="550.5" y2="188"/>
+
+      <ellipse cx="625" cy="84" rx="4.5" ry="3.2"/><ellipse cx="625" cy="92" rx="4.5" ry="3.2"/>
+      <line x1="620.5" y1="84" x2="620.5" y2="118"/>
+      <ellipse cx="625" cy="162" rx="4.5" ry="3.2"/><ellipse cx="625" cy="178" rx="4.5" ry="3.2"/>
+      <line x1="620.5" y1="162" x2="620.5" y2="196"/>
+    </g>
+  </svg>
 </div>
 
-<script>
-  document.addEventListener("DOMContentLoaded", function () {
-    const firstSystemABC = `
-X:1
-T:Morceau in Db Major — "To the Sea"
-C:Edward MacDowell, Op. 55 No. 1
-M:4/4
-L:1/8
-Q:"With dignity and breadth" 1/4=56
-K:Db
-%%staves {RH LH}
-V:RH clef=treble
-!ff! [F2A2d2f2] [F3/2A3/2d3/2f3/2][EAce] [D2F2B2d2] [C2E2A2c2] | [B,3D3G3B3] (C/D/E/F/) [=B,2D2G2=B2] [C2E2A2c2] | [D2F2A2d2] [D3/2F3/2A3/2d3/2][CF=Ac] [B,2D2G2B2] [B,2D2F2B2] |
-[E2G2B2e2] [E3/2G3/2B3/2e3/2][DFAd] [C2E2A2c2] [B,2D2G2B2] | [A,3C3F3A3] (B,/C/D/E/) [A,2C2F2A2] [G,2B,2E2G2] | [F,2A,2D2F2] [G,2B,2E2G2] [A,4C4F4A4] |
-V:LH clef=bass
-!ff! [D,,2A,,2D,2] [D,,3/2A,,3/2D,3/2][E,,A,,E,] [F,,2B,,2F,2] [A,,2E,2A,2] | [G,,3D,3G,3] z [G,,,2G,,2] [A,,,2A,,2] | [B,,,2F,,2B,,2] [B,,,3/2F,,3/2B,,3/2][F,,,F,,] [G,,,2D,2G,,2] [B,,,2F,,2B,,2] |
-[E,,2B,,2E,2] [E,,3/2B,,3/2E,3/2][F,,B,,F,] [A,,2E,2A,2] [G,,2D,2G,2] | [F,,3C,3F,3] z [F,,,2F,,2] [G,,,2G,,2] | [A,,,2D,,2A,,2] [G,,,2E,,2G,,2] [F,,,4C,,4F,,4] |
-`;
-
-    const visualObj = ABCJS.renderAbc("macdowell-start", firstSystemABC, {
-      responsive: "resize",
-      foregroundColor: "#e5e7eb"
-    })[0];
-
-    if (ABCJS.synth.supportsAudio()) {
-      const synthControl = new ABCJS.synth.SynthController();
-      synthControl.load("#macdowell-audio", null, {
-        displayPlay: true,
-        displayProgress: true,
-        displayClock: true
-      });
-      synthControl.setTune(visualObj, false, { program: 0 });
-    }
-  });
 </script>
 
