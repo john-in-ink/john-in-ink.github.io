@@ -1,4 +1,4 @@
-<span class="wave-text">{{ .Inner }}</span>
+<span class="wave-text">{{ .Inner | markdownify }}</span>
 
 <style>
   .wave-text span {
@@ -20,11 +20,27 @@
 <script>
   document.querySelectorAll('.wave-text:not([data-waved])').forEach(el => {
     el.setAttribute('data-waved', 'true');
-    const text = el.textContent;
-    el.innerHTML = [...text].map((char, i) => 
-      char === ' ' 
-        ? ' ' 
-        : `<span style="--i:${i}">${char}</span>`
-    ).join('');
+    let index = 0;
+
+    function wrapTextNodes(node) {
+      if (node.nodeType === Node.TEXT_NODE) {
+        const fragment = document.createDocumentFragment();
+        [...node.textContent].forEach(char => {
+          if (char === ' ') {
+            fragment.appendChild(document.createTextNode(' '));
+          } else {
+            const span = document.createElement('span');
+            span.style.setProperty('--i', index++);
+            span.textContent = char;
+            fragment.appendChild(span);
+          }
+        });
+        node.replaceWith(fragment);
+      } else {
+        [...node.childNodes].forEach(wrapTextNodes);
+      }
+    }
+
+    wrapTextNodes(el);
   });
 </script>
