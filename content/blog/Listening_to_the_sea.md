@@ -95,7 +95,7 @@ image: "images/Sea.png"
   </dt>
 
   <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">
-   {{< wave >}}"Sea's empty, but the market's full—gotta pay the diesel somehow."</dd>
+   {{< wave >}}"Sea's empty, but the market's full—gotta pay the diesel somehow."{{< /wave >}} </dd>
 
 </dl>
 
