@@ -67,14 +67,12 @@ image: "images/Sea.png"
     {{< wave >}}<em style="color: #9ca3af;">(whispers)</em>{{< /wave >}} {{< wave >}}"The ocean is a taut string, plucked by the silver hand of the moon, its vibrations echoing as tides on a semidiurnal frequency."{{< /wave >}}
   </dd>
 
- <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;">
-    <strong>{{< wave >}}The Tycoon{{< /wave >}}</strong><br>
+ <dt class="ocean-wave-bg" style="padding: 1.25rem 1rem; color: #f3f4f6; margin: 0; text-align: left;">
+    <strong>{{< wave >}}The Tycoon{{< /wave >}}</strong>
   </dt>
 
-  <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">
+  <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;">
     <em style="color: #9ca3af;">(scoffs)</em> "You tally abstractions while I monetize the abyss. Incidentally, this painting is for sale—pure capital for my portfolio, much like the trillion-dollar potential of deep-sea mining waiting to be unlocked."</dd>
-
-
 
 </dl>
 
