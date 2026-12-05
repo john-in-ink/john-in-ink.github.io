@@ -56,12 +56,12 @@ image: "images/Sea.png"
   <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">{{< wave >}}"Not physics! The waters rise and fall solely by my command—and that of my kin: Roman Luna, Japanese Tsukuyomi, Egyptian Khonsu, and Greek Selene.{{< /wave >}}"</dd>
 
 
- <dt class="ocean-wave-bg" style="padding: 1.25rem 1rem; color: #f3f4f6; margin: 0; text-align: left;">
+   <dt class="ocean-wave-bg" style="padding: 1.25rem 1rem; color: #f3f4f6; margin: 0; text-align: left;">
     <strong>{{< wave >}}The Maestro{{< /wave >}}</strong><br>
   </dt>
 
   <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;">
-    "{{< wave >}}<em style="color: #9ca3af;">(whispers)</em> "The ocean is a taut string, plucked by the silver hand of the moon, its vibrations echoing as tides on a semidiurnal frequency."
+    {{< wave >}}<em style="color: #9ca3af;">(whispers)</em>{{< /wave >}} {{< wave >}}"The ocean is a taut string, plucked by the silver hand of the moon, its vibrations echoing as tides on a semidiurnal frequency."{{< /wave >}}
   </dd>
 
 
