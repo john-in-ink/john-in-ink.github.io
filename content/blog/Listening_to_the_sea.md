@@ -148,7 +148,13 @@ image: "images/Sea.png"
   <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;"> {{< wave >}}"And who funds your descent? Who pays for the data collection?"{{< /wave >}}
   </dd>    
 
+<dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;">
+    <strong>{{< wave >}}All{{< /wave >}}</strong><br>
+  </dt>
 
+  <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">
+    <em style="color: #9ca3af;">{{< wave >}}(turning on the Tycoon){{< /wave >}}</em>
+   {{< wave >}}"Borders and data don’t matter when you’re suspended in the crushing, dark abyss."{{< /wave >}} </dd>
 
 
 </dl>
@@ -156,8 +162,6 @@ image: "images/Sea.png"
 
 
 
-  <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>The Tycoon</strong></dt>
-  <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;">"And who funds your descent? Who pays for the data collection?"</dd>
 
   <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;"><strong>All</strong></dt>
   <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(turning on the Tycoon)</em> "Shhh!"</dd>
