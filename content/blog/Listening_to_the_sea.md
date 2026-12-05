@@ -52,7 +52,7 @@ image: "images/Sea.png"
 
   <dt class="ocean-wave-bg" style="padding: 1.25rem 1rem; color: #f3f4f6; margin: 0; text-align: left;">
     <strong>The Oceanographer</strong><br>
-    <em style="color: #93c5fd; font-size: 0.9em;">(obsessed with the works of Walter Munk)</em>
+    <em style="color: #9ca3af; font-size: 0.9em;">(obsessed with the works of Walter Munk)</em>
   </dt>
 
   <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;">
