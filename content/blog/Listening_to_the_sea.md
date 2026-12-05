@@ -31,13 +31,6 @@ image: "images/Sea.png"
   }
 </style>
 
-
-
-
-
-
-
-
 <dl style="display: grid; grid-template-columns: 200px 1fr; gap: 0; align-items: stretch; margin: 2rem 0; border: none;">
 
   <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;">
@@ -59,16 +52,8 @@ image: "images/Sea.png"
     "{{< wave >}}—a massive, dynamic fluid governed by physical laws, from Ekman spirals to Sverdrup balance. And entirely indifferent to the poetic whims of Lord Byron.{{< /wave >}}"
   </dd>
 
-
-
-
-  
-
-  <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>The Oceanographer</strong><br><em style="color: #9ca3af; font-size: 0.9em;">(obsessed with the works of Walter Munk)</em></dt>
-  <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;">"—a massive, dynamic fluid governed by physical laws, from Ekman spirals to Sverdrup balance. And entirely indifferent to the poetic whims of Lord Byron."</dd>
-
-  <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;"><strong>Máni, the Norse Moon God</strong></dt>
-  <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">"Not physics! The waters rise and fall solely by my command—and that of my kin: Roman Luna, Japanese Tsukuyomi, Egyptian Khonsu, and Greek Selene."</dd>
+  <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;"><strong>{{< wave >}}Máni, the Norse Moon God{{< /wave >}}</strong></dt>
+  <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">{{< wave >}}"Not physics! The waters rise and fall solely by my command—and that of my kin: Roman Luna, Japanese Tsukuyomi, Egyptian Khonsu, and Greek Selene.{{< /wave >}}"</dd>
 
   <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>The Maestro</strong></dt>
   <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(whispers)</em> "The ocean is a taut string, plucked by the silver hand of the moon, its vibrations echoing as tides on a semidiurnal frequency."</dd>
