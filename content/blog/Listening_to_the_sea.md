@@ -116,13 +116,24 @@ image: "images/Sea.png"
 <dd class="ocean-wave-bg" style="grid-column: 1 / -1; margin: 0; padding: 1rem; text-align: center; color: #e5e7eb;"> {{< wave >}}(An awkward silence falls over the gallery){{< /wave >}}
   </dd>  
 
+
+ <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;">
+    <strong>{{< wave >}}The Populist{{< /wave >}}</strong><br>
+    <em style="color: #9ca3af; font-size: 0.9em;">{{< wave >}}(wearing a 'Make Oceans Great Again' shirt){{< /wave >}}</em>
+  </dt>
+
+  <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">
+    {{< wave >}}<em style="color: #9ca3af;">(offers an unsolicited view)</em>{{< /wave >}}
+    "{{< wave >}}"Who is to blame for this mess? The lawless void of the open waters, where jurisdictional vacuums allow the destruction of our world without consequence! These oceans must no longer divide us—they must become our sovereign borders and reservoirs of hidden wealth, fueling our nation and placing power right where it belongs: in my hands!"{{< /wave >}}"
+  </dd>
+
+
+
+
 </dl>
 
 
 
-  <dd style="grid-column: 1 / -1; margin: 0; padding: 1rem; text-align: center; color: #9ca3af; background-color: transparent;">
-    <em>(An awkward silence falls over the gallery.)</em>
-  </dd>
 
   <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;"><strong>The Populist</strong><br><em style="color: #9ca3af; font-size: 0.9em;">(wearing a 'Make Oceans Great Again' shirt)</em></dt>
   <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(offers an unsolicited view)</em> "Who is to blame for this mess? The lawless void of the open waters, where jurisdictional vacuums allow the destruction of our world without consequence! These oceans must no longer divide us—they must become our sovereign borders and reservoirs of hidden wealth, fueling our nation and placing power right where it belongs: in my hands!"</dd>
