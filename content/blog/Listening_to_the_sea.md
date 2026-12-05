@@ -81,14 +81,18 @@ image: "images/Sea.png"
   <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">
     {{< wave >}}<em style="color: #9ca3af;">(snaps back)</em>{{< /wave >}} {{< wave >}}"You reduce a planetary lifeline to a balance sheet, blind to the reality that liquidating the abyss ensures our own extinction!"{{< /wave >}}
   </dd>
-    
+
+<dt class="ocean-wave-bg" style="padding: 1.25rem 1rem; color: #f3f4f6; margin: 0; text-align: left;">
+    <strong>{{< wave >}}The Romantic{{< /wave >}}</strong><br>
+    <em style="color: #9ca3af; font-size: 0.9em;">{{< wave >}}(possessed by the ghost of Lord Byron){{< /wave >}}</em>
+  </dt>
+
+  <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;"> {{< wave >}}<em style="color: #9ca3af;">(reclaiming the moment)</em>{{< /wave >}} {{< wave >}}"Map the depths and monetize the peril if you must, but you cannot cage the sublime. The sea remains an untamable monument to freedom."{{< /wave >}}
+  </dd>    
 
 </dl>
 
 
-
-  <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>Greta’s Disciple</strong></dt>
-  <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(snaps back)</em> "You reduce a planetary lifeline to a balance sheet, blind to the reality that liquidating the abyss ensures our own extinction!"</dd>
 
   <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;"><strong>The Romantic</strong><br><em style="color: #9ca3af; font-size: 0.9em;">(possessed by the ghost of Lord Byron)</em></dt>
   <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(reclaiming the moment)</em> "Map the depths and monetize the peril if you must, but you cannot cage the sublime. The sea remains an untamable monument to freedom."</dd>
