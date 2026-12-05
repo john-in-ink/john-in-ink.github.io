@@ -21,7 +21,7 @@ image: "images/crab.JPG"
 <!-- Negative margin slider instantly removes the ghost line above the canvas animation -->
 <div style="margin-top: -3.5rem;"></div>
 
-![Listening to the Sea](/images/Sea.png)
+![Listening to the Sea](/images/Sea2.png)
 
 
 {{< wave >}} In a quiet museum gallery, [Karl Gussow’s 1879 oil painting, Listening to the Sea](https://commons.wikimedia.org/wiki/File:Karl_Gussow_-_Listening_to_the_sea-.jpg), has drawn an unlikely crowd {{< /wave >}}
