@@ -67,16 +67,19 @@ image: "images/Sea.png"
     {{< wave >}}<em style="color: #9ca3af;">(whispers)</em>{{< /wave >}} {{< wave >}}"The ocean is a taut string, plucked by the silver hand of the moon, its vibrations echoing as tides on a semidiurnal frequency."{{< /wave >}}
   </dd>
 
+ <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;">
+    <strong>{{< wave >}}The Tycoon{{< /wave >}}</strong><br>
+  </dt>
+
+  <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">
+    <em style="color: #9ca3af;">(scoffs)</em> "You tally abstractions while I monetize the abyss. Incidentally, this painting is for sale—pure capital for my portfolio, much like the trillion-dollar potential of deep-sea mining waiting to be unlocked."</dd>
+
+
+
 </dl>
 
 
 
-
-
-
-
-  <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>The Maestro</strong></dt>
-  <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(whispers)</em> "The ocean is a taut string, plucked by the silver hand of the moon, its vibrations echoing as tides on a semidiurnal frequency."</dd>
 
   <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;"><strong>The Tycoon</strong></dt>
   <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(scoffs)</em> "You tally abstractions while I monetize the abyss. Incidentally, this painting is for sale—pure capital for my portfolio, much like the trillion-dollar potential of deep-sea mining waiting to be unlocked."</dd>
