@@ -184,18 +184,18 @@ image: "images/Sea.png"
   <dd style="grid-column: 1 / -1; background-color: transparent; color: #e5e7eb; text-align: centre;">
    {{< wave >}}<em>(Everyone speaks at once: The Tycoon frantically calculates the devaluation of coastal real estate, while Máni, the Norse Moon God threatens to invoke Poseidon to create a wrathful storm over the Atlantic.)</em>{{< /wave >}} </dd>
 
+<dt class="ocean-wave-bg" style="padding: 1.25rem 1rem; color: #f3f4f6; margin: 0; text-align: left;">
+    <strong>{{< wave >}}Random Child{{< /wave >}}</strong><br>
+  </dt>
+
+  <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;"> 
+    {{< wave >}}<em style="color: #9ca3af;">(shouts at the top of his lungs)</em> "Look! <a href="https://online-sammlung.hamburger-kunsthalle.de/de/objekt/HK-1051/das-eismeer" target="_blank" rel="noopener">Caspar’s 1824 painting, <em>The Sea of Ice</em></a>!"{{< /wave >}}
+  </dd> 
+
 
 </dl>
 
 
-
-
-
- 
-
-  <dd style="grid-column: 1 / -1; margin: 0; padding: 1rem; text-align: center; color: #9ca3af; background-color: transparent;">
-    <em>(Everyone speaks at once: The Tycoon frantically calculates the devaluation of coastal real estate, while Máni, the Norse Moon God threatens to invoke Poseidon to create a wrathful storm over the Atlantic.)</em>
-  </dd>
 
   <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;"><strong>Random Child</strong></dt>
   <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(shouts at the top of his lungs)</em> "Look! <a href="https://online-sammlung.hamburger-kunsthalle.de/de/objekt/HK-1051/das-eismeer" target="_blank" rel="noopener">Caspar’s 1824 painting, <em>The Sea of Ice</em></a>!"</dd>
