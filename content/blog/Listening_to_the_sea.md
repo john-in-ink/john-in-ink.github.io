@@ -80,8 +80,8 @@ In a quiet museum gallery, [Karl Gussow’s 1879 oil painting, Listening to the 
    <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>The Maestro</strong></dt>
   <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(walks calmly to a grand piano in the corner of the gallery and begins playing Edward MacDowell’s "To the Sea")</em> </dd>
 
-<div style="max-width: 720px; margin: 2.5rem auto;">
-<svg viewBox="0 0 720 260" xmlns="http://w3.org" style="width: 100%; height: auto; display: block;">
+<div style="width: 100% !important; max-width: 100% !important; margin: 2.5rem 0;">
+<svg width="100%" viewBox="0 0 720 260" xmlns="http://w3.org" style="width: 100% !important; max-width: 100% !important; height: auto !important; display: block;">
   <defs>
     <linearGradient id="scoreFade" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="white" stop-opacity="1"/>
@@ -96,7 +96,6 @@ In a quiet museum gallery, [Karl Gussow’s 1879 oil painting, Listening to the 
     <text x="360" y="22" text-anchor="middle" fill="currentColor" font-family="Georgia, serif" font-size="17" font-weight="bold">Morceau in D♭ Major — "To the Sea"</text>
     <text x="695" y="38" text-anchor="end" fill="#9ca3af" font-family="Georgia, serif" font-size="11" font-style="italic">Edward MacDowell, Op. 55 No. 1</text>
     <text x="48" y="48" fill="currentColor" font-family="Georgia, serif" font-size="11.5" font-weight="bold">With dignity and breadth</text>
-    <!-- SYSTEM 1 -->
     <line x1="45" y1="60" x2="45" y2="152" stroke="currentColor" stroke-width="1.8"/>
     <path d="M 42 60 Q 31 83 40 106 Q 31 129 42 152" fill="none" stroke="currentColor" stroke-width="1.8"/>
     <g stroke="currentColor" stroke-width="0.9" opacity="0.7">
@@ -117,7 +116,6 @@ In a quiet museum gallery, [Karl Gussow’s 1879 oil painting, Listening to the 
     <line x1="520" y1="60" x2="520" y2="152" stroke="currentColor" stroke-width="1"/>
     <line x1="695" y1="60" x2="695" y2="152" stroke="currentColor" stroke-width="1.2"/>
     <g fill="currentColor" stroke="currentColor" stroke-width="1.2">
-      <!-- M1 -->
       <ellipse cx="152" cy="63.5" rx="4" ry="2.8"/><ellipse cx="152" cy="70.5" rx="4" ry="2.8"/><ellipse cx="152" cy="77.5" rx="4" ry="2.8"/><line x1="148" y1="63.5" x2="148" y2="98"/>
       <ellipse cx="152" cy="131" rx="4" ry="2.8"/><ellipse cx="152" cy="145" rx="4" ry="2.8"/><line x1="148" y1="131" x2="148" y2="164"/>
       <ellipse cx="202" cy="67" rx="4" ry="2.8"/><ellipse cx="202" cy="74" rx="4" ry="2.8"/><ellipse cx="202" cy="81" rx="4" ry="2.8"/><line x1="198" y1="67" x2="198" y2="101"/>
@@ -126,20 +124,17 @@ In a quiet museum gallery, [Karl Gussow’s 1879 oil painting, Listening to the 
       <ellipse cx="252" cy="138" rx="4" ry="2.8"/><ellipse cx="252" cy="152" rx="4" ry="2.8"/><line x1="248" y1="138" x2="248" y2="170"/>
       <ellipse cx="296" cy="74" rx="4" ry="2.8"/><ellipse cx="296" cy="81" rx="4" ry="2.8"/><line x1="292" y1="74" x2="292" y2="106"/>
       <ellipse cx="296" cy="141.5" rx="4" ry="2.8"/><line x1="292" y1="141.5" x2="292" y2="170"/>
-      <!-- M2 -->
       <ellipse cx="358" cy="77.5" rx="4" ry="2.8"/><ellipse cx="358" cy="84.5" rx="4" ry="2.8"/><line x1="354" y1="77.5" x2="354" y2="108"/>
       <ellipse cx="358" cy="138" rx="4" ry="2.8"/><ellipse cx="358" cy="152" rx="4" ry="2.8"/><line x1="354" y1="138" x2="354" y2="168"/>
       <ellipse cx="415" cy="74" rx="4" ry="2.8"/><ellipse cx="415" cy="81" rx="4" ry="2.8"/><line x1="411" y1="74" x2="411" y2="105"/>
       <ellipse cx="415" cy="134.5" rx="4" ry="2.8"/><line x1="411" y1="134.5" x2="411" y2="165"/>
       <ellipse cx="470" cy="70.5" rx="4" ry="2.8"/><ellipse cx="470" cy="77.5" rx="4" ry="2.8"/><line x1="466" y1="70.5" x2="466" y2="102"/>
       <ellipse cx="470" cy="131" rx="4" ry="2.8"/><line x1="466" y1="131" x2="466" y2="162"/>
-      <!-- M3 -->
       <ellipse cx="545" cy="67" rx="4" ry="2.8"/><ellipse cx="545" cy="74" rx="4" ry="2.8"/><ellipse cx="545" cy="81" rx="4" ry="2.8"/><line x1="541" y1="67" x2="541" y2="100"/>
       <ellipse cx="545" cy="127.5" rx="4" ry="2.8"/><ellipse cx="545" cy="141.5" rx="4" ry="2.8"/><line x1="541" y1="127.5" x2="541" y2="160"/>
       <ellipse cx="620" cy="74" rx="4" ry="2.8"/><ellipse cx="620" cy="81" rx="4" ry="2.8"/><line x1="616" y1="74" x2="616" y2="105"/>
       <ellipse cx="620" cy="138" rx="4" ry="2.8"/><ellipse cx="620" cy="152" rx="4" ry="2.8"/><line x1="616" y1="138" x2="616" y2="168"/>
     </g>
-    <!-- SYSTEM 2 (Fading out) -->
     <line x1="45" y1="178" x2="45" y2="256" stroke="currentColor" stroke-width="1.8"/>
     <path d="M 42 178 Q 31 198 40 217 Q 31 236 42 256" fill="none" stroke="currentColor" stroke-width="1.8"/>
     <g stroke="currentColor" stroke-width="0.9" opacity="0.7">
@@ -163,5 +158,6 @@ In a quiet museum gallery, [Karl Gussow’s 1879 oil painting, Listening to the 
   </g>
 </svg>
 </div>
+
 
 
