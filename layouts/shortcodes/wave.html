@@ -1,7 +1,12 @@
 <span class="wave-text">{{ .Inner | markdownify }}</span>
 
 <style>
-  .wave-text span {
+  .wave-word {
+    display: inline-block;
+    white-space: nowrap;
+  }
+
+  .wave-char {
     display: inline-block;
     animation: wave-motion 1.5s ease-in-out infinite;
     animation-delay: calc(0.06s * var(--i));
@@ -25,16 +30,29 @@
     function wrapTextNodes(node) {
       if (node.nodeType === Node.TEXT_NODE) {
         const fragment = document.createDocumentFragment();
-        [...node.textContent].forEach(char => {
-          if (char === ' ') {
-            fragment.appendChild(document.createTextNode(' '));
+        const tokens = node.textContent.split(/(\s+)/);
+
+        tokens.forEach(token => {
+          if (!token) return;
+
+          if (/^\s+$/.test(token)) {
+            fragment.appendChild(document.createTextNode(token));
           } else {
-            const span = document.createElement('span');
-            span.style.setProperty('--i', index++);
-            span.textContent = char;
-            fragment.appendChild(span);
+            const wordSpan = document.createElement('span');
+            wordSpan.className = 'wave-word';
+
+            [...token].forEach(char => {
+              const charSpan = document.createElement('span');
+              charSpan.className = 'wave-char';
+              charSpan.style.setProperty('--i', index++);
+              charSpan.textContent = char;
+              wordSpan.appendChild(charSpan);
+            });
+
+            fragment.appendChild(wordSpan);
           }
         });
+
         node.replaceWith(fragment);
       } else {
         [...node.childNodes].forEach(wrapTextNodes);
@@ -44,3 +62,4 @@
     wrapTextNodes(el);
   });
 </script>
+
