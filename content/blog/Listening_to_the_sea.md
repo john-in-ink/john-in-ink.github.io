@@ -77,5 +77,5 @@ In a quiet museum gallery, [Karl Gussow’s 1879 oil painting, Listening to the 
   <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;"><strong>Random Child</strong></dt>
   <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(shouts at the top of his lungs)</em> "Look! <a href="https://online-sammlung.hamburger-kunsthalle.de/de/objekt/HK-1051/das-eismeer" target="_blank" rel="noopener">Caspar’s 1824 painting, <em>The Sea of Ice</em></a>!"</dd>
 
-  <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>The Maestro</strong></dt>
-<dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(walks calmly to a grand piano in the corner of the gallery and begins playing Edward MacDowell’s "To the Sea")</em> "Shhh!"</dd>
+   <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>The Maestro</strong></dt>
+  <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(walks calmly to a grand piano in the corner of the gallery and begins playing Edward MacDowell’s "To the Sea")</em> </dd>
