@@ -171,6 +171,46 @@ In a quiet museum gallery, [Karl Gussow’s 1879 oil painting, Listening to the 
 </svg>
 </div>
 
+For years, I listened to the sea through code, running numerical models to monitor the heartbeat of the oceans. A few months back, I finally had the opportunity to float atop the ocean's elastic skin in the North Atlantic. During one of the ocean's violent mood swings, like in Turner’s 1842 painting *Snow Storm*, the skin turned rough—waves and swirling eddies tipping the *R/V Maria S. Merian* like a seesaw. I have had my share of exhilarating experiences, from jumping off the peaks of the Alps and hang gliding in the violent winds of the Baltics, to descending into the cavernous depths of Grotta Gigante. Yet nothing compares to the sheer helplessness and endlessness of floating out at sea—a vulnerability that neither code nor words can replicate. I guess that is what prompted me to diversify the way I listen to the sea, expanding beyond code to experience it through color and piano music. My first ocean painting will perhaps be a replica of **Ivan Aivazovsky’s The Ninth Wave (1850)**. Hope no art forgery officer is reading this!
+
+
+<div style="width: 100%; margin: 2.5rem 0;">
+<svg viewBox="0 0 720 135" xmlns="http://w3.org" style="width: 100%; height: auto; display: block; color: #e5e7eb;">
+  <line x1="45" y1="18" x2="45" y2="112" stroke="currentColor" stroke-width="1.8"/>
+  <path d="M 42 18 Q 31 41 40 65 Q 31 88 42 112" fill="none" stroke="currentColor" stroke-width="1.8"/>
+  <g stroke="currentColor" stroke-width="0.9" opacity="0.7">
+    <line x1="45" y1="18" x2="695" y2="18"/><line x1="45" y1="25" x2="695" y2="25"/><line x1="45" y1="32" x2="695" y2="32"/><line x1="45" y1="39" x2="695" y2="39"/><line x1="45" y1="46" x2="695" y2="46"/>
+    <line x1="45" y1="84" x2="695" y2="84"/><line x1="45" y1="91" x2="695" y2="91"/><line x1="45" y1="98" x2="695" y2="98"/><line x1="45" y1="105" x2="695" y2="105"/><line x1="45" y1="112" x2="695" y2="112"/>
+  </g>
+  <text x="50" y="44" fill="currentColor" font-family="serif" font-size="33">𝄞</text>
+  <text x="51" y="108" fill="currentColor" font-family="serif" font-size="28">𝄢</text>
+  <text x="77" y="34" fill="currentColor" font-family="serif" font-size="12">♭♭♭♭♭</text>
+  <text x="77" y="100" fill="currentColor" font-family="serif" font-size="12">♭♭♭♭♭</text>
+  <text x="355" y="68" fill="#9ca3af" font-family="Georgia, serif" font-size="11" font-style="italic">diminuendo</text>
+  <text x="555" y="68" fill="currentColor" font-family="Georgia, serif" font-size="13" font-style="italic" font-weight="bold">pp</text>
+  <line x1="330" y1="18" x2="330" y2="112" stroke="currentColor" stroke-width="1"/>
+  <line x1="535" y1="18" x2="535" y2="112" stroke="currentColor" stroke-width="1"/>
+  <line x1="689" y1="18" x2="689" y2="112" stroke="currentColor" stroke-width="1.2"/>
+  <line x1="695" y1="18" x2="695" y2="112" stroke="currentColor" stroke-width="3"/>
+  <g fill="currentColor" stroke="currentColor" stroke-width="1.2">
+    <ellipse cx="155" cy="28.5" rx="4" ry="2.8"/><ellipse cx="155" cy="35.5" rx="4" ry="2.8"/><line x1="151" y1="28.5" x2="151" y2="58"/>
+    <ellipse cx="155" cy="98" rx="4" ry="2.8"/><ellipse cx="155" cy="112" rx="4" ry="2.8"/><line x1="151" y1="98" x2="151" y2="128"/>
+    <ellipse cx="245" cy="32" rx="4" ry="2.8"/><ellipse cx="245" cy="39" rx="4" ry="2.8"/><line x1="241" y1="32" x2="241" y2="62"/>
+    <ellipse cx="245" cy="101.5" rx="4" ry="2.8"/><line x1="241" y1="101.5" x2="241" y2="128"/>
+    <ellipse cx="375" cy="35.5" rx="4" ry="2.8"/><ellipse cx="375" cy="42.5" rx="4" ry="2.8"/><line x1="371" y1="35.5" x2="371" y2="65"/>
+    <ellipse cx="375" cy="105" rx="4" ry="2.8"/><line x1="371" y1="105" x2="371" y2="130"/>
+    <ellipse cx="455" cy="39" rx="4" ry="2.8"/><ellipse cx="455" cy="46" rx="4" ry="2.8"/><line x1="451" y1="39" x2="451" y2="68"/>
+    <ellipse cx="455" cy="108.5" rx="4" ry="2.8"/><line x1="451" y1="108.5" x2="451" y2="132"/>
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="1.6">
+    <ellipse cx="595" cy="28.5" rx="5.5" ry="3.2"/>
+    <ellipse cx="595" cy="35.5" rx="5.5" ry="3.2"/>
+    <ellipse cx="595" cy="42.5" rx="5.5" ry="3.2"/>
+    <ellipse cx="595" cy="98" rx="5.5" ry="3.2"/>
+    <ellipse cx="595" cy="112" rx="5.5" ry="3.2"/>
+  </g>
+</svg>
+</div>
 
 
 
