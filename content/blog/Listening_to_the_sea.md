@@ -13,13 +13,13 @@ image: "images/Sea.png"
 
 <style>
   .ocean-wave-bg {
-    background-color: transparent;
+    background-color: rgba(3, 105, 161, 0.28);
     background-image:
-      url("data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 200 100' preserveAspectRatio='none'%3E%3Cpath d='M0 10 Q 50 0, 100 10 T 200 10 L 200 90 Q 150 100, 100 90 T 0 90 Z' fill='rgba(14, 165, 233, 0.16)'/%3E%3C/svg%3E"),
-      url("data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 200 100' preserveAspectRatio='none'%3E%3Cpath d='M0 14 Q 50 24, 100 14 T 200 14 L 200 86 Q 150 76, 100 86 T 0 86 Z' fill='rgba(2, 132, 199, 0.22)'/%3E%3C/svg%3E");
+      radial-gradient(ellipse 100px 18px at 50px 0%, rgba(56, 189, 248, 0.35) 50%, transparent 51%),
+      radial-gradient(ellipse 100px 18px at 150px 100%, rgba(14, 165, 233, 0.35) 50%, transparent 51%);
     background-size: 200px 100%, 200px 100%;
     background-repeat: repeat-x;
-    animation: ocean-flow 6s linear infinite;
+    animation: ocean-flow 5s linear infinite;
   }
 
   @keyframes ocean-flow {
@@ -31,6 +31,7 @@ image: "images/Sea.png"
     }
   }
 </style>
+
 
 
 
