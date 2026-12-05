@@ -450,6 +450,158 @@ image: "images/Sea.png"
 
 </dl>
 
+
+
+<style>
+  @keyframes swim-across-right {
+    0% { transform: translate(-80px, 0px) rotate(-4deg); }
+    50% { transform: translate(40px, -18px) rotate(3deg); }
+    100% { transform: translate(-80px, 0px) rotate(-4deg); }
+  }
+  @keyframes jelly-pulse {
+    0%, 100% { transform: translateY(0px) scaleY(1) scaleX(1); }
+    40% { transform: translateY(-16px) scaleY(0.92) scaleX(1.06); }
+    70% { transform: translateY(-22px) scaleY(1.05) scaleX(0.96); }
+  }
+  @keyframes slow-drift {
+    0%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+    50% { transform: translate(-15px, 12px) rotate(8deg); }
+  }
+  @keyframes bottom-scuttle {
+    0%, 100% { transform: translateX(0px); }
+    50% { transform: translateX(45px); }
+  }
+  .swim-octopus { animation: swim-across-right 18s ease-in-out infinite; }
+  .swim-jelly { animation: jelly-pulse 9s ease-in-out infinite; transform-origin: center; }
+  .drift-nautilus { animation: slow-drift 14s ease-in-out infinite; }
+  .scuttle-crab { animation: bottom-scuttle 12s ease-in-out infinite; }
+</style>
+<!-- 1. FULL CANVAS WRAPPER -->
+<div style="position: relative; width: 100%; min-height: 100vh; overflow: hidden; padding: 20px 0;">
+  <!-- FULL-BLEED ANIMATED SEA CREATURES LAYER -->
+  <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" xmlns="http://w3.org" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; opacity: 0.22; color: #7dd3fc;">
+    <!-- DETAILED OCTOPUS (Left Margin, Swimming) -->
+    <g class="swim-octopus">
+      <g transform="translate(175, 220) scale(1.35)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+        <!-- Bulbous Mantle & Texture Lines -->
+        <path d="M -22,-12 C -38,-48 18,-68 34,-34 C 42,-16 28,2 14,10" stroke-width="1.6"/>
+        <path d="M -12,-22 C -16,-40 6,-48 16,-32" stroke-width="0.9" opacity="0.7"/>
+        <path d="M -4,-18 C -4,-32 10,-36 16,-24" stroke-width="0.9" opacity="0.7"/>
+        <ellipse cx="-12" cy="-34" rx="2.5" ry="1.5" transform="rotate(-25 -12 -34)" stroke-width="0.9"/>
+        <ellipse cx="6" cy="-42" rx="3" ry="1.8" transform="rotate(-15 6 -42)" stroke-width="0.9"/>
+        <!-- Head & Expressive Eyes -->
+        <path d="M -22,-12 C -26,-2 -20,8 -10,12" stroke-width="1.5"/>
+        <ellipse cx="-14" cy="-2" rx="4" ry="3" stroke-width="1.2"/>
+        <line x1="-16" y1="-2" x2="-12" y2="-2" stroke-width="1.5"/>
+        <ellipse cx="2" cy="1" rx="3.8" ry="2.8" stroke-width="1.2"/>
+        <line x1="0" y1="1" x2="4" y2="1" stroke-width="1.5"/>
+        <!-- 8 Curling Tentacles -->
+        <path d="M -18,9 C -42,14 -64,34 -86,24 C -98,18 -92,6 -80,12" stroke-width="1.5"/>
+        <path d="M -14,12 C -36,28 -52,56 -78,52 C -90,50 -86,38 -76,42" stroke-width="1.4"/>
+        <path d="M -8,14 C -22,38 -28,68 -52,74 C -62,76 -62,64 -52,64" stroke-width="1.4"/>
+        <path d="M -2,15 C -6,42 2,72 -18,86 C -26,92 -32,82 -24,76" stroke-width="1.3"/>
+        <path d="M 4,14 C 12,40 28,64 16,84 C 10,92 0,86 6,78" stroke-width="1.3"/>
+        <path d="M 10,12 C 28,32 52,48 48,70 C 46,80 34,76 38,66" stroke-width="1.4"/>
+        <path d="M 14,9 C 38,20 66,26 74,46 C 78,56 66,58 64,48" stroke-width="1.4"/>
+        <path d="M 16,5 C 42,6 68,-4 86,10 C 94,16 86,26 78,18" stroke-width="1.3"/>
+        <!-- Suction Cups along Tentacles -->
+        <g fill="currentColor" stroke="none" opacity="0.85">
+          <circle cx="-32" cy="15" r="1.3"/><circle cx="-46" cy="22" r="1.3"/><circle cx="-60" cy="27" r="1.2"/><circle cx="-74" cy="26" r="1.1"/>
+          <circle cx="-28" cy="27" r="1.3"/><circle cx="-40" cy="39" r="1.3"/><circle cx="-54" cy="49" r="1.2"/><circle cx="-68" cy="52" r="1.1"/>
+          <circle cx="-16" cy="32" r="1.3"/><circle cx="-23" cy="48" r="1.2"/><circle cx="-33" cy="63" r="1.2"/><circle cx="-45" cy="72" r="1"/>
+          <circle cx="18" cy="26" r="1.3"/><circle cx="33" cy="38" r="1.2"/><circle cx="45" cy="52" r="1.2"/>
+          <circle cx="30" cy="14" r="1.3"/><circle cx="48" cy="21" r="1.2"/><circle cx="64" cy="31" r="1.1"/>
+        </g>
+      </g>
+    </g>
+    <!-- DETAILED PULSING JELLYFISH (Right Margin) -->
+    <g class="swim-jelly">
+      <g transform="translate(1265, 290) scale(1.3)" fill="none" stroke="currentColor" stroke-linecap="round">
+        <!-- Scalloped Bell & Internal Radial Ribs -->
+        <path d="M -32,0 C -34,-36 34,-36 32,0 C 26,5 20,1 14,4 C 7,7 0,2 -7,4 C -14,6 -20,1 -26,4 C -29,5 -31,2 -32,0 Z" stroke-width="1.5"/>
+        <path d="M -20,-4 C -20,-24 20,-24 20,-4" stroke-width="0.9" opacity="0.7"/>
+        <path d="M -10,-2 C -10,-20 10,-20 10,-2" stroke-width="0.9" opacity="0.7"/>
+        <path d="M 0,-26 L 0,2" stroke-width="0.9" opacity="0.6"/>
+        <!-- Frilly Oral Arms -->
+        <path d="M -8,4 C -14,18 -4,30 -10,44 C -14,54 -6,64 -10,74" stroke-width="1.4"/>
+        <path d="M 0,4 C 6,20 -6,34 2,48 C 8,60 -2,72 2,82" stroke-width="1.5"/>
+        <path d="M 8,4 C 14,18 4,30 10,44 C 14,54 6,64 10,74" stroke-width="1.4"/>
+        <!-- Long Trailing Marginal Tentacles -->
+        <path d="M -26,4 C -32,26 -22,48 -28,70 C -34,90 -24,108 -28,124" stroke-width="0.95" opacity="0.8"/>
+        <path d="M -16,4 C -20,30 -12,56 -18,82 C -22,102 -14,118 -16,134" stroke-width="0.95" opacity="0.8"/>
+        <path d="M 16,4 C 20,30 12,56 18,82 C 22,102 14,118 16,134" stroke-width="0.95" opacity="0.8"/>
+        <path d="M 26,4 C 32,26 22,48 28,70 C 34,90 24,108 28,124" stroke-width="0.95" opacity="0.8"/>
+      </g>
+    </g>
+    <!-- CHAMBERED NAUTILUS SHELL (Lower-Left Margin, Echoing the Painting) -->
+    <g class="drift-nautilus">
+      <g transform="translate(155, 650) scale(1.25)" fill="none" stroke="currentColor" stroke-linecap="round">
+        <path d="M 0,0 C 4,-4 10,-2 10,4 C 10,12 0,16 -8,12 C -18,6 -20,-8 -12,-18 C -2,-30 18,-28 26,-14 C 36,4 28,28 8,34 C -16,42 -40,26 -42,0 C -44,-28 -18,-48 10,-46 C 32,-44 46,-26 46,-6 L 26,-14" stroke-width="1.5"/>
+        <!-- Internal Septa Chambers -->
+        <path d="M 10,4 Q 16,2 22,6" stroke-width="0.9" opacity="0.75"/>
+        <path d="M -8,12 Q -10,20 -4,26" stroke-width="0.9" opacity="0.75"/>
+        <path d="M -12,-18 Q -22,-18 -28,-10" stroke-width="0.9" opacity="0.75"/>
+        <path d="M 8,-28 Q 10,-38 18,-42" stroke-width="0.9" opacity="0.75"/>
+        <path d="M 26,-14 Q 36,-16 42,-10" stroke-width="0.9" opacity="0.75"/>
+        <path d="M 8,34 Q 12,24 22,22" stroke-width="0.9" opacity="0.75"/>
+        <path d="M -28,24 Q -20,18 -18,10" stroke-width="0.9" opacity="0.75"/>
+      </g>
+    </g>
+    <!-- SPINY STARFISH (Lower-Right Margin) -->
+    <g class="drift-nautilus">
+      <g transform="translate(1285, 690) rotate(18) scale(1.3)" fill="none" stroke="currentColor" stroke-linejoin="round">
+        <path d="M 0,-34 C 4,-20 7,-12 10,-10 C 14,-9 24,-12 34,-11 C 24,-3 16,2 14,6 C 13,10 18,20 22,30 C 12,23 5,17 0,17 C -5,17 -12,23 -22,30 C -18,20 -13,10 -14,6 C -16,2 -24,-3 -34,-11 C -24,-12 -14,-9 -10,-10 C -7,-12 -4,-20 0,-34 Z" stroke-width="1.5"/>
+        <!-- Central Pentagon & Radial Spine Dots -->
+        <polygon points="0,-6 6,-2 4,5 -4,5 -6,-2" stroke-width="0.9" opacity="0.75"/>
+        <g fill="currentColor" stroke="none" opacity="0.85">
+          <circle cx="0" cy="-12" r="1.2"/><circle cx="0" cy="-18" r="1.1"/><circle cx="0" cy="-24" r="1"/>
+          <circle cx="11" cy="-3" r="1.2"/><circle cx="18" cy="-6" r="1.1"/><circle cx="25" cy="-8" r="1"/>
+          <circle cx="7" cy="9" r="1.2"/><circle cx="12" cy="16" r="1.1"/><circle cx="16" cy="22" r="1"/>
+          <circle cx="-7" cy="9" r="1.2"/><circle cx="-12" cy="16" r="1.1"/><circle cx="-16" cy="22" r="1"/>
+          <circle cx="-11" cy="-3" r="1.2"/><circle cx="-18" cy="-6" r="1.1"/><circle cx="-25" cy="-8" r="1"/>
+        </g>
+      </g>
+    </g>
+    <!-- DETAILED JOINTED CRAB (Scuttling Along Bottom) -->
+    <g class="scuttle-crab">
+      <g transform="translate(720, 845) scale(1.25)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+        <!-- Serrated Carapace & Dorsal Grooves -->
+        <path d="M -24,0 C -26,-14 26,-14 24,0 C 22,12 -22,12 -24,0 Z" stroke-width="1.6"/>
+        <path d="M -24,-2 L -28,-4 L -25,-6 L -28,-8 L -23,-9" stroke-width="1.1"/>
+        <path d="M 24,-2 L 28,-4 L 25,-6 L 28,-8 L 23,-9" stroke-width="1.1"/>
+        <path d="M -10,-3 Q 0,3 10,-3" stroke-width="1" opacity="0.75"/>
+        <path d="M -6,4 Q 0,1 6,4" stroke-width="1" opacity="0.75"/>
+        <!-- Stalked Eyes -->
+        <line x1="-8" y1="-10" x2="-10" y2="-16" stroke-width="1.3"/><circle cx="-10" cy="-17" r="1.8" fill="currentColor"/>
+        <line x1="8" y1="-10" x2="10" y2="-16" stroke-width="1.3"/><circle cx="10" cy="-17" r="1.8" fill="currentColor"/>
+        <!-- Heavy Pincers (Chelipeds) -->
+        <path d="M -20,-6 L -34,-12 L -38,-22 C -46,-26 -48,-16 -40,-14 C -46,-10 -42,-4 -35,-10 L -24,-4" stroke-width="1.5"/>
+        <path d="M 20,-6 L 34,-12 L 38,-22 C 46,-26 48,-16 40,-14 C 46,-10 42,-4 35,-10 L 24,-4" stroke-width="1.5"/>
+        <!-- 3 Pairs of Jointed Walking Legs -->
+        <path d="M -23,1 L -38,-2 L -46,6" stroke-width="1.4"/>
+        <path d="M -21,4 L -36,5 L -44,14" stroke-width="1.4"/>
+        <path d="M -18,7 L -31,11 L -36,20" stroke-width="1.4"/>
+        <path d="M 23,1 L 38,-2 L 46,6" stroke-width="1.4"/>
+        <path d="M 21,4 L 36,5 L 44,14" stroke-width="1.4"/>
+        <path d="M 18,7 L 31,11 L 36,20" stroke-width="1.4"/>
+      </g>
+    </g>
+  </svg>
+  <!-- 2. READING COLUMN LAYER -->
+  <div style="position: relative; z-index: 1; max-width: 750px; margin: 0 auto; padding: 0 15px; color: #f4f1de;">
+    <p>
+      For years, I listened to the sea through code, running numerical models to monitor the heartbeat of the oceans. A few months back, I finally had the opportunity to float atop the ocean's elastic skin in the North Atlantic. During one of the ocean's violent mood swings, like <a href="https://wikimedia.org">Ivan Aivazovsky’s Ship in the Stormy Sea (1887)</a>, the skin turned rough—waves and swirling eddies tipping the R/V Maria S. Merian like a seesaw. I have had my share of exhilarating experiences, from jumping off the peaks of the Alps and hang gliding in the violent winds of the Baltics, to descending into the cavernous depths of Grotta Gigante. Yet nothing compares to the sheer helplessness and endlessness of floating out at sea—a vulnerability that neither code nor words can replicate. I guess that is what prompted me to diversify the way I listen to the sea, expanding beyond code to experience it through color and piano music. My first ocean painting will perhaps be a replica of <a href="https://mfa.org">Turner’s Slave Ship (1840)</a>. Hope no art forgery officer is reading this!
+    </p>
+  </div>
+</div>
+
+
+
+
+
+
+
+
 <div style="width: 100%; margin: 2.5rem 0;">
   <svg viewBox="0 0 740 440" xmlns="http://w3.org" style="width: 100%; height: auto; display: block;">
     <defs>
