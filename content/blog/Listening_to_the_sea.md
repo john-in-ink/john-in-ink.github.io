@@ -68,13 +68,14 @@ In a quiet museum gallery, [Karl Gussow’s 1879 oil painting, Listening to the 
   <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">"Aye. Atlantis is no longer a legend—it’s our future."</dd>
 
   <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>The Indigenous Elder</strong><br><em style="color: #9ca3af; font-size: 0.9em;">(bearing a striking, quiet resemblance to David Attenborough)</em></dt>
-  <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;">"The abyss is not only a victim, but a judge of our past actions, holding a mirror to our history rather than dictating our end. The rising sea levels are a demanding call for accountability." <em style="color: #9ca3af;">(turns away from the crowd, walking silently toward <a href="https://google.com" target="_blank" rel="noopener">Caspar David Friedrich’s 1810 painting, Monk by the Sea</a>)</em></dd>
+  <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;">"The abyss is not only a victim, but a judge of our past actions, holding a mirror to our history rather than dictating our end. The rising sea levels are a demanding call for accountability." <em style="color: #9ca3af;">(turns away from the crowd, walking silently toward <a href="[https://google.com](https://artsandculture.google.com/asset/monk-by-the-sea-caspar-david-friedrich/KwEv_TMiJhn5kA?hl=en)" target="_blank" rel="noopener">Caspar David Friedrich’s 1810 painting, Monk by the Sea</a>)</em></dd>
 
   <dd style="grid-column: 1 / -1; margin: 0; padding: 1rem; text-align: center; color: #9ca3af; background-color: transparent;">
     <em>(Everyone speaks at once: The Tycoon frantically calculates the devaluation of coastal real estate, while Máni, the Norse Moon God threatens to invoke Poseidon to create a wrathful storm over the Atlantic.)</em>
   </dd>
 
   <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;"><strong>Random Child</strong></dt>
-  <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(shouts at the top of his lungs)</em> "Look! <a href="https://hamburger-kunsthalle.de" target="_blank" rel="noopener">Caspar’s 1824 painting, <em>The Sea of Ice</em></a>!"</dd>
+  <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(shouts at the top of his lungs)</em> "Look! <a href="https://online-sammlung.hamburger-kunsthalle.de/de/objekt/HK-1051/das-eismeer" target="_blank" rel="noopener">Caspar’s 1824 painting, <em>The Sea of Ice</em></a>!"</dd>
 
   <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>The Maestro</strong></dt>
+<dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(walks calmly to a grand piano in the corner of the gallery and begins playing Edward MacDowell’s "To the Sea")</em> "Shhh!"</dd>
