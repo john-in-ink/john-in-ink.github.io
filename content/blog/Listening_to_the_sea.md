@@ -124,19 +124,20 @@ image: "images/Sea.png"
 
   <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">
     {{< wave >}}<em style="color: #9ca3af;">(offers an unsolicited view)</em>{{< /wave >}}
-    "{{< wave >}}"Who is to blame for this mess? The lawless void of the open waters, where jurisdictional vacuums allow the destruction of our world without consequence! These oceans must no longer divide us—they must become our sovereign borders and reservoirs of hidden wealth, fueling our nation and placing power right where it belongs: in my hands!"{{< /wave >}}"
+    {{< wave >}}"Who is to blame for this mess? The lawless void of the open waters, where jurisdictional vacuums allow the destruction of our world without consequence! These oceans must no longer divide us—they must become our sovereign borders and reservoirs of hidden wealth, fueling our nation and placing power right where it belongs: in my hands!"{{< /wave >}}
   </dd>
 
+<dt class="ocean-wave-bg" style="padding: 1.25rem 1rem; color: #f3f4f6; margin: 0; text-align: left;">
+    <strong>{{< wave >}}Measurement Sensor{{< /wave >}}</strong><br>
+  </dt>
 
+  <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;"> {{< wave >}}"Surface temperature anomaly: +1.2&nbsp;&deg;C"{{< /wave >}}
+  </dd>    
 
 
 </dl>
 
 
-
-
-  <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;"><strong>The Populist</strong><br><em style="color: #9ca3af; font-size: 0.9em;">(wearing a 'Make Oceans Great Again' shirt)</em></dt>
-  <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(offers an unsolicited view)</em> "Who is to blame for this mess? The lawless void of the open waters, where jurisdictional vacuums allow the destruction of our world without consequence! These oceans must no longer divide us—they must become our sovereign borders and reservoirs of hidden wealth, fueling our nation and placing power right where it belongs: in my hands!"</dd>
 
   <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>Measurement Sensor</strong></dt>
   <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;">"Surface temperature anomaly: +1.2&nbsp;&deg;C"</dd>
