@@ -33,36 +33,43 @@ image: "images/Sea.png"
 
 <dl style="display: grid; grid-template-columns: 200px 1fr; gap: 0; align-items: stretch; margin: 2rem 0; border: none;">
 
-  <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;">
+ <dl style="display: grid; grid-template-columns: 200px 1fr; gap: 0; align-items: stretch; margin: 2rem 0; border: none;">
+
+  <dt class="ocean-wave-bg" style="padding: 1.25rem 1rem; color: #f3f4f6; margin: 0; text-align: left;">
     <strong>{{< wave >}}The Romantic{{< /wave >}}</strong><br>
     <em style="color: #9ca3af; font-size: 0.9em;">{{< wave >}}(possessed by the ghost of Lord Byron){{< /wave >}}</em>
   </dt>
 
-  <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">
+  <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;">
     {{< wave >}}"Blasphemy! To Byron, the ocean is dark-heaving, boundless, and sublime. Yet here it is tamed, trapped inside a spiraled shell—as if Eternity could be hushed in porcelain. To me, the ocean is—"{{< /wave >}}
   </dd>
 
-
-  <dt class="ocean-wave-bg" style="padding: 1.25rem 1rem; color: #f3f4f6; margin: 0; text-align: left;">
+  <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;">
     <strong>{{< wave >}}The Oceanographer{{< /wave >}}</strong><br>
     <em style="color: #9ca3af; font-size: 0.9em;">{{< wave >}}(obsessed with the works of Walter Munk){{< /wave >}}</em>
   </dt>
 
-  <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;">
+  <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">
     "{{< wave >}}—a massive, dynamic fluid governed by physical laws, from Ekman spirals to Sverdrup balance. And entirely indifferent to the poetic whims of Lord Byron.{{< /wave >}}"
   </dd>
 
-  <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;"><strong>{{< wave >}}Máni, the Norse Moon God{{< /wave >}}</strong></dt>
-  <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">{{< wave >}}"Not physics! The waters rise and fall solely by my command—and that of my kin: Roman Luna, Japanese Tsukuyomi, Egyptian Khonsu, and Greek Selene.{{< /wave >}}"</dd>
-
-
-   <dt class="ocean-wave-bg" style="padding: 1.25rem 1rem; color: #f3f4f6; margin: 0; text-align: left;">
-    <strong>{{< wave >}}The Maestro{{< /wave >}}</strong><br>
+  <dt class="ocean-wave-bg" style="padding: 1.25rem 1rem; color: #f3f4f6; margin: 0; text-align: left;">
+    <strong>{{< wave >}}Máni, the Norse Moon God{{< /wave >}}</strong>
   </dt>
 
   <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;">
+    {{< wave >}}"Not physics! The waters rise and fall solely by my command—and that of my kin: Roman Luna, Japanese Tsukuyomi, Egyptian Khonsu, and Greek Selene.{{< /wave >}}"
+  </dd>
+
+  <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;">
+    <strong>{{< wave >}}The Maestro{{< /wave >}}</strong><br>
+  </dt>
+
+  <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">
     {{< wave >}}<em style="color: #9ca3af;">(whispers)</em>{{< /wave >}} {{< wave >}}"The ocean is a taut string, plucked by the silver hand of the moon, its vibrations echoing as tides on a semidiurnal frequency."{{< /wave >}}
   </dd>
+
+</dl>
 
 
 
