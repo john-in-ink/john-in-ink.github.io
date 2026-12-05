@@ -8,6 +8,20 @@ toc: false
 image: "images/crab.JPG"
 ---
 
+<!-- This clean CSS block forces the theme's default top hero banner to disappear on this page -->
+<style>
+  img[src*="violin2.jpg"] {
+    display: none !important;
+  }
+  .post-header img, .featured-image, .hero-image {
+    display: none !important;
+  }
+</style>
+
+<!-- Negative margin slider instantly removes the ghost line above the canvas animation -->
+<div style="margin-top: -3.5rem;"></div>
+
+![Listening to the Sea](/images/Sea.png)
 
 
 {{< wave >}} In a quiet museum gallery, [Karl Gussow’s 1879 oil painting, Listening to the Sea](https://commons.wikimedia.org/wiki/File:Karl_Gussow_-_Listening_to_the_sea-.jpg), has drawn an unlikely crowd {{< /wave >}}
