@@ -193,7 +193,7 @@ image: "images/Sea.png"
   </dd> 
 
  <dd style="grid-column: 1 / -1; background-color: transparent; color: #e5e7eb; text-align: centre;">
-   {{< wave >}}<em>(The Maestro walks calmly to a grand piano in the corner of the gallery and begins playing Edward MacDowell’s "To the Sea")</em>{{< /wave >}} </dd>
+   {{< wave >}}<em>(The Maestro walks calmly to a grand piano in the corner of the gallery and begins playing [Edward MacDowell’s To the Sea](https://s9.imslp.org/files/imglnks/usimg/6/62/IMSLP219646-SIBLEY1802.19290.2e93-39087012668192score.pdf))</em>{{< /wave >}} </dd>
 
 
 </dl>
