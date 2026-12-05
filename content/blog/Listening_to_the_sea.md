@@ -10,6 +10,31 @@ image: "images/Sea.png"
 
 {{< wave >}} In a quiet museum gallery, [Karl Gussow’s 1879 oil painting, Listening to the Sea](https://commons.wikimedia.org/wiki/File:Karl_Gussow_-_Listening_to_the_sea-.jpg), has drawn an unlikely crowd {{< /wave >}}
 
+
+<style>
+  .ocean-wave-bg {
+    background-color: transparent;
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 200 100' preserveAspectRatio='none'%3E%3Cpath d='M0 10 Q 50 0, 100 10 T 200 10 L 200 90 Q 150 100, 100 90 T 0 90 Z' fill='rgba(14, 165, 233, 0.16)'/%3E%3C/svg%3E"),
+      url("data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 200 100' preserveAspectRatio='none'%3E%3Cpath d='M0 14 Q 50 24, 100 14 T 200 14 L 200 86 Q 150 76, 100 86 T 0 86 Z' fill='rgba(2, 132, 199, 0.22)'/%3E%3C/svg%3E");
+    background-size: 200px 100%, 200px 100%;
+    background-repeat: repeat-x;
+    animation: ocean-flow 6s linear infinite;
+  }
+
+  @keyframes ocean-flow {
+    0% {
+      background-position: 0px 0, 0px 0;
+    }
+    100% {
+      background-position: 200px 0, -200px 0;
+    }
+  }
+</style>
+
+
+
+
 <dl style="display: grid; grid-template-columns: 200px 1fr; gap: 0; align-items: stretch; margin: 2rem 0; border: none;">
 
   <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;">
@@ -20,6 +45,21 @@ image: "images/Sea.png"
   <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">
     {{< wave >}}"Blasphemy! To Byron, the ocean is dark-heaving, boundless, and sublime. Yet here it is tamed, trapped inside a spiraled shell—as if Eternity could be hushed in porcelain. To me, the ocean is—"{{< /wave >}}
   </dd>
+
+
+  <dt class="ocean-wave-bg" style="padding: 1.25rem 1rem; color: #f3f4f6; margin: 0; text-align: left;">
+    <strong>The Oceanographer</strong><br>
+    <em style="color: #93c5fd; font-size: 0.9em;">(obsessed with the works of Walter Munk)</em>
+  </dt>
+
+  <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;">
+    "—a massive, dynamic fluid governed by physical laws, from Ekman spirals to Sverdrup balance. And entirely indifferent to the poetic whims of Lord Byron."
+  </dd>
+
+
+
+
+  
 
   <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>The Oceanographer</strong><br><em style="color: #9ca3af; font-size: 0.9em;">(obsessed with the works of Walter Munk)</em></dt>
   <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;">"—a massive, dynamic fluid governed by physical laws, from Ekman spirals to Sverdrup balance. And entirely indifferent to the poetic whims of Lord Byron."</dd>
