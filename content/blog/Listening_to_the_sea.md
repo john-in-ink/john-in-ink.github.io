@@ -79,3 +79,8 @@ In a quiet museum gallery, [Karl Gussow’s 1879 oil painting, Listening to the 
 
    <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>The Maestro</strong></dt>
   <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(walks calmly to a grand piano in the corner of the gallery and begins playing Edward MacDowell’s "To the Sea")</em> </dd>
+
+
+<div style="max-width: 720px; margin: 2.5rem auto; -webkit-mask-image: linear-gradient(to bottom, black 50%, transparent 100%); mask-image: linear-gradient(to bottom, black 50%, transparent 100%);">
+  <img src="/images/first-system.png" alt="Edward MacDowell - To the Sea (opening system)" style="width: 100%; height: auto; display: block; filter: invert(0.92); mix-blend-mode: screen;">
+</div>
