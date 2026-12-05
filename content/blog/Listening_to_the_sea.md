@@ -87,8 +87,14 @@ In a quiet museum gallery, [Karl Gussow’s 1879 oil painting, Listening to the 
 
 
 
-<div style="width: 100%; margin: 2.5rem 0;">
-<svg width="720" height="260" viewBox="0 0 720 260" xmlns="http://w3.org" style="width: 100% !important; height: auto !important; min-height: 240px !important; max-height: none !important; display: block;">
+
+
+
+
+
+
+<div style="width: 100%; margin: 2.5rem 0; overflow: hidden;">
+<svg viewBox="0 0 720 260" xmlns="http://w3.org" style="display: block; width: 100% !important; min-width: 100% !important; max-width: none !important; height: auto !important;">
   <defs>
     <linearGradient id="scoreFade" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="white" stop-opacity="1"/>
@@ -165,7 +171,6 @@ In a quiet museum gallery, [Karl Gussow’s 1879 oil painting, Listening to the 
   </g>
 </svg>
 </div>
-
 
 
 
