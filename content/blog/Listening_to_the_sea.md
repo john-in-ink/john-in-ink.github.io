@@ -80,8 +80,15 @@ In a quiet museum gallery, [Karl Gussow’s 1879 oil painting, Listening to the 
    <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>The Maestro</strong></dt>
   <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(walks calmly to a grand piano in the corner of the gallery and begins playing Edward MacDowell’s "To the Sea")</em> </dd>
 
-<div style="width: 100% !important; max-width: 100% !important; margin: 2.5rem 0;">
-<svg width="100%" viewBox="0 0 720 260" xmlns="http://w3.org" style="width: 100% !important; max-width: 100% !important; height: auto !important; display: block;">
+
+
+
+
+
+
+
+<div style="width: 100%; margin: 2.5rem 0;">
+<svg width="720" height="260" viewBox="0 0 720 260" xmlns="http://w3.org" style="width: 100% !important; height: auto !important; min-height: 240px !important; max-height: none !important; display: block;">
   <defs>
     <linearGradient id="scoreFade" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="white" stop-opacity="1"/>
@@ -158,6 +165,13 @@ In a quiet museum gallery, [Karl Gussow’s 1879 oil painting, Listening to the 
   </g>
 </svg>
 </div>
+
+
+
+
+
+
+
 
 
 
