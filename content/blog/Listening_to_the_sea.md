@@ -13,24 +13,39 @@ image: "images/Sea.png"
 
 <style>
   .ocean-wave-bg {
-    background-color: rgba(3, 105, 161, 0.28);
+    position: relative;
+    background-color: transparent;
     background-image:
-      radial-gradient(ellipse 100px 18px at 50px 0%, rgba(56, 189, 248, 0.35) 50%, transparent 51%),
-      radial-gradient(ellipse 100px 18px at 150px 100%, rgba(14, 165, 233, 0.35) 50%, transparent 51%);
-    background-size: 200px 100%, 200px 100%;
+      /* Top wave trough & crest */
+      radial-gradient(circle at 75px -37px, #17120d 54.5px, transparent 55.5px),
+      radial-gradient(circle at 25px 61px, rgba(56, 189, 248, 0.22) 54.5px, transparent 55.5px),
+      /* Bottom wave trough & crest */
+      radial-gradient(circle at 25px calc(100% + 37px), #17120d 54.5px, transparent 55.5px),
+      radial-gradient(circle at 75px calc(100% - 61px), rgba(14, 165, 233, 0.22) 54.5px, transparent 55.5px),
+      /* Smooth ocean body fill */
+      linear-gradient(
+        to bottom,
+        transparent 12px,
+        rgba(56, 189, 248, 0.22) 12px,
+        rgba(2, 132, 199, 0.16) 50%,
+        rgba(14, 165, 233, 0.22) calc(100% - 12px),
+        transparent calc(100% - 12px)
+      );
+    background-size: 100px 100%;
     background-repeat: repeat-x;
-    animation: ocean-flow 5s linear infinite;
+    animation: ocean-flow 4s linear infinite;
   }
 
   @keyframes ocean-flow {
     0% {
-      background-position: 0px 0, 0px 0;
+      background-position: 0px 0;
     }
     100% {
-      background-position: 200px 0, -200px 0;
+      background-position: 100px 0;
     }
   }
 </style>
+
 
 
 
