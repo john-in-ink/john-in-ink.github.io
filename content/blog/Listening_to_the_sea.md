@@ -200,106 +200,167 @@ image: "images/Sea.png"
 
 
 <div style="width: 100%; margin: 2.5rem 0;">
-  <svg viewBox="0 0 740 325" xmlns="http://w3.org" style="width: 100%; height: auto; display: block;">
+  <svg viewBox="0 0 740 375" xmlns="http://w3.org" style="width: 100%; height: auto; display: block;">
     <defs>
       <linearGradient id="scoreFade" x1="0" y1="0" x2="0" y2="1">
         <stop offset="0%" stop-color="white" stop-opacity="1"/>
-        <stop offset="65%" stop-color="white" stop-opacity="1"/>
-        <stop offset="98%" stop-color="white" stop-opacity="0"/>
+        <stop offset="56%" stop-color="white" stop-opacity="1"/>
+        <stop offset="96%" stop-color="white" stop-opacity="0"/>
       </linearGradient>
       <mask id="fadeMask">
-        <rect x="0" y="0" width="740" height="325" fill="url(#scoreFade)"/>
+        <rect x="0" y="0" width="740" height="375" fill="url(#scoreFade)"/>
       </mask>
     </defs>
     <g mask="url(#fadeMask)" color="#e5e7eb">
-      <!-- Header -->
       <text x="370" y="24" text-anchor="middle" fill="currentColor" font-family="Georgia, serif" font-size="19" font-weight="bold" letter-spacing="0.5">To the Sea.</text>
       <text x="370" y="44" text-anchor="middle" fill="#d1d5db" font-family="Georgia, serif" font-size="12" font-style="italic">“Ocean thou mighty monster.”</text>
       <text x="712" y="60" text-anchor="end" fill="#d1d5db" font-family="Georgia, serif" font-size="10.5" letter-spacing="0.8">EDWARD MAC DOWELL.</text>
       <text x="688" y="74" text-anchor="end" fill="#9ca3af" font-family="Georgia, serif" font-size="10">Op. 55, No. 1.</text>
       <text x="148" y="76" fill="currentColor" font-family="Georgia, serif" font-size="12.5">With dignity and breadth. <tspan font-size="10">(♩ = 66.)</tspan></text>
-      <!-- SYSTEM 1 -->
-      <line x1="45" y1="90" x2="45" y2="182" stroke="currentColor" stroke-width="1.6"/>
-      <path d="M 42 90 Q 30 113 40 136 Q 30 159 42 182" fill="none" stroke="currentColor" stroke-width="1.8"/>
-      <g stroke="currentColor" stroke-width="0.85" opacity="0.75">
-        <line x1="45" y1="90" x2="712" y2="90"/><line x1="45" y1="97" x2="712" y2="97"/><line x1="45" y1="104" x2="712" y2="104"/><line x1="45" y1="111" x2="712" y2="111"/><line x1="45" y1="118" x2="712" y2="118"/>
-        <line x1="45" y1="154" x2="712" y2="154"/><line x1="45" y1="161" x2="712" y2="161"/><line x1="45" y1="168" x2="712" y2="168"/><line x1="45" y1="175" x2="712" y2="175"/><line x1="45" y1="182" x2="712" y2="182"/>
+      <g transform="translate(0, 86) scale(1, 1.28) translate(0, -86)">
+        <line x1="45" y1="90" x2="45" y2="182" stroke="currentColor" stroke-width="1.5"/>
+        <g stroke="currentColor" stroke-width="0.85" opacity="0.75">
+          <line x1="45" y1="90" x2="712" y2="90"/><line x1="45" y1="97" x2="712" y2="97"/><line x1="45" y1="104" x2="712" y2="104"/><line x1="45" y1="111" x2="712" y2="111"/><line x1="45" y1="118" x2="712" y2="118"/>
+          <line x1="45" y1="154" x2="712" y2="154"/><line x1="45" y1="161" x2="712" y2="161"/><line x1="45" y1="168" x2="712" y2="168"/><line x1="45" y1="175" x2="712" y2="175"/><line x1="45" y1="182" x2="712" y2="182"/>
+        </g>
+        <text x="49" y="116" fill="currentColor" font-family="serif" font-size="33">𝄞</text>
+        <text x="50" y="178" fill="currentColor" font-family="serif" font-size="28">𝄢</text>
+        <g fill="currentColor" font-family="serif" font-size="13">
+          <text x="74" y="107">♭</text><text x="81" y="96.5">♭</text><text x="88" y="110.5">♭</text><text x="95" y="100">♭</text><text x="102" y="114">♭</text>
+          <text x="74" y="178">♭</text><text x="81" y="167.5">♭</text><text x="88" y="181.5">♭</text><text x="95" y="171">♭</text><text x="102" y="185">♭</text>
+        </g>
+        <text x="118" y="109" fill="currentColor" font-family="Georgia, serif" font-size="16" font-weight="bold">C</text>
+        <text x="118" y="173" fill="currentColor" font-family="Georgia, serif" font-size="16" font-weight="bold">C</text>
+        <text x="148" y="140" fill="currentColor" font-family="Georgia, serif" font-size="12.5" font-style="italic" font-weight="bold">ff</text>
+        <text x="168" y="140" fill="#d1d5db" font-family="Georgia, serif" font-size="11.5" font-style="italic">well bound throughout.</text>
+        <line x1="298" y1="90" x2="298" y2="182" stroke="currentColor" stroke-width="1"/>
+        <line x1="445" y1="90" x2="445" y2="182" stroke="currentColor" stroke-width="1"/>
+        <line x1="605" y1="90" x2="605" y2="182" stroke="currentColor" stroke-width="1"/>
+        <line x1="712" y1="90" x2="712" y2="182" stroke="currentColor" stroke-width="1.2"/>
+        <g fill="currentColor" stroke="currentColor" stroke-width="1.1">
+          <ellipse cx="154" cy="97" rx="3.8" ry="2.6"/><ellipse cx="154" cy="107.5" rx="3.8" ry="2.6"/><ellipse cx="154" cy="114.5" rx="3.8" ry="2.6"/><ellipse cx="154" cy="121.5" rx="3.8" ry="2.6"/>
+          <line x1="148" y1="125" x2="160" y2="125" stroke-width="0.9"/><line x1="150.5" y1="97" x2="150.5" y2="132"/>
+          <circle cx="162" cy="97" r="1.2"/><circle cx="162" cy="107.5" r="1.2"/><circle cx="162" cy="114.5" r="1.2"/><circle cx="162" cy="121.5" r="1.2"/>
+          <ellipse cx="154" cy="161" rx="3.8" ry="2.6"/><ellipse cx="154" cy="171.5" rx="3.8" ry="2.6"/><ellipse cx="154" cy="185.5" rx="3.8" ry="2.6"/>
+          <line x1="157.5" y1="146" x2="157.5" y2="185.5"/>
+          <circle cx="162" cy="161" r="1.2"/><circle cx="162" cy="171.5" r="1.2"/><circle cx="162" cy="185.5" r="1.2"/>
+          <ellipse cx="196" cy="100.5" rx="3.8" ry="2.6"/><ellipse cx="196" cy="107.5" rx="3.8" ry="2.6"/><ellipse cx="196" cy="118" rx="3.8" ry="2.6"/>
+          <line x1="192.5" y1="100.5" x2="192.5" y2="130"/><path d="M192.5 130 Q198 125 199 119" fill="none"/>
+          <ellipse cx="196" cy="154" rx="3.8" ry="2.6"/><ellipse cx="196" cy="164.5" rx="3.8" ry="2.6"/><ellipse cx="196" cy="178.5" rx="3.8" ry="2.6"/>
+          <line x1="199.5" y1="142" x2="199.5" y2="178.5"/><path d="M199.5 142 Q205 147 206 153" fill="none"/>
+          <ellipse cx="228" cy="104" rx="3.8" ry="2.6"/><ellipse cx="228" cy="111" rx="3.8" ry="2.6"/><ellipse cx="228" cy="121.5" rx="3.8" ry="2.6"/>
+          <line x1="224.5" y1="104" x2="224.5" y2="133"/>
+          <ellipse cx="228" cy="157.5" rx="3.8" ry="2.6"/><ellipse cx="228" cy="168" rx="3.8" ry="2.6"/><ellipse cx="228" cy="182" rx="3.8" ry="2.6"/>
+          <line x1="231.5" y1="145" x2="231.5" y2="182"/>
+          <ellipse cx="262" cy="107.5" rx="3.8" ry="2.6"/><ellipse cx="262" cy="114.5" rx="3.8" ry="2.6"/><ellipse cx="262" cy="125" rx="3.8" ry="2.6"/>
+          <line x1="258.5" y1="107.5" x2="258.5" y2="135"/>
+          <ellipse cx="262" cy="161" rx="3.8" ry="2.6"/><ellipse cx="262" cy="171.5" rx="3.8" ry="2.6"/><ellipse cx="262" cy="185.5" rx="3.8" ry="2.6"/>
+          <line x1="265.5" y1="148" x2="265.5" y2="185.5"/>
+        </g>
+        <g fill="currentColor" stroke="currentColor" stroke-width="1.1">
+          <ellipse cx="314" cy="111" rx="3.8" ry="2.6"/><ellipse cx="314" cy="118" rx="3.8" ry="2.6"/><ellipse cx="314" cy="125" rx="3.8" ry="2.6"/>
+          <line x1="310.5" y1="111" x2="310.5" y2="136"/>
+          <circle cx="322" cy="111" r="1.2"/><circle cx="322" cy="118" r="1.2"/><circle cx="322" cy="125" r="1.2"/>
+          <ellipse cx="314" cy="161" rx="3.8" ry="2.6"/><ellipse cx="314" cy="171.5" rx="3.8" ry="2.6"/><ellipse cx="314" cy="185.5" rx="3.8" ry="2.6"/>
+          <line x1="317.5" y1="148" x2="317.5" y2="185.5"/>
+          <circle cx="322" cy="161" r="1.2"/><circle cx="322" cy="171.5" r="1.2"/><circle cx="322" cy="185.5" r="1.2"/>
+          <ellipse cx="352" cy="114.5" rx="3.8" ry="2.6"/><ellipse cx="352" cy="121.5" rx="3.8" ry="2.6"/><ellipse cx="352" cy="128.5" rx="3.8" ry="2.6"/>
+          <line x1="348.5" y1="114.5" x2="348.5" y2="139"/><path d="M348.5 139 Q354 134 355 128" fill="none"/>
+          <ellipse cx="352" cy="164.5" rx="3.8" ry="2.6"/><ellipse cx="352" cy="175" rx="3.8" ry="2.6"/><ellipse cx="352" cy="189" rx="3.8" ry="2.6"/>
+          <line x1="346" y1="189" x2="358" y2="189" stroke-width="0.9"/><line x1="355.5" y1="151" x2="355.5" y2="189"/>
+          <ellipse cx="384" cy="118" rx="3.8" ry="2.6"/><ellipse cx="384" cy="125" rx="3.8" ry="2.6"/><ellipse cx="384" cy="132" rx="3.8" ry="2.6"/>
+          <line x1="380.5" y1="118" x2="380.5" y2="142"/>
+          <ellipse cx="384" cy="178.5" rx="3.8" ry="2.6"/><ellipse cx="384" cy="192.5" rx="3.8" ry="2.6"/>
+          <line x1="378" y1="189" x2="390" y2="189" stroke-width="0.9"/><line x1="387.5" y1="162" x2="387.5" y2="192.5"/>
+          <ellipse cx="416" cy="121.5" rx="3.8" ry="2.6"/><ellipse cx="416" cy="128.5" rx="3.8" ry="2.6"/><ellipse cx="416" cy="135.5" rx="3.8" ry="2.6"/>
+          <line x1="412.5" y1="121.5" x2="412.5" y2="145"/>
+          <ellipse cx="416" cy="182" rx="3.8" ry="2.6"/><ellipse cx="416" cy="196" rx="3.8" ry="2.6"/>
+          <line x1="410" y1="189" x2="422" y2="189" stroke-width="0.9"/><line x1="410" y1="196" x2="422" y2="196" stroke-width="0.9"/><line x1="419.5" y1="165" x2="419.5" y2="196"/>
+        </g>
+        <g fill="currentColor" stroke="currentColor" stroke-width="1.1">
+          <ellipse cx="462" cy="125" rx="3.8" ry="2.6" fill="none"/><ellipse cx="462" cy="132" rx="3.8" ry="2.6" fill="none"/>
+          <line x1="458.5" y1="125" x2="458.5" y2="144"/><circle cx="470" cy="125" r="1.2"/><circle cx="470" cy="132" r="1.2"/>
+          <ellipse cx="462" cy="161" rx="3.8" ry="2.6" fill="none"/><ellipse cx="462" cy="171.5" rx="3.8" ry="2.6" fill="none"/>
+          <line x1="465.5" y1="148" x2="465.5" y2="171.5"/><circle cx="470" cy="161" r="1.2"/><circle cx="470" cy="171.5" r="1.2"/>
+          <ellipse cx="502" cy="118" rx="3" ry="2.1"/><ellipse cx="512" cy="114.5" rx="3" ry="2.1"/><ellipse cx="522" cy="111" rx="3" ry="2.1"/><ellipse cx="532" cy="107.5" rx="3" ry="2.1"/>
+          <line x1="505" y1="101" x2="505" y2="118"/><line x1="515" y1="99" x2="515" y2="114.5"/><line x1="525" y1="97" x2="525" y2="111"/><line x1="535" y1="95" x2="535" y2="107.5"/>
+          <line x1="505" y1="101" x2="535" y2="95" stroke-width="2.2"/><line x1="505" y1="104.5" x2="535" y2="98.5" stroke-width="2.2"/><line x1="505" y1="108" x2="535" y2="102" stroke-width="2.2"/>
+          <path d="M 502 122 Q 518 127 533 113" fill="none" stroke-width="0.9"/>
+          <ellipse cx="550" cy="104" rx="3.8" ry="2.6"/><ellipse cx="550" cy="114.5" rx="3.8" ry="2.6"/><line x1="553.5" y1="90" x2="553.5" y2="114.5"/>
+          <ellipse cx="550" cy="168" rx="3.8" ry="2.6"/><ellipse cx="550" cy="182" rx="3.8" ry="2.6"/><line x1="553.5" y1="154" x2="553.5" y2="182"/>
+          <text x="568" y="111" stroke="none" font-family="serif" font-size="13">♮</text>
+          <text x="568" y="128" stroke="none" font-family="serif" font-size="13">♮</text>
+          <ellipse cx="580" cy="107.5" rx="3.8" ry="2.6"/><ellipse cx="580" cy="125" rx="3.8" ry="2.6"/><line x1="583.5" y1="92" x2="583.5" y2="125"/>
+<line x1="45" y1="212" x2="45" y2="304" stroke="currentColor" stroke-width="1.5"/>
+        <g stroke="currentColor" stroke-width="0.85" opacity="0.75">
+          <line x1="45" y1="212" x2="712" y2="212"/><line x1="45" y1="219" x2="712" y2="219"/><line x1="45" y1="226" x2="712" y2="226"/><line x1="45" y1="233" x2="712" y2="233"/><line x1="45" y1="240" x2="712" y2="240"/>
+          <line x1="45" y1="276" x2="712" y2="276"/><line x1="45" y1="283" x2="712" y2="283"/><line x1="45" y1="290" x2="712" y2="290"/><line x1="45" y1="297" x2="712" y2="297"/><line x1="45" y1="304" x2="712" y2="304"/>
+        </g>
+        <text x="49" y="238" fill="currentColor" font-family="serif" font-size="33">𝄞</text>
+        <text x="50" y="300" fill="currentColor" font-family="serif" font-size="28">𝄢</text>
+        <g fill="currentColor" font-family="serif" font-size="13">
+          <text x="74" y="229">♭</text><text x="81" y="218.5">♭</text><text x="88" y="232.5">♭</text><text x="95" y="222">♭</text><text x="102" y="236">♭</text>
+          <text x="74" y="300">♭</text><text x="81" y="289.5">♭</text><text x="88" y="303.5">♭</text><text x="95" y="293">♭</text><text x="102" y="307">♭</text>
+        </g>
+        <line x1="258" y1="212" x2="258" y2="304" stroke="currentColor" stroke-width="1"/>
+        <line x1="408" y1="212" x2="408" y2="304" stroke="currentColor" stroke-width="1"/>
+        <line x1="578" y1="212" x2="578" y2="304" stroke="currentColor" stroke-width="1"/>
+        <line x1="712" y1="212" x2="712" y2="304" stroke="currentColor" stroke-width="1.2"/>
+        <text x="128" y="262" fill="currentColor" font-family="Georgia, serif" font-size="12.5" font-style="italic" font-weight="bold">ff</text>
+        <g stroke="currentColor" stroke-width="0.95" fill="none">
+          <polyline points="196,255 396,259 196,263"/>
+          <polyline points="688,254 426,259 688,264"/>
+        </g>
+        <g fill="currentColor" stroke="currentColor" stroke-width="1.1">
+          <polyline points="134,209 138,202 142,209" fill="none"/>
+          <ellipse cx="138" cy="229.5" rx="3.8" ry="2.6"/><ellipse cx="138" cy="236.5" rx="3.8" ry="2.6"/><ellipse cx="138" cy="243.5" rx="3.8" ry="2.6"/><line x1="134.5" y1="229.5" x2="134.5" y2="252"/>
+          <circle cx="146" cy="229.5" r="1.2"/><circle cx="146" cy="236.5" r="1.2"/>
+          <ellipse cx="138" cy="297" rx="3.8" ry="2.6" fill="none"/><ellipse cx="138" cy="311" rx="3.8" ry="2.6" fill="none"/>
+          <line x1="132" y1="311" x2="144" y2="311" stroke-width="0.9"/><line x1="141.5" y1="280" x2="141.5" y2="311"/>
+          <text x="176" y="233" stroke="none" font-family="serif" font-size="21">𝄢</text>
+          <ellipse cx="204" cy="215.5" rx="3.8" ry="2.6"/><ellipse cx="204" cy="226" rx="3.8" ry="2.6"/><line x1="200.5" y1="215.5" x2="200.5" y2="242"/>
+          <ellipse cx="232" cy="219" rx="3.8" ry="2.6"/><ellipse cx="232" cy="229.5" rx="3.8" ry="2.6"/><line x1="228.5" y1="219" x2="228.5" y2="245"/>
+          <ellipse cx="204" cy="293.5" rx="3.8" ry="2.6" fill="none"/><ellipse cx="204" cy="307.5" rx="3.8" ry="2.6" fill="none"/><line x1="207.5" y1="276" x2="207.5" y2="307.5"/>
+        </g>
+        <g fill="currentColor" stroke="currentColor" stroke-width="1.1">
+          <ellipse cx="276" cy="222.5" rx="3.8" ry="2.6"/><ellipse cx="276" cy="233" rx="3.8" ry="2.6"/><circle cx="284" cy="222.5" r="1.2"/><line x1="272.5" y1="222.5" x2="272.5" y2="246"/>
+          <ellipse cx="312" cy="226" rx="3.8" ry="2.6"/><line x1="308.5" y1="226" x2="308.5" y2="248"/>
+          <ellipse cx="342" cy="229.5" rx="3.8" ry="2.6"/><line x1="338.5" y1="229.5" x2="338.5" y2="250"/>
+          <ellipse cx="374" cy="233" rx="3.8" ry="2.6"/><line x1="377.5" y1="214" x2="377.5" y2="233"/>
+          <ellipse cx="276" cy="290" rx="3.8" ry="2.6" fill="none"/><ellipse cx="276" cy="304" rx="3.8" ry="2.6" fill="none"/><line x1="279.5" y1="273" x2="279.5" y2="304"/>
+          <ellipse cx="342" cy="286.5" rx="3.8" ry="2.6" fill="none"/><ellipse cx="342" cy="300.5" rx="3.8" ry="2.6" fill="none"/><line x1="345.5" y1="270" x2="345.5" y2="300.5"/>
+        </g>
+        <g fill="currentColor" stroke="currentColor" stroke-width="1.1">
+          <ellipse cx="424" cy="236.5" rx="3.8" ry="2.6" fill="none"/><circle cx="432" cy="236.5" r="1.2"/><line x1="427.5" y1="218" x2="427.5" y2="236.5"/>
+          <ellipse cx="468" cy="233" rx="3" ry="2.1"/><ellipse cx="478" cy="229.5" rx="3" ry="2.1"/><ellipse cx="488" cy="226" rx="3" ry="2.1"/><ellipse cx="498" cy="222.5" rx="3" ry="2.1"/>
+          <line x1="471" y1="216" x2="471" y2="233"/><line x1="481" y1="214" x2="481" y2="229.5"/><line x1="491" y1="212" x2="491" y2="226"/><line x1="501" y1="210" x2="501" y2="222.5"/>
+          <line x1="471" y1="216" x2="501" y2="210" stroke-width="2.2"/><line x1="471" y1="219.5" x2="501" y2="213.5" stroke-width="2.2"/><line x1="471" y1="223" x2="501" y2="217" stroke-width="2.2"/>
+          <ellipse cx="520" cy="219" rx="3.8" ry="2.6"/><line x1="523.5" y1="204" x2="523.5" y2="219"/>
+          <text x="540" y="222" stroke="none" font-family="serif" font-size="13">♮</text>
+          <ellipse cx="552" cy="219" rx="3.8" ry="2.6"/><line x1="555.5" y1="204" x2="555.5" y2="219"/>
+          <ellipse cx="424" cy="283" rx="3.8" ry="2.6" fill="none"/><line x1="427.5" y1="266" x2="427.5" y2="283"/>
+          <ellipse cx="494" cy="293.5" rx="3" ry="2.1"/><ellipse cx="504" cy="290" rx="3" ry="2.1"/><ellipse cx="514" cy="286.5" rx="3" ry="2.1"/><ellipse cx="524" cy="283" rx="3" ry="2.1"/>
+          <line x1="497" y1="276" x2="497" y2="293.5"/><line x1="507" y1="274" x2="507" y2="290"/><line x1="517" y1="272" x2="517" y2="286.5"/><line x1="527" y1="270" x2="527" y2="283"/>
+          <line x1="497" y1="276" x2="527" y2="270" stroke-width="2.2"/><line x1="497" y1="279.5" x2="527" y2="273.5" stroke-width="2.2"/><line x1="497" y1="283" x2="527" y2="277" stroke-width="2.2"/>
+          <ellipse cx="552" cy="283" rx="3.8" ry="2.6"/><line x1="555.5" y1="266" x2="555.5" y2="283"/>
+        </g>
+        <g fill="currentColor" stroke="currentColor" stroke-width="1.1">
+          <ellipse cx="596" cy="215.5" rx="3.8" ry="2.6"/><ellipse cx="596" cy="222.5" rx="3.8" ry="2.6"/><circle cx="604" cy="215.5" r="1.2"/>
+          <ellipse cx="622" cy="212" rx="3.8" ry="2.6"/>
+          <line x1="599.5" y1="201" x2="599.5" y2="222.5"/><line x1="625.5" y1="199" x2="625.5" y2="212"/>
+          <line x1="599.5" y1="201" x2="625.5" y2="199" stroke-width="2.4"/><line x1="617" y1="203" x2="625.5" y2="202.3" stroke-width="2.2"/>
+          <line x1="642" y1="205" x2="654" y2="205" stroke-width="0.9"/><ellipse cx="648" cy="205" rx="3.8" ry="2.6" fill="none"/><line x1="644.5" y1="205" x2="644.5" y2="226"/>
+          <ellipse cx="674" cy="212" rx="3.8" ry="2.6"/><ellipse cx="674" cy="222.5" rx="3.8" ry="2.6"/><line x1="670.5" y1="212" x2="670.5" y2="236"/>
+          <text x="692" y="236" stroke="none" font-family="serif" font-size="22">𝄞</text>
+          <ellipse cx="596" cy="286.5" rx="3.8" ry="2.6"/><ellipse cx="596" cy="297" rx="3.8" ry="2.6"/><circle cx="604" cy="286.5" r="1.2"/><line x1="599.5" y1="272" x2="599.5" y2="297"/>
+          <ellipse cx="636" cy="290" rx="3.8" ry="2.6"/><ellipse cx="654" cy="283" rx="3.8" ry="2.6"/>
+          <line x1="639.5" y1="272" x2="639.5" y2="290"/><line x1="657.5" y1="268" x2="657.5" y2="283"/><line x1="639.5" y1="272" x2="657.5" y2="268" stroke-width="2.2"/>
+          <ellipse cx="680" cy="283" rx="3.8" ry="2.6"/><line x1="683.5" y1="266" x2="683.5" y2="283"/>
+        </g>
       </g>
-      <text x="49" y="116" fill="currentColor" font-family="serif" font-size="33">𝄞</text>
-      <text x="50" y="178" fill="currentColor" font-family="serif" font-size="28">𝄢</text>
-      <g fill="currentColor" font-family="serif" font-size="13">
-        <text x="74" y="107">♭</text><text x="81" y="96.5">♭</text><text x="88" y="110.5">♭</text><text x="95" y="100">♭</text><text x="102" y="114">♭</text>
-        <text x="74" y="178">♭</text><text x="81" y="167.5">♭</text><text x="88" y="181.5">♭</text><text x="95" y="171">♭</text><text x="102" y="185">♭</text>
-      </g>
-      <text x="118" y="109" fill="currentColor" font-family="Georgia, serif" font-size="16" font-weight="bold">C</text>
-      <text x="118" y="173" fill="currentColor" font-family="Georgia, serif" font-size="16" font-weight="bold">C</text>
-      <text x="148" y="140" fill="currentColor" font-family="Georgia, serif" font-size="12.5" font-style="italic" font-weight="bold">ff</text>
-      <text x="168" y="140" fill="#d1d5db" font-family="Georgia, serif" font-size="11.5" font-style="italic">well bound throughout.</text>
-      <line x1="298" y1="90" x2="298" y2="182" stroke="currentColor" stroke-width="1"/>
-      <line x1="445" y1="90" x2="445" y2="182" stroke="currentColor" stroke-width="1"/>
-      <line x1="605" y1="90" x2="605" y2="182" stroke="currentColor" stroke-width="1"/>
-      <line x1="712" y1="90" x2="712" y2="182" stroke="currentColor" stroke-width="1.2"/>
-      <!-- Measure 1 -->
-      <g fill="currentColor" stroke="currentColor" stroke-width="1.1">
-        <ellipse cx="154" cy="97" rx="3.8" ry="2.6"/><ellipse cx="154" cy="107.5" rx="3.8" ry="2.6"/><ellipse cx="154" cy="114.5" rx="3.8" ry="2.6"/><ellipse cx="154" cy="121.5" rx="3.8" ry="2.6"/>
-        <line x1="148" y1="125" x2="160" y2="125" stroke-width="0.9"/><line x1="150.5" y1="97" x2="150.5" y2="132"/>
-        <circle cx="162" cy="97" r="1.2"/><circle cx="162" cy="107.5" r="1.2"/><circle cx="162" cy="114.5" r="1.2"/><circle cx="162" cy="121.5" r="1.2"/>
-        <ellipse cx="154" cy="161" rx="3.8" ry="2.6"/><ellipse cx="154" cy="171.5" rx="3.8" ry="2.6"/><ellipse cx="154" cy="185.5" rx="3.8" ry="2.6"/>
-        <line x1="157.5" y1="146" x2="157.5" y2="185.5"/>
-        <circle cx="162" cy="161" r="1.2"/><circle cx="162" cy="171.5" r="1.2"/><circle cx="162" cy="185.5" r="1.2"/>
-        <ellipse cx="196" cy="100.5" rx="3.8" ry="2.6"/><ellipse cx="196" cy="107.5" rx="3.8" ry="2.6"/><ellipse cx="196" cy="118" rx="3.8" ry="2.6"/>
-        <line x1="192.5" y1="100.5" x2="192.5" y2="130"/><path d="M192.5 130 Q198 125 199 119" fill="none"/>
-        <ellipse cx="196" cy="154" rx="3.8" ry="2.6"/><ellipse cx="196" cy="164.5" rx="3.8" ry="2.6"/><ellipse cx="196" cy="178.5" rx="3.8" ry="2.6"/>
-        <line x1="199.5" y1="142" x2="199.5" y2="178.5"/><path d="M199.5 142 Q205 147 206 153" fill="none"/>
-        <ellipse cx="228" cy="104" rx="3.8" ry="2.6"/><ellipse cx="228" cy="111" rx="3.8" ry="2.6"/><ellipse cx="228" cy="121.5" rx="3.8" ry="2.6"/>
-        <line x1="224.5" y1="104" x2="224.5" y2="133"/>
-        <ellipse cx="228" cy="157.5" rx="3.8" ry="2.6"/><ellipse cx="228" cy="168" rx="3.8" ry="2.6"/><ellipse cx="228" cy="182" rx="3.8" ry="2.6"/>
-        <line x1="231.5" y1="145" x2="231.5" y2="182"/>
-        <ellipse cx="262" cy="107.5" rx="3.8" ry="2.6"/><ellipse cx="262" cy="114.5" rx="3.8" ry="2.6"/><ellipse cx="262" cy="125" rx="3.8" ry="2.6"/>
-        <line x1="258.5" y1="107.5" x2="258.5" y2="135"/>
-        <ellipse cx="262" cy="161" rx="3.8" ry="2.6"/><ellipse cx="262" cy="171.5" rx="3.8" ry="2.6"/><ellipse cx="262" cy="185.5" rx="3.8" ry="2.6"/>
-        <line x1="265.5" y1="148" x2="265.5" y2="185.5"/>
-      </g>
-      <!-- Measure 2 -->
-      <g fill="currentColor" stroke="currentColor" stroke-width="1.1">
-        <ellipse cx="314" cy="111" rx="3.8" ry="2.6"/><ellipse cx="314" cy="118" rx="3.8" ry="2.6"/><ellipse cx="314" cy="125" rx="3.8" ry="2.6"/>
-        <line x1="310.5" y1="111" x2="310.5" y2="136"/>
-        <circle cx="322" cy="111" r="1.2"/><circle cx="322" cy="118" r="1.2"/><circle cx="322" cy="125" r="1.2"/>
-        <ellipse cx="314" cy="161" rx="3.8" ry="2.6"/><ellipse cx="314" cy="171.5" rx="3.8" ry="2.6"/><ellipse cx="314" cy="185.5" rx="3.8" ry="2.6"/>
-        <line x1="317.5" y1="148" x2="317.5" y2="185.5"/>
-        <circle cx="322" cy="161" r="1.2"/><circle cx="322" cy="171.5" r="1.2"/><circle cx="322" cy="185.5" r="1.2"/>
-        <ellipse cx="352" cy="114.5" rx="3.8" ry="2.6"/><ellipse cx="352" cy="121.5" rx="3.8" ry="2.6"/><ellipse cx="352" cy="128.5" rx="3.8" ry="2.6"/>
-        <line x1="348.5" y1="114.5" x2="348.5" y2="139"/><path d="M348.5 139 Q354 134 355 128" fill="none"/>
-        <ellipse cx="352" cy="164.5" rx="3.8" ry="2.6"/><ellipse cx="352" cy="175" rx="3.8" ry="2.6"/><ellipse cx="352" cy="189" rx="3.8" ry="2.6"/>
-        <line x1="346" y1="189" x2="358" y2="189" stroke-width="0.9"/><line x1="355.5" y1="151" x2="355.5" y2="189"/>
-        <ellipse cx="384" cy="118" rx="3.8" ry="2.6"/><ellipse cx="384" cy="125" rx="3.8" ry="2.6"/><ellipse cx="384" cy="132" rx="3.8" ry="2.6"/>
-        <line x1="380.5" y1="118" x2="380.5" y2="142"/>
-        <ellipse cx="384" cy="178.5" rx="3.8" ry="2.6"/><ellipse cx="384" cy="192.5" rx="3.8" ry="2.6"/>
-        <line x1="378" y1="189" x2="390" y2="189" stroke-width="0.9"/><line x1="387.5" y1="162" x2="387.5" y2="192.5"/>
-        <ellipse cx="416" cy="121.5" rx="3.8" ry="2.6"/><ellipse cx="416" cy="128.5" rx="3.8" ry="2.6"/><ellipse cx="416" cy="135.5" rx="3.8" ry="2.6"/>
-        <line x1="412.5" y1="121.5" x2="412.5" y2="145"/>
-        <ellipse cx="416" cy="182" rx="3.8" ry="2.6"/><ellipse cx="416" cy="196" rx="3.8" ry="2.6"/>
-        <line x1="410" y1="189" x2="422" y2="189" stroke-width="0.9"/><line x1="410" y1="196" x2="422" y2="196" stroke-width="0.9"/><line x1="419.5" y1="165" x2="419.5" y2="196"/>
-      </g>
-      <!-- Measure 3 -->
-      <g fill="currentColor" stroke="currentColor" stroke-width="1.1">
-        <ellipse cx="462" cy="125" rx="3.8" ry="2.6" fill="none"/><ellipse cx="462" cy="132" rx="3.8" ry="2.6" fill="none"/>
-        <line x1="458.5" y1="125" x2="458.5" y2="144"/><circle cx="470" cy="125" r="1.2"/><circle cx="470" cy="132" r="1.2"/>
-        <ellipse cx="462" cy="161" rx="3.8" ry="2.6" fill="none"/><ellipse cx="462" cy="171.5" rx="3.8" ry="2.6" fill="none"/>
-        <line x1="465.5" y1="148" x2="465.5" y2="171.5"/><circle cx="470" cy="161" r="1.2"/><circle cx="470" cy="171.5" r="1.2"/>
-        <ellipse cx="502" cy="118" rx="3" ry="2.1"/><ellipse cx="512" cy="114.5" rx="3" ry="2.1"/><ellipse cx="522" cy="111" rx="3" ry="2.1"/><ellipse cx="532" cy="107.5" rx="3" ry="2.1"/>
-        <line x1="505" y1="101" x2="505" y2="118"/><line x1="515" y1="99" x2="515" y2="114.5"/><line x1="525" y1="97" x2="525" y2="111"/><line x1="535" y1="95" x2="535" y2="107.5"/>
-        <line x1="505" y1="101" x2="535" y2="95" stroke-width="2.2"/><line x1="505" y1="104.5" x2="535" y2="98.5" stroke-width="2.2"/><line x1="505" y1="108" x2="535" y2="102" stroke-width="2.2"/>
-        <path d="M 502 122 Q 518 127 533 113" fill="none" stroke-width="0.9"/>
-        <ellipse cx="550" cy="104" rx="3.8" ry="2.6"/><ellipse cx="550" cy="114.5" rx="3.8" ry="2.6"/><line x1="553.5" y1="90" x2="553.5" y2="114.5"/>
-        <ellipse cx="550" cy="168" rx="3.8" ry="2.6"/><ellipse cx="550" cy="182" rx="3.8" ry="2.6"/><line x1="553.5" y1="154" x2="553.5" y2="182"/>
-        <text x="568" y="111" stroke="none" font-family="serif" font-size="13">♮</text>
-        <text x="568" y="128" stroke="none" font-family="serif" font-size="13">♮</text>
-        <ellipse cx="580" cy="107.5" rx="3.8" ry="2.6"/><ellipse cx="580" cy="125" rx="3.8" ry="2.6"/><line x1="583.5" y1="92" x2="583.5" y2="125"/>
-     </g>
     </g>
   </svg>
-</div>
+</div> 
 
 
 
