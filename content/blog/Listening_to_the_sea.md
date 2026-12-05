@@ -134,13 +134,17 @@ image: "images/Sea.png"
   <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;"> {{< wave >}}"Surface temperature anomaly: +1.2&nbsp;&deg;C"{{< /wave >}}
   </dd>    
 
+<dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;">
+    <strong>{{< wave >}}The Reckless Diver{{< /wave >}}</strong><br>
+  </dt>
+
+  <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">
+   {{< wave >}}"Borders and data don’t matter when you’re suspended in the crushing, dark abyss."{{< /wave >}} </dd>
 
 </dl>
 
 
 
-  <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>Measurement Sensor</strong></dt>
-  <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;">"Surface temperature anomaly: +1.2&nbsp;&deg;C"</dd>
 
   <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;"><strong>The Reckless Diver</strong></dt>
   <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">"Borders and data don’t matter when you’re suspended in the crushing, dark abyss."</dd>
