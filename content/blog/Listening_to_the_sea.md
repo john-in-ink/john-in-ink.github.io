@@ -74,13 +74,18 @@ image: "images/Sea.png"
   <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;">
     <em style="color: #9ca3af;">{{< wave >}}(scoffs){{< /wave >}}</em> {{< wave >}}"You tally abstractions while I monetize the abyss. Incidentally, this painting is for sale—pure capital for my portfolio, much like the trillion-dollar potential of deep-sea mining waiting to be unlocked."{{< /wave >}}</dd>
 
+ <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;">
+    <strong>{{< wave >}}Greta’s disciple{{< /wave >}}</strong><br>
+  </dt>
+
+  <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">
+    {{< wave >}}<em style="color: #9ca3af;">(snaps back)</em>{{< /wave >}} {{< wave >}}"You reduce a planetary lifeline to a balance sheet, blind to the reality that liquidating the abyss ensures our own extinction!"{{< /wave >}}
+  </dd>
+    
+
 </dl>
 
 
-
-
-  <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;"><strong>The Tycoon</strong></dt>
-  <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(scoffs)</em> "You tally abstractions while I monetize the abyss. Incidentally, this painting is for sale—pure capital for my portfolio, much like the trillion-dollar potential of deep-sea mining waiting to be unlocked."</dd>
 
   <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>Greta’s Disciple</strong></dt>
   <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(snaps back)</em> "You reduce a planetary lifeline to a balance sheet, blind to the reality that liquidating the abyss ensures our own extinction!"</dd>
