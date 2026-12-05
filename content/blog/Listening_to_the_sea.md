@@ -181,6 +181,9 @@ image: "images/Sea.png"
     {{< wave >}}"The abyss is not only a victim, but a judge of our past actions, holding a mirror to our hubris rather than dictating our end. The rising sea levels are a demanding call for accountability." <em style="color: #9ca3af;">(turns away from the crowd, walking silently toward <a href="https://artsandculture.google.com/asset/monk-by-the-sea-caspar-david-friedrich/KwEv_TMiJhn5kA?hl=en)" target="_blank" rel="noopener">Caspar David Friedrich’s 1810 painting, Monk by the Sea</a>)</em>{{< /wave >}}
   </dd>
 
+  <dd style="grid-column: 1 / -1; background-color: transparent; color: #e5e7eb; text-align: centre;">
+   {{< wave >}}<em>(Everyone speaks at once: The Tycoon frantically calculates the devaluation of coastal real estate, while Máni, the Norse Moon God threatens to invoke Poseidon to create a wrathful storm over the Atlantic.)</em>{{< /wave >}} </dd>
+
 
 </dl>
 
@@ -188,8 +191,7 @@ image: "images/Sea.png"
 
 
 
-  <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>The Indigenous Elder</strong><br><em style="color: #9ca3af; font-size: 0.9em;">(bearing a striking, quiet resemblance to David Attenborough)</em></dt>
-  <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;">"The abyss is not only a victim, but a judge of our past actions, holding a mirror to our hubris rather than dictating our end. The rising sea levels are a demanding call for accountability." <em style="color: #9ca3af;">(turns away from the crowd, walking silently toward <a href="https://artsandculture.google.com/asset/monk-by-the-sea-caspar-david-friedrich/KwEv_TMiJhn5kA?hl=en)" target="_blank" rel="noopener">Caspar David Friedrich’s 1810 painting, Monk by the Sea</a>)</em></dd>
+ 
 
   <dd style="grid-column: 1 / -1; margin: 0; padding: 1rem; text-align: center; color: #9ca3af; background-color: transparent;">
     <em>(Everyone speaks at once: The Tycoon frantically calculates the devaluation of coastal real estate, while Máni, the Norse Moon God threatens to invoke Poseidon to create a wrathful storm over the Atlantic.)</em>
