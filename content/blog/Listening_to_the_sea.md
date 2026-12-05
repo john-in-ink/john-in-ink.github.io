@@ -223,8 +223,8 @@ image: "images/Sea.png"
           <line x1="45" y1="90" x2="712" y2="90"/><line x1="45" y1="97" x2="712" y2="97"/><line x1="45" y1="104" x2="712" y2="104"/><line x1="45" y1="111" x2="712" y2="111"/><line x1="45" y1="118" x2="712" y2="118"/>
           <line x1="45" y1="154" x2="712" y2="154"/><line x1="45" y1="161" x2="712" y2="161"/><line x1="45" y1="168" x2="712" y2="168"/><line x1="45" y1="175" x2="712" y2="175"/><line x1="45" y1="182" x2="712" y2="182"/>
         </g>
-        <text x="49" y="116" fill="currentColor" font-family="serif" font-size="33">𝄞</text>
-        <text x="50" y="178" fill="currentColor" font-family="serif" font-size="28">𝄢</text>
+        <text x="49" y="119" fill="currentColor" font-family="serif" font-size="33">𝄞</text>
+        <text x="50" y="181" fill="currentColor" font-family="serif" font-size="28">𝄢</text>
         <g fill="currentColor" font-family="serif" font-size="13">
           <text x="74" y="107">♭</text><text x="81" y="96.5">♭</text><text x="88" y="110.5">♭</text><text x="95" y="100">♭</text><text x="102" y="114">♭</text>
           <text x="74" y="178">♭</text><text x="81" y="167.5">♭</text><text x="88" y="181.5">♭</text><text x="95" y="171">♭</text><text x="102" y="185">♭</text>
