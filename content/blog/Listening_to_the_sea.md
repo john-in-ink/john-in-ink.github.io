@@ -339,11 +339,8 @@ image: "images/Sea.png"
           <ellipse cx="696" cy="182" rx="3.7" ry="2.5"/><ellipse cx="696" cy="206.5" rx="3.7" ry="2.5"/><line x1="699.4" y1="168" x2="699.4" y2="206.5"/>
         </g>
         <!-- System 2 Staves, Clefs & Signatures -->
-        <line x1="45" y1="224" x2="45" y2="316" stroke="currentColor" stroke-width="1.5"/>
-        <g stroke="currentColor" stroke-width="0.85" opacity="0.75">
-          <line x1="45" y1="224" x2="712" y2="224"/><line x1="45" y1="231" x2="712" y2="231"/><line x1="45" y1="238" x2="712" y2="238"/><line x1="45" y1="245" x2="712" y2="245"/><line x1="45" y1="252" x2="712" y2="252"/>
-          <line x1="45" y1="288" x2="712" y2="288"/><line x1="45" y1="295" x2="712" y2="295"/><line x1="45" y1="302" x2="712" y2="302"/><line x1="45" y1="309" x2="712" y2="309"/><line x1="45" y1="316" x2="712" y2="316"/>
-        </g>
+        <text x="49" y="250" fill="currentColor" font-family="serif" font-size="33">𝄞</text>
+        <text x="50" y="312" fill="currentColor" font-family="serif" font-size="28">𝄢</text>
                <!-- Large Vector G Clef & F Clef (System 1) -->
         <g transform="translate(47, 80)" fill="currentColor" stroke="currentColor">
           <circle cx="7.5" cy="46.5" r="2.2" stroke="none"/>
