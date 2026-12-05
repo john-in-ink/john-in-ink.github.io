@@ -172,7 +172,14 @@ image: "images/Sea.png"
   <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">
    {{< wave >}}"Aye. Atlantis is no longer a legend—it’s our future."{{< /wave >}} </dd>
 
+<dt class="ocean-wave-bg" style="padding: 1.25rem 1rem; color: #f3f4f6; margin: 0; text-align: left;">
+    <strong>{{< wave >}}The Indigenous Elder{{< /wave >}}</strong><br>
+    <em style="color: #9ca3af; font-size: 0.9em;">{{< wave >}}(bearing a striking, quiet resemblance to David Attenborough){{< /wave >}}</em>
+  </dt>
 
+  <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;">
+    {{< wave >}}"The abyss is not only a victim, but a judge of our past actions, holding a mirror to our hubris rather than dictating our end. The rising sea levels are a demanding call for accountability." <em style="color: #9ca3af;">(turns away from the crowd, walking silently toward <a href="https://artsandculture.google.com/asset/monk-by-the-sea-caspar-david-friedrich/KwEv_TMiJhn5kA?hl=en)" target="_blank" rel="noopener">Caspar David Friedrich’s 1810 painting, Monk by the Sea</a>)</em>{{< /wave >}}
+  </dd>
 
 
 </dl>
@@ -180,9 +187,6 @@ image: "images/Sea.png"
 
 
 
-
-  <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;"><strong>Blackbeard the Pirate</strong></dt>
-  <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">"Aye. Atlantis is no longer a legend—it’s our future."</dd>
 
   <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>The Indigenous Elder</strong><br><em style="color: #9ca3af; font-size: 0.9em;">(bearing a striking, quiet resemblance to David Attenborough)</em></dt>
   <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;">"The abyss is not only a victim, but a judge of our past actions, holding a mirror to our hubris rather than dictating our end. The rising sea levels are a demanding call for accountability." <em style="color: #9ca3af;">(turns away from the crowd, walking silently toward <a href="https://artsandculture.google.com/asset/monk-by-the-sea-caspar-david-friedrich/KwEv_TMiJhn5kA?hl=en)" target="_blank" rel="noopener">Caspar David Friedrich’s 1810 painting, Monk by the Sea</a>)</em></dd>
