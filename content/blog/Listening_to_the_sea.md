@@ -8,6 +8,10 @@ toc: false
 image: "images/Sea.png"
 ---
 
+{{< wave >}} In a quiet museum gallery, Karl Gussow’s 1879 oil painting, Listening to the Sea, has drawn an unlikely crowd {{< /wave >}}
+
+
+
 In a quiet museum gallery, [Karl Gussow’s 1879 oil painting, Listening to the Sea](https://commons.wikimedia.org/wiki/File:Karl_Gussow_-_Listening_to_the_sea-.jpg), has drawn an unlikely crowd.
 
 <dl style="display: grid; grid-template-columns: 200px 1fr; gap: 0; align-items: stretch; margin: 2rem 0; border: none;">
