@@ -113,13 +113,12 @@ image: "images/Sea.png"
    {{< wave >}}<em style="color: #9ca3af;">(quietly steps forward and hugs the Immortal Jellyfish)</em>{{< /wave >}} </dd>
 
 
+<dd class="ocean-wave-bg" style="grid-column: 1 / -1; margin: 0; padding: 1rem; text-align: center; color: #e5e7eb;"> {{< wave >}}(An awkward silence falls over the gallery){{< /wave >}}
+  </dd>  
 
 </dl>
 
 
-
-  <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>The Climate Refugee</strong><br><em style="color: #9ca3af; font-size: 0.9em;">(from Tuvalu)</em></dt>
-  <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(quietly steps forward and hugs the Immortal Jellyfish)</em></dd>
 
   <dd style="grid-column: 1 / -1; margin: 0; padding: 1rem; text-align: center; color: #9ca3af; background-color: transparent;">
     <em>(An awkward silence falls over the gallery.)</em>
