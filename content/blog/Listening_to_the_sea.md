@@ -71,8 +71,8 @@ image: "images/Sea.png"
     <strong>{{< wave >}}The Tycoon{{< /wave >}}</strong>
   </dt>
 
-  <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;">{{< wave >}}
-    <em style="color: #9ca3af;">(scoffs)</em> "You tally abstractions while I monetize the abyss. Incidentally, this painting is for sale—pure capital for my portfolio, much like the trillion-dollar potential of deep-sea mining waiting to be unlocked."{{< /wave >}}</dd>
+  <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;">
+    <em style="color: #9ca3af;">{{< wave >}}(scoffs){{< /wave >}}</em> {{< wave >}}"You tally abstractions while I monetize the abyss. Incidentally, this painting is for sale—pure capital for my portfolio, much like the trillion-dollar potential of deep-sea mining waiting to be unlocked."{{< /wave >}}</dd>
 
 </dl>
 
