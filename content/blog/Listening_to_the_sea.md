@@ -104,20 +104,19 @@ image: "images/Sea.png"
   <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;"> {{< wave >}}"It’s home. And your greed is scarring it."{{< /wave >}}
   </dd>    
 
+<dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;">
+    <strong>{{< wave >}}The Climate Refugee{{< /wave >}}</strong><br>
+      <em style="color: #9ca3af; font-size: 0.9em;">{{< wave >}}(from Tuvalu){{< /wave >}}</em>
+  </dt>
 
+  <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">
+   {{< wave >}}<em style="color: #9ca3af;">(quietly steps forward and hugs the Immortal Jellyfish)</em>{{< /wave >}} </dd>
 
 
 
 </dl>
 
 
-
-
-
-
-
-  <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;"><strong>The Immortal Jellyfish</strong></dt>
-  <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(interjects)</em> "It’s home. And your greed is scarring it."</dd>
 
   <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>The Climate Refugee</strong><br><em style="color: #9ca3af; font-size: 0.9em;">(from Tuvalu)</em></dt>
   <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(quietly steps forward and hugs the Immortal Jellyfish)</em></dd>
