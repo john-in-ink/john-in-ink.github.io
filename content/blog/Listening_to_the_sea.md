@@ -14,52 +14,23 @@ image: "images/Sea.png"
 <style>
   .ocean-wave-bg {
     background-color: transparent;
-    background-image:
-      /* Top smooth sine wave */
-      url("data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 200 14' preserveAspectRatio='none'%3E%3Cpath d='M0 7 C50 0 50 14 100 7 C150 0 150 14 200 7 L200 14 L0 14 Z' fill='rgba(56,189,248,0.16)'/%3E%3C/svg%3E"),
-      /* Uniform light-blue center */
-      linear-gradient(rgba(56, 189, 248, 0.16), rgba(56, 189, 248, 0.16)),
-      /* Bottom smooth sine wave (phase-shifted) */
-      url("data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 200 14' preserveAspectRatio='none'%3E%3Cpath d='M0 0 L200 0 L200 7 C150 14 150 0 100 7 C50 14 50 0 0 7 Z' fill='rgba(56,189,248,0.16)'/%3E%3C/svg%3E");
-    background-size:
-      200px 14px,
-      100% calc(100% - 28px),
-      200px 14px;
-    background-position:
-      0px 0,
-      0 14px,
-      100px 100%;
-    background-repeat:
-      repeat-x,
-      no-repeat,
-      repeat-x;
+    background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMTE1IiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIj48cGF0aCBkPSJNMCA3IEM1MCAwIDUwIDE0IDEwMCA3IEMxNTAgMCAxNTAgMTQgMjAwIDcgTDIwMCAxMDggQzE1MCAxMTUgMTUwIDEwMSAxMDAgMTA4IEM1MCAxMTUgNTAgMTAxIDAgMTA4IFoiIGZpbGw9InJnYmEoNTYsMTg5LDI0OCwwLjE4KSIvPjwvc3ZnPg==");
+    background-size: 200px 100%;
+    background-repeat: repeat-x;
     animation: ocean-flow 5s linear infinite;
   }
-
-  /* Soften the outer left and right edges */
   dt.ocean-wave-bg {
     border-radius: 12px 0 0 12px;
   }
-
   dd.ocean-wave-bg {
     border-radius: 0 12px 12px 0;
   }
-
   @keyframes ocean-flow {
-    0% {
-      background-position:
-        0px 0,
-        0 14px,
-        100px 100%;
-    }
-    100% {
-      background-position:
-        200px 0,
-        0 14px,
-        300px 100%;
-    }
+    0% { background-position: 0px 0; }
+    100% { background-position: 200px 0; }
   }
 </style>
+
 
 
 
