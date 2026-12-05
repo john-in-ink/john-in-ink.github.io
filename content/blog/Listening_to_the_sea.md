@@ -80,17 +80,12 @@ In a quiet museum gallery, [Karl Gussow’s 1879 oil painting, Listening to the 
    <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>The Maestro</strong></dt>
   <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(walks calmly to a grand piano in the corner of the gallery and begins playing Edward MacDowell’s "To the Sea")</em> </dd>
 
-
-
-
-
-
-
-
-
-
-
 </dl>
+
+
+
+
+
 
 <div style="width: 100%; margin: 2.5rem 0;">
 <svg viewBox="0 0 720 260" xmlns="http://w3.org" style="width: 100%; height: auto; display: block;">
@@ -118,34 +113,34 @@ In a quiet museum gallery, [Karl Gussow’s 1879 oil painting, Listening to the 
     <text x="51" y="148" fill="currentColor" font-family="serif" font-size="28">𝄢</text>
     <text x="77" y="76" fill="currentColor" font-family="serif" font-size="12">♭♭♭♭♭</text>
     <text x="77" y="140" fill="currentColor" font-family="serif" font-size="12">♭♭♭♭♭</text>
-    <text x="118" y="73" fill="currentColor" font-family="Georgia, serif" font-size="13" font-weight="bold">4</text>
-    <text x="118" y="86" fill="currentColor" font-family="Georgia, serif" font-size="13" font-weight="bold">4</text>
-    <text x="118" y="137" fill="currentColor" font-family="Georgia, serif" font-size="13" font-weight="bold">4</text>
-    <text x="118" y="150" fill="currentColor" font-family="Georgia, serif" font-size="13" font-weight="bold">4</text>
-    <text x="136" y="110" fill="currentColor" font-family="Georgia, serif" font-size="13" font-style="italic" font-weight="bold">ff</text>
-    <text x="156" y="110" fill="#9ca3af" font-family="Georgia, serif" font-size="10.5" font-style="italic">well bound throughout</text>
-    <line x1="335" y1="60" x2="335" y2="152" stroke="currentColor" stroke-width="1"/>
-    <line x1="520" y1="60" x2="520" y2="152" stroke="currentColor" stroke-width="1"/>
+    <text x="129" y="73" fill="currentColor" font-family="Georgia, serif" font-size="13" font-weight="bold">4</text>
+    <text x="129" y="86" fill="currentColor" font-family="Georgia, serif" font-size="13" font-weight="bold">4</text>
+    <text x="129" y="137" fill="currentColor" font-family="Georgia, serif" font-size="13" font-weight="bold">4</text>
+    <text x="129" y="150" fill="currentColor" font-family="Georgia, serif" font-size="13" font-weight="bold">4</text>
+    <text x="148" y="110" fill="currentColor" font-family="Georgia, serif" font-size="13" font-style="italic" font-weight="bold">ff</text>
+    <text x="168" y="110" fill="#9ca3af" font-family="Georgia, serif" font-size="10.5" font-style="italic">well bound throughout</text>
+    <line x1="345" y1="60" x2="345" y2="152" stroke="currentColor" stroke-width="1"/>
+    <line x1="525" y1="60" x2="525" y2="152" stroke="currentColor" stroke-width="1"/>
     <line x1="695" y1="60" x2="695" y2="152" stroke="currentColor" stroke-width="1.2"/>
     <g fill="currentColor" stroke="currentColor" stroke-width="1.2">
-      <ellipse cx="152" cy="63.5" rx="4" ry="2.8"/><ellipse cx="152" cy="70.5" rx="4" ry="2.8"/><ellipse cx="152" cy="77.5" rx="4" ry="2.8"/><line x1="148" y1="63.5" x2="148" y2="98"/>
-      <ellipse cx="152" cy="131" rx="4" ry="2.8"/><ellipse cx="152" cy="145" rx="4" ry="2.8"/><line x1="148" y1="131" x2="148" y2="164"/>
-      <ellipse cx="202" cy="67" rx="4" ry="2.8"/><ellipse cx="202" cy="74" rx="4" ry="2.8"/><ellipse cx="202" cy="81" rx="4" ry="2.8"/><line x1="198" y1="67" x2="198" y2="101"/>
-      <ellipse cx="202" cy="134.5" rx="4" ry="2.8"/><ellipse cx="202" cy="148.5" rx="4" ry="2.8"/><line x1="198" y1="134.5" x2="198" y2="167"/>
-      <ellipse cx="252" cy="70.5" rx="4" ry="2.8"/><ellipse cx="252" cy="77.5" rx="4" ry="2.8"/><ellipse cx="252" cy="84.5" rx="4" ry="2.8"/><line x1="248" y1="70.5" x2="248" y2="104"/>
-      <ellipse cx="252" cy="138" rx="4" ry="2.8"/><ellipse cx="252" cy="152" rx="4" ry="2.8"/><line x1="248" y1="138" x2="248" y2="170"/>
-      <ellipse cx="296" cy="74" rx="4" ry="2.8"/><ellipse cx="296" cy="81" rx="4" ry="2.8"/><line x1="292" y1="74" x2="292" y2="106"/>
-      <ellipse cx="296" cy="141.5" rx="4" ry="2.8"/><line x1="292" y1="141.5" x2="292" y2="170"/>
-      <ellipse cx="358" cy="77.5" rx="4" ry="2.8"/><ellipse cx="358" cy="84.5" rx="4" ry="2.8"/><line x1="354" y1="77.5" x2="354" y2="108"/>
-      <ellipse cx="358" cy="138" rx="4" ry="2.8"/><ellipse cx="358" cy="152" rx="4" ry="2.8"/><line x1="354" y1="138" x2="354" y2="168"/>
-      <ellipse cx="415" cy="74" rx="4" ry="2.8"/><ellipse cx="415" cy="81" rx="4" ry="2.8"/><line x1="411" y1="74" x2="411" y2="105"/>
-      <ellipse cx="415" cy="134.5" rx="4" ry="2.8"/><line x1="411" y1="134.5" x2="411" y2="165"/>
-      <ellipse cx="470" cy="70.5" rx="4" ry="2.8"/><ellipse cx="470" cy="77.5" rx="4" ry="2.8"/><line x1="466" y1="70.5" x2="466" y2="102"/>
-      <ellipse cx="470" cy="131" rx="4" ry="2.8"/><line x1="466" y1="131" x2="466" y2="162"/>
-      <ellipse cx="545" cy="67" rx="4" ry="2.8"/><ellipse cx="545" cy="74" rx="4" ry="2.8"/><ellipse cx="545" cy="81" rx="4" ry="2.8"/><line x1="541" y1="67" x2="541" y2="100"/>
-      <ellipse cx="545" cy="127.5" rx="4" ry="2.8"/><ellipse cx="545" cy="141.5" rx="4" ry="2.8"/><line x1="541" y1="127.5" x2="541" y2="160"/>
-      <ellipse cx="620" cy="74" rx="4" ry="2.8"/><ellipse cx="620" cy="81" rx="4" ry="2.8"/><line x1="616" y1="74" x2="616" y2="105"/>
-      <ellipse cx="620" cy="138" rx="4" ry="2.8"/><ellipse cx="620" cy="152" rx="4" ry="2.8"/><line x1="616" y1="138" x2="616" y2="168"/>
+      <ellipse cx="164" cy="63.5" rx="4" ry="2.8"/><ellipse cx="164" cy="70.5" rx="4" ry="2.8"/><ellipse cx="164" cy="77.5" rx="4" ry="2.8"/><line x1="160" y1="63.5" x2="160" y2="98"/>
+      <ellipse cx="164" cy="131" rx="4" ry="2.8"/><ellipse cx="164" cy="145" rx="4" ry="2.8"/><line x1="160" y1="131" x2="160" y2="164"/>
+      <ellipse cx="212" cy="67" rx="4" ry="2.8"/><ellipse cx="212" cy="74" rx="4" ry="2.8"/><ellipse cx="212" cy="81" rx="4" ry="2.8"/><line x1="208" y1="67" x2="208" y2="101"/>
+      <ellipse cx="212" cy="134.5" rx="4" ry="2.8"/><ellipse cx="212" cy="148.5" rx="4" ry="2.8"/><line x1="208" y1="134.5" x2="208" y2="167"/>
+      <ellipse cx="260" cy="70.5" rx="4" ry="2.8"/><ellipse cx="260" cy="77.5" rx="4" ry="2.8"/><ellipse cx="260" cy="84.5" rx="4" ry="2.8"/><line x1="256" y1="70.5" x2="256" y2="104"/>
+      <ellipse cx="260" cy="138" rx="4" ry="2.8"/><ellipse cx="260" cy="152" rx="4" ry="2.8"/><line x1="256" y1="138" x2="256" y2="170"/>
+      <ellipse cx="306" cy="74" rx="4" ry="2.8"/><ellipse cx="306" cy="81" rx="4" ry="2.8"/><line x1="302" y1="74" x2="302" y2="106"/>
+      <ellipse cx="306" cy="141.5" rx="4" ry="2.8"/><line x1="302" y1="141.5" x2="302" y2="170"/>
+      <ellipse cx="368" cy="77.5" rx="4" ry="2.8"/><ellipse cx="368" cy="84.5" rx="4" ry="2.8"/><line x1="364" y1="77.5" x2="364" y2="108"/>
+      <ellipse cx="368" cy="138" rx="4" ry="2.8"/><ellipse cx="368" cy="152" rx="4" ry="2.8"/><line x1="364" y1="138" x2="364" y2="168"/>
+      <ellipse cx="422" cy="74" rx="4" ry="2.8"/><ellipse cx="422" cy="81" rx="4" ry="2.8"/><line x1="418" y1="74" x2="418" y2="105"/>
+      <ellipse cx="422" cy="134.5" rx="4" ry="2.8"/><line x1="418" y1="134.5" x2="418" y2="165"/>
+      <ellipse cx="476" cy="70.5" rx="4" ry="2.8"/><ellipse cx="476" cy="77.5" rx="4" ry="2.8"/><line x1="472" y1="70.5" x2="472" y2="102"/>
+      <ellipse cx="476" cy="131" rx="4" ry="2.8"/><line x1="472" y1="131" x2="472" y2="162"/>
+      <ellipse cx="550" cy="67" rx="4" ry="2.8"/><ellipse cx="550" cy="74" rx="4" ry="2.8"/><ellipse cx="550" cy="81" rx="4" ry="2.8"/><line x1="546" y1="67" x2="546" y2="100"/>
+      <ellipse cx="550" cy="127.5" rx="4" ry="2.8"/><ellipse cx="550" cy="141.5" rx="4" ry="2.8"/><line x1="546" y1="127.5" x2="546" y2="160"/>
+      <ellipse cx="622" cy="74" rx="4" ry="2.8"/><ellipse cx="622" cy="81" rx="4" ry="2.8"/><line x1="618" y1="74" x2="618" y2="105"/>
+      <ellipse cx="622" cy="138" rx="4" ry="2.8"/><ellipse cx="622" cy="152" rx="4" ry="2.8"/><line x1="618" y1="138" x2="618" y2="168"/>
     </g>
     <line x1="45" y1="178" x2="45" y2="256" stroke="currentColor" stroke-width="1.8"/>
     <path d="M 42 178 Q 31 198 40 217 Q 31 236 42 256" fill="none" stroke="currentColor" stroke-width="1.8"/>
@@ -156,22 +151,23 @@ In a quiet museum gallery, [Karl Gussow’s 1879 oil painting, Listening to the 
     <text x="50" y="204" fill="currentColor" font-family="serif" font-size="33">𝄞</text>
     <text x="51" y="254" fill="currentColor" font-family="serif" font-size="28">𝄢</text>
     <text x="77" y="194" fill="currentColor" font-family="serif" font-size="12">♭♭♭♭♭</text>
-    <line x1="335" y1="178" x2="335" y2="256" stroke="currentColor" stroke-width="1"/>
-    <line x1="520" y1="178" x2="520" y2="256" stroke="currentColor" stroke-width="1"/>
+    <line x1="345" y1="178" x2="345" y2="256" stroke="currentColor" stroke-width="1"/>
+    <line x1="525" y1="178" x2="525" y2="256" stroke="currentColor" stroke-width="1"/>
     <line x1="695" y1="178" x2="695" y2="256" stroke="currentColor" stroke-width="1.2"/>
     <g fill="currentColor" stroke="currentColor" stroke-width="1.2">
-      <ellipse cx="145" cy="185" rx="4" ry="2.8"/><ellipse cx="145" cy="192" rx="4" ry="2.8"/><line x1="141" y1="185" x2="141" y2="215"/>
-      <ellipse cx="215" cy="188.5" rx="4" ry="2.8"/><ellipse cx="215" cy="195.5" rx="4" ry="2.8"/><line x1="211" y1="188.5" x2="211" y2="218"/>
-      <ellipse cx="285" cy="192" rx="4" ry="2.8"/><line x1="281" y1="192" x2="281" y2="220"/>
-      <ellipse cx="375" cy="195.5" rx="4" ry="2.8"/><ellipse cx="375" cy="202.5" rx="4" ry="2.8"/><line x1="371" y1="195.5" x2="371" y2="222"/>
-      <ellipse cx="455" cy="192" rx="4" ry="2.8"/><line x1="451" y1="192" x2="451" y2="220"/>
-      <ellipse cx="565" cy="188.5" rx="4" ry="2.8"/><ellipse cx="565" cy="195.5" rx="4" ry="2.8"/><line x1="561" y1="188.5" x2="561" y2="218"/>
+      <ellipse cx="164" cy="185" rx="4" ry="2.8"/><ellipse cx="164" cy="192" rx="4" ry="2.8"/><line x1="160" y1="185" x2="160" y2="215"/>
+      <ellipse cx="228" cy="188.5" rx="4" ry="2.8"/><ellipse cx="228" cy="195.5" rx="4" ry="2.8"/><line x1="224" y1="188.5" x2="224" y2="218"/>
+      <ellipse cx="292" cy="192" rx="4" ry="2.8"/><line x1="288" y1="192" x2="288" y2="220"/>
+      <ellipse cx="380" cy="195.5" rx="4" ry="2.8"/><ellipse cx="380" cy="202.5" rx="4" ry="2.8"/><line x1="376" y1="195.5" x2="376" y2="222"/>
+      <ellipse cx="460" cy="192" rx="4" ry="2.8"/><line x1="456" y1="192" x2="456" y2="220"/>
+      <ellipse cx="568" cy="188.5" rx="4" ry="2.8"/><ellipse cx="568" cy="195.5" rx="4" ry="2.8"/><line x1="564" y1="188.5" x2="564" y2="218"/>
     </g>
   </g>
 </svg>
 </div>
 
-For years, I listened to the sea through code, running numerical models to monitor the heartbeat of the oceans. A few months back, I finally had the opportunity to float atop the ocean's elastic skin in the North Atlantic. During one of the ocean's violent mood swings, like in Turner’s 1842 painting *Snow Storm*, the skin turned rough—waves and swirling eddies tipping the *R/V Maria S. Merian* like a seesaw. I have had my share of exhilarating experiences, from jumping off the peaks of the Alps and hang gliding in the violent winds of the Baltics, to descending into the cavernous depths of Grotta Gigante. Yet nothing compares to the sheer helplessness and endlessness of floating out at sea—a vulnerability that neither code nor words can replicate. I guess that is what prompted me to diversify the way I listen to the sea, expanding beyond code to experience it through color and piano music. My first ocean painting will perhaps be a replica of **Ivan Aivazovsky’s The Ninth Wave (1850)**. Hope no art forgery officer is reading this!
+
+For years, I listened to the sea through code, running numerical models to monitor the heartbeat of the oceans. A few months back, I finally had the opportunity to float atop the ocean's elastic skin in the North Atlantic. During one of the ocean's violent mood swings, like in Turner’s 1842 painting *Snow Storm*, the skin turned rough—waves and swirling eddies tipping the *R/V Maria S. Merian* like a seesaw. I have had my share of exhilarating experiences, from jumping off the peaks of the Alps and hang gliding in the violent winds of the Baltics, to descending into the cavernous depths of Grotta Gigante. Yet nothing compares to the sheer helplessness and endlessness of floating out at sea—a vulnerability that neither code nor words can replicate. I guess that is what prompted me to diversify the way I listen to the sea, expanding beyond code to experience it through color and piano music. My first ocean painting will perhaps be a replica of [Ivan Aivazovsky’s The Ninth Wave (1850)](https://artsandculture.google.com/asset/the-ninth-wave/jgHuL-7yxgrOSw?hl=en). Hope no art forgery officer is reading this!
 
 
 <div style="width: 100%; margin: 2.5rem 0;">
@@ -186,8 +182,8 @@ For years, I listened to the sea through code, running numerical models to monit
   <text x="51" y="108" fill="currentColor" font-family="serif" font-size="28">𝄢</text>
   <text x="77" y="34" fill="currentColor" font-family="serif" font-size="12">♭♭♭♭♭</text>
   <text x="77" y="100" fill="currentColor" font-family="serif" font-size="12">♭♭♭♭♭</text>
-  <text x="355" y="68" fill="#9ca3af" font-family="Georgia, serif" font-size="11" font-style="italic">diminuendo</text>
-  <text x="555" y="68" fill="currentColor" font-family="Georgia, serif" font-size="13" font-style="italic" font-weight="bold">pp</text>
+  <text x="355" y="75" fill="#9ca3af" font-family="Georgia, serif" font-size="11" font-style="italic">diminuendo</text>
+  <text x="555" y="75" fill="currentColor" font-family="Georgia, serif" font-size="13" font-style="italic" font-weight="bold">pp</text>
   <line x1="330" y1="18" x2="330" y2="112" stroke="currentColor" stroke-width="1"/>
   <line x1="535" y1="18" x2="535" y2="112" stroke="currentColor" stroke-width="1"/>
   <line x1="689" y1="18" x2="689" y2="112" stroke="currentColor" stroke-width="1.2"/>
@@ -211,12 +207,6 @@ For years, I listened to the sea through code, running numerical models to monit
   </g>
 </svg>
 </div>
-
-
-
-
-
-
 
 
 
