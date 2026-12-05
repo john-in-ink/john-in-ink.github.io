@@ -12,8 +12,14 @@ image: "images/Sea.png"
 
 <dl style="display: grid; grid-template-columns: 200px 1fr; gap: 0; align-items: stretch; margin: 2rem 0; border: none;">
 
-  <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;"><strong>The Romantic</strong><br><em style="color: #9ca3af; font-size: 0.9em;">(possessed by the ghost of Lord Byron)</em></dt>
-  <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">"Blasphemy! To Byron, the ocean is dark-heaving, boundless, and sublime. Yet here it is tamed, trapped inside a spiraled shell—as if Eternity could be hushed in porcelain. To me, the ocean is—"</dd>
+  <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;">
+    <strong>The Romantic</strong><br>
+    <em style="color: #9ca3af; font-size: 0.9em;">(possessed by the ghost of Lord Byron)</em>
+  </dt>
+
+  <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">
+    {{< wave >}}"Blasphemy! To Byron, the ocean is dark-heaving, boundless, and sublime. Yet here it is tamed, trapped inside a spiraled shell—as if Eternity could be hushed in porcelain. To me, the ocean is—"{{< /wave >}}
+  </dd>
 
   <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>The Oceanographer</strong><br><em style="color: #9ca3af; font-size: 0.9em;">(obsessed with the works of Walter Munk)</em></dt>
   <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;">"—a massive, dynamic fluid governed by physical laws, from Ekman spirals to Sverdrup balance. And entirely indifferent to the poetic whims of Lord Byron."</dd>
