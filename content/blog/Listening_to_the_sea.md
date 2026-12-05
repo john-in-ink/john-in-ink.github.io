@@ -81,6 +81,50 @@ In a quiet museum gallery, [Karl Gussow’s 1879 oil painting, Listening to the 
   <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(walks calmly to a grand piano in the corner of the gallery and begins playing Edward MacDowell’s "To the Sea")</em> </dd>
 
 
-<div style="max-width: 720px; margin: 2.5rem auto; -webkit-mask-image: linear-gradient(to bottom, black 50%, transparent 100%); mask-image: linear-gradient(to bottom, black 50%, transparent 100%);">
-  <img src="/images/first-system.png" alt="Edward MacDowell - To the Sea (opening system)" style="width: 100%; height: auto; display: block; filter: invert(0.92); mix-blend-mode: screen;">
+<link rel="stylesheet" href="https://jsdelivr.net">
+<script src="https://jsdelivr.net"></script>
+
+<div style="max-width: 720px; margin: 2.5rem auto;">
+  <!-- Sheet music rendered in off-white, fading smoothly into the second system -->
+  <div id="macdowell-start" style="-webkit-mask-image: linear-gradient(to bottom, black 48%, transparent 100%); mask-image: linear-gradient(to bottom, black 48%, transparent 100%);"></div>
+
+  <!-- Dark-mode playable Grand Piano audio bar -->
+  <div id="macdowell-audio" style="margin-top: 0.75rem; filter: invert(0.88) hue-rotate(180deg); opacity: 0.85;"></div>
 </div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const firstSystemABC = `
+X:1
+T:Morceau in Db Major — "To the Sea"
+C:Edward MacDowell, Op. 55 No. 1
+M:4/4
+L:1/8
+Q:"With dignity and breadth" 1/4=56
+K:Db
+%%staves {RH LH}
+V:RH clef=treble
+!ff! [F2A2d2f2] [F3/2A3/2d3/2f3/2][EAce] [D2F2B2d2] [C2E2A2c2] | [B,3D3G3B3] (C/D/E/F/) [=B,2D2G2=B2] [C2E2A2c2] | [D2F2A2d2] [D3/2F3/2A3/2d3/2][CF=Ac] [B,2D2G2B2] [B,2D2F2B2] |
+[E2G2B2e2] [E3/2G3/2B3/2e3/2][DFAd] [C2E2A2c2] [B,2D2G2B2] | [A,3C3F3A3] (B,/C/D/E/) [A,2C2F2A2] [G,2B,2E2G2] | [F,2A,2D2F2] [G,2B,2E2G2] [A,4C4F4A4] |
+V:LH clef=bass
+!ff! [D,,2A,,2D,2] [D,,3/2A,,3/2D,3/2][E,,A,,E,] [F,,2B,,2F,2] [A,,2E,2A,2] | [G,,3D,3G,3] z [G,,,2G,,2] [A,,,2A,,2] | [B,,,2F,,2B,,2] [B,,,3/2F,,3/2B,,3/2][F,,,F,,] [G,,,2D,2G,,2] [B,,,2F,,2B,,2] |
+[E,,2B,,2E,2] [E,,3/2B,,3/2E,3/2][F,,B,,F,] [A,,2E,2A,2] [G,,2D,2G,2] | [F,,3C,3F,3] z [F,,,2F,,2] [G,,,2G,,2] | [A,,,2D,,2A,,2] [G,,,2E,,2G,,2] [F,,,4C,,4F,,4] |
+`;
+
+    const visualObj = ABCJS.renderAbc("macdowell-start", firstSystemABC, {
+      responsive: "resize",
+      foregroundColor: "#e5e7eb"
+    })[0];
+
+    if (ABCJS.synth.supportsAudio()) {
+      const synthControl = new ABCJS.synth.SynthController();
+      synthControl.load("#macdowell-audio", null, {
+        displayPlay: true,
+        displayProgress: true,
+        displayClock: true
+      });
+      synthControl.setTune(visualObj, false, { program: 0 });
+    }
+  });
+</script>
+
