@@ -441,71 +441,14 @@ image: "images/Sea.png"
 
 
 
+<dl style="display: grid; grid-template-columns: 200px 1fr; gap: 0; align-items: stretch; margin: 2rem 0; border: none;">
+
+<dd style="grid-column: 1 / -1; background-color: transparent; color: #e5e7eb; text-align: centre;">
+   {{< wave >}}<em>For years, I listened to the sea through code, running numerical models to monitor the heartbeat of the oceans. A few months back, I finally had the opportunity to float atop the ocean's elastic skin in the North Atlantic. During one of the ocean's violent mood swings, like [Ivan Aivazovsky’s Ship in the Stormy Sea (1887)](https://commons.wikimedia.org/wiki/File:Ivan_Aivazovsky_-_Ship_in_the_Stormy_Sea.jpg), the skin turned rough—waves and swirling eddies tipping the R/V Maria S. Merian like a seesaw. I have had my share of exhilarating experiences, from jumping off the peaks of the Alps and hang gliding in the violent winds of the Baltics, to descending into the cavernous depths of Grotta Gigante. Yet nothing compares to the sheer helplessness and endlessness of floating out at sea—a vulnerability that neither code nor words can replicate. I guess that is what prompted me to diversify the way I listen to the sea, expanding beyond code to experience it through color and piano music. My first ocean painting will perhaps be a replica of [Turner’s Slave Ship (1840)](https://collections.mfa.org/objects/31102/slave-ship-slavers-throwing-overboard-the-dead-and-dying-t). Hope no art forgery officer is reading this! </em>{{< /wave >}} </dd>
 
 
 
-<style>
-  @keyframes drift-float {
-    0%, 100% { transform: translateY(0px) rotate(0deg); }
-    50% { transform: translateY(-6px) rotate(3deg); }
-  }
-  @keyframes crab-scuttle {
-    0%, 100% { transform: translateX(0px); }
-    50% { transform: translateX(8px); }
-  }
-  .sea-creature-float {
-    animation: drift-float 6s ease-in-out infinite;
-    transform-origin: center;
-  }
-  .sea-creature-crab {
-    animation: crab-scuttle 5s ease-in-out infinite;
-  }
-</style>
-<div style="position: relative; margin: 2rem 0; padding: 1.25rem 0.5rem;">
-  <!-- Top-Right Drifting Octopus -->
-  <svg viewBox="0 0 80 70" xmlns="http://w3.org" aria-hidden="true" class="sea-creature-float" style="position: absolute; top: -14px; right: 6px; width: 68px; height: auto; pointer-events: none; opacity: 0.22; color: #7dd3fc;">
-    <g transform="translate(40, 28) scale(1.35)" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
-      <path d="M -8,-2 C -10,-15 10,-15 8,-2 C 7,3 4,5 5,8"/>
-      <path d="M -5,8 C -4,5 -7,3 -8,-2"/>
-      <circle cx="-3" cy="-3" r="0.9" fill="currentColor" stroke="none"/>
-      <circle cx="3" cy="-3" r="0.9" fill="currentColor" stroke="none"/>
-      <path d="M -6,7 C -14,10 -18,17 -24,14 C -27,12 -25,9 -22,11"/>
-      <path d="M -3,8 C -8,14 -11,21 -16,20"/>
-      <path d="M 0,8 C 0,15 -2,21 2,22"/>
-      <path d="M 3,8 C 8,14 11,21 16,20"/>
-      <path d="M 6,7 C 14,10 18,17 24,14 C 27,12 25,9 22,11"/>
-    </g>
-  </svg>
-  <!-- Your Exact Paragraph -->
-  <p style="position: relative; z-index: 1; margin: 0;">
-    For years, I listened to the sea through code, running numerical models to monitor the heartbeat of the oceans. A few months back, I finally had the opportunity to float atop the ocean's elastic skin in the North Atlantic. During one of the ocean's violent mood swings, like <a href="https://wikimedia.org">Ivan Aivazovsky’s Ship in the Stormy Sea (1887)</a>, the skin turned rough—waves and swirling eddies tipping the R/V Maria S. Merian like a seesaw. I have had my share of exhilarating experiences, from jumping off the peaks of the Alps and hang gliding in the violent winds of the Baltics, to descending into the cavernous depths of Grotta Gigante. Yet nothing compares to the sheer helplessness and endlessness of floating out at sea—a vulnerability that neither code nor words can replicate. I guess that is what prompted me to diversify the way I listen to the sea, expanding beyond code to experience it through color and piano music. My first ocean painting will perhaps be a replica of <a href="https://mfa.org">Turner’s Slave Ship (1840)</a>. Hope no art forgery officer is reading this!
-  </p>
-  <!-- Bottom Row: Starfish (Left) & Scuttling Crab (Right) -->
-  <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 0.75rem; padding: 0 0.5rem; pointer-events: none; opacity: 0.35; color: #7dd3fc;">
-    <svg viewBox="0 0 40 40" xmlns="http://w3.org" aria-hidden="true" class="sea-creature-float" style="width: 30px; height: 30px;">
-      <g transform="translate(20, 20) rotate(-14)" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round">
-        <path d="M 0,-13 L 3.2,-4.2 L 12.5,-4 L 5.2,1.8 L 7.8,10.8 L 0,5.5 L -7.8,10.8 L -5.2,1.8 L -12.5,-4 L -3.2,-4.2 Z"/>
-        <circle cx="0" cy="0" r="1.1" fill="currentColor" stroke="none"/>
-      </g>
-    </svg>
-    <svg viewBox="0 0 46 34" xmlns="http://w3.org" aria-hidden="true" class="sea-creature-crab" style="width: 38px; height: 28px;">
-      <g transform="translate(23, 19)" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
-        <ellipse cx="0" cy="2" rx="8.5" ry="5.5"/>
-        <path d="M -6,-2 C -11,-6 -12,-11 -8,-12 C -6,-12 -6,-9 -8,-8"/>
-        <path d="M 6,-2 C 11,-6 12,-11 8,-12 C 6,-12 6,-9 8,-8"/>
-        <path d="M -8,1 L -14,-1 M -8,3 L -15,3 M -7,5 L -13,7"/>
-        <path d="M 8,1 L 14,-1 M 8,3 L 15,3 M 7,5 L 13,7"/>
-        <circle cx="-3" cy="-3.5" r="0.9" fill="currentColor" stroke="none"/>
-        <circle cx="3" cy="-3.5" r="0.9" fill="currentColor" stroke="none"/>
-      </g>
-    </svg>
-  </div>
-</div>
-
-
-
-For years, I listened to the sea through code, running numerical models to monitor the heartbeat of the oceans. A few months back, I finally had the opportunity to float atop the ocean's elastic skin in the North Atlantic. During one of the ocean's violent mood swings, like [Ivan Aivazovsky’s Ship in the Stormy Sea (1887)](https://commons.wikimedia.org/wiki/File:Ivan_Aivazovsky_-_Ship_in_the_Stormy_Sea.jpg), the skin turned rough—waves and swirling eddies tipping the R/V Maria S. Merian like a seesaw. I have had my share of exhilarating experiences, from jumping off the peaks of the Alps and hang gliding in the violent winds of the Baltics, to descending into the cavernous depths of Grotta Gigante. Yet nothing compares to the sheer helplessness and endlessness of floating out at sea—a vulnerability that neither code nor words can replicate. I guess that is what prompted me to diversify the way I listen to the sea, expanding beyond code to experience it through color and piano music. My first ocean painting will perhaps be a replica of [Turner’s Slave Ship (1840)](https://collections.mfa.org/objects/31102/slave-ship-slavers-throwing-overboard-the-dead-and-dying-t). Hope no art forgery officer is reading this!
-
+</dl>
 
 <div style="width: 100%; margin: 2.5rem 0;">
   <svg viewBox="0 0 740 440" xmlns="http://w3.org" style="width: 100%; height: auto; display: block;">
