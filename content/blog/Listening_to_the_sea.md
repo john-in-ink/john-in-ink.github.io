@@ -33,8 +33,6 @@ image: "images/Sea.png"
 
 <dl style="display: grid; grid-template-columns: 200px 1fr; gap: 0; align-items: stretch; margin: 2rem 0; border: none;">
 
- <dl style="display: grid; grid-template-columns: 200px 1fr; gap: 0; align-items: stretch; margin: 2rem 0; border: none;">
-
   <dt class="ocean-wave-bg" style="padding: 1.25rem 1rem; color: #f3f4f6; margin: 0; text-align: left;">
     <strong>{{< wave >}}The Romantic{{< /wave >}}</strong><br>
     <em style="color: #9ca3af; font-size: 0.9em;">{{< wave >}}(possessed by the ghost of Lord Byron){{< /wave >}}</em>
@@ -68,6 +66,8 @@ image: "images/Sea.png"
   <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">
     {{< wave >}}<em style="color: #9ca3af;">(whispers)</em>{{< /wave >}} {{< wave >}}"The ocean is a taut string, plucked by the silver hand of the moon, its vibrations echoing as tides on a semidiurnal frequency."{{< /wave >}}
   </dd>
+
+</dl>
 
 
 
