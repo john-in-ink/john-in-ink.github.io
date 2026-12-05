@@ -1,122 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
   <style>
-    @keyframes swimRight {
-      0% { transform: translate(-90px, 130px) scale(0.85) rotate(-4deg); opacity: 0; }
-      10% { opacity: 0.24; }
-      50% { transform: translate(400px, 105px) scale(1) rotate(3deg); }
-      90% { opacity: 0.24; }
-      100% { transform: translate(890px, 135px) scale(0.9) rotate(-3deg); opacity: 0; }
-    }
-    @keyframes swimLeft {
-      0% { transform: translate(890px, 430px) scale(-0.85, 0.85) rotate(4deg); opacity: 0; }
-      10% { opacity: 0.24; }
-      50% { transform: translate(400px, 405px) scale(-1, 1) rotate(-3deg); }
-      90% { opacity: 0.24; }
-      100% { transform: translate(-90px, 435px) scale(-0.9, 0.9) rotate(3deg); opacity: 0; }
-    }
-    @keyframes riseUp {
-      0% { transform: translate(115px, 640px) scale(0.75); opacity: 0; }
-      12% { opacity: 0.24; }
-      50% { transform: translate(100px, 310px) scale(0.95); }
-      88% { opacity: 0.24; }
-      100% { transform: translate(120px, -80px) scale(1.05); opacity: 0; }
-    }
-    @keyframes riseUpRight {
-      0% { transform: translate(685px, 640px) scale(0.8); opacity: 0; }
-      12% { opacity: 0.24; }
-      50% { transform: translate(700px, 300px) scale(1); }
-      88% { opacity: 0.24; }
-      100% { transform: translate(680px, -80px) scale(1.1); opacity: 0; }
-    }
-    @keyframes diagFloat {
-      0% { transform: translate(-70px, 530px) scale(0.75) rotate(-15deg); opacity: 0; }
-      12% { opacity: 0.22; }
-      88% { opacity: 0.22; }
-      100% { transform: translate(870px, 70px) scale(1.1) rotate(25deg); opacity: 0; }
-    }
-    @keyframes scuttleFloor {
-      0% { transform: translate(-80px, 555px) scale(0.85); opacity: 0; }
-      10% { opacity: 0.26; }
-      90% { opacity: 0.26; }
-      100% { transform: translate(880px, 555px) scale(0.85); opacity: 0; }
-    }
-    .c-right { animation: swimRight 28s infinite linear; }
-    .c-left { animation: swimLeft 30s infinite linear; }
-    .c-rise-l { animation: riseUp 25s infinite linear; }
-    .c-rise-r { animation: riseUpRight 27s infinite linear; }
-    .c-diag { animation: diagFloat 32s infinite linear; }
-    .c-floor { animation: scuttleFloor 26s infinite linear; }
+    @keyframes swimUp { 0% { transform: translate(400px, 300px) scale(0.35); opacity: 0; } 15% { opacity: 0.16; } 85% { opacity: 0.16; } 100% { transform: translate(400px, -60px) scale(1.45); opacity: 0; } }
+    @keyframes swimDown { 0% { transform: translate(400px, 300px) scale(0.35); opacity: 0; } 15% { opacity: 0.16; } 85% { opacity: 0.16; } 100% { transform: translate(400px, 660px) scale(1.45); opacity: 0; } }
+    @keyframes swimLeft { 0% { transform: translate(400px, 300px) scale(0.35); opacity: 0; } 15% { opacity: 0.16; } 85% { opacity: 0.16; } 100% { transform: translate(-60px, 300px) scale(1.45); opacity: 0; } }
+    @keyframes swimRight { 0% { transform: translate(400px, 300px) scale(0.35); opacity: 0; } 15% { opacity: 0.16; } 85% { opacity: 0.16; } 100% { transform: translate(860px, 300px) scale(1.45); opacity: 0; } }
+    @keyframes swimDiagUL { 0% { transform: translate(400px, 300px) scale(0.35) rotate(-15deg); opacity: 0; } 15% { opacity: 0.16; } 85% { opacity: 0.16; } 100% { transform: translate(-60px, -60px) scale(1.45) rotate(-15deg); opacity: 0; } }
+    @keyframes swimDiagUR { 0% { transform: translate(400px, 300px) scale(0.35) rotate(15deg); opacity: 0; } 15% { opacity: 0.16; } 85% { opacity: 0.16; } 100% { transform: translate(860px, -60px) scale(1.45) rotate(15deg); opacity: 0; } }
+    @keyframes swimDiagDL { 0% { transform: translate(400px, 300px) scale(0.35) rotate(15deg); opacity: 0; } 15% { opacity: 0.16; } 85% { opacity: 0.16; } 100% { transform: translate(-60px, 660px) scale(1.45) rotate(15deg); opacity: 0; } }
+    @keyframes swimDiagDR { 0% { transform: translate(400px, 300px) scale(0.35) rotate(-15deg); opacity: 0; } 15% { opacity: 0.16; } 85% { opacity: 0.16; } 100% { transform: translate(860px, 660px) scale(1.45) rotate(-15deg); opacity: 0; } }
+    .s-up { fill: none; stroke: #38bdf8; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; transform-origin: center; animation: swimUp 25s infinite linear; }
+    .s-down { fill: none; stroke: #38bdf8; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; transform-origin: center; animation: swimDown 29s infinite linear; }
+    .s-left { fill: none; stroke: #7dd3fc; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; transform-origin: center; animation: swimLeft 27s infinite linear; }
+    .s-right { fill: none; stroke: #7dd3fc; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; transform-origin: center; animation: swimRight 30s infinite linear; }
+    .s-ul { fill: none; stroke: #38bdf8; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; transform-origin: center; animation: swimDiagUL 28s infinite linear; }
+    .s-ur { fill: none; stroke: #7dd3fc; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; transform-origin: center; animation: swimDiagUR 26s infinite linear; }
+    .s-dl { fill: none; stroke: #7dd3fc; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; transform-origin: center; animation: swimDiagDL 29s infinite linear; }
+    .s-dr { fill: none; stroke: #38bdf8; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; transform-origin: center; animation: swimDiagDR 27s infinite linear; }
   </style>
-  <!-- Detailed Octopus Swimming Right -->
-  <g class="c-right" style="animation-delay: 0s;" fill="none" stroke="#7dd3fc" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M -22,-12 C -38,-48 18,-68 34,-34 C 42,-16 28,2 14,10" stroke-width="1.6"/>
-    <path d="M -12,-22 C -16,-40 6,-48 16,-32" stroke-width="0.9"/>
-    <ellipse cx="-12" cy="-34" rx="2.5" ry="1.5" transform="rotate(-25 -12 -34)" stroke-width="0.9"/>
-    <ellipse cx="6" cy="-42" rx="3" ry="1.8" transform="rotate(-15 6 -42)" stroke-width="0.9"/>
-    <path d="M -22,-12 C -26,-2 -20,8 -10,12" stroke-width="1.5"/>
-    <ellipse cx="-14" cy="-2" rx="4" ry="3" stroke-width="1.2"/>
-    <line x1="-16" y1="-2" x2="-12" y2="-2" stroke-width="1.5"/>
-    <ellipse cx="2" cy="1" rx="3.8" ry="2.8" stroke-width="1.2"/>
-    <line x1="0" y1="1" x2="4" y2="1" stroke-width="1.5"/>
-    <path d="M -18,9 C -42,14 -64,34 -86,24 C -98,18 -92,6 -80,12" stroke-width="1.5"/>
-    <path d="M -14,12 C -36,28 -52,56 -78,52 C -90,50 -86,38 -76,42" stroke-width="1.4"/>
-    <path d="M -8,14 C -22,38 -28,68 -52,74 C -62,76 -62,64 -52,64" stroke-width="1.4"/>
-    <path d="M -2,15 C -6,42 2,72 -18,86 C -26,92 -32,82 -24,76" stroke-width="1.3"/>
-    <path d="M 4,14 C 12,40 28,64 16,84 C 10,92 0,86 6,78" stroke-width="1.3"/>
-    <path d="M 10,12 C 28,32 52,48 48,70 C 46,80 34,76 38,66" stroke-width="1.4"/>
-    <path d="M 14,9 C 38,20 66,26 74,46 C 78,56 66,58 64,48" stroke-width="1.4"/>
-    <path d="M 16,5 C 42,6 68,-4 86,10 C 94,16 86,26 78,18" stroke-width="1.3"/>
-    <circle cx="-32" cy="15" r="1.4" fill="#7dd3fc" stroke="none"/><circle cx="-46" cy="22" r="1.4" fill="#7dd3fc" stroke="none"/>
-    <circle cx="-28" cy="27" r="1.4" fill="#7dd3fc" stroke="none"/><circle cx="-40" cy="39" r="1.4" fill="#7dd3fc" stroke="none"/>
-    <circle cx="18" cy="26" r="1.4" fill="#7dd3fc" stroke="none"/><circle cx="33" cy="38" r="1.4" fill="#7dd3fc" stroke="none"/>
-    <circle cx="30" cy="14" r="1.4" fill="#7dd3fc" stroke="none"/><circle cx="48" cy="21" r="1.4" fill="#7dd3fc" stroke="none"/>
-  </g>
-  <!-- Detailed Jellyfish Rising Right -->
-  <g class="c-rise-r" style="animation-delay: 1s;" fill="none" stroke="#38bdf8" stroke-linecap="round">
-    <path d="M -32,0 C -34,-36 34,-36 32,0 C 26,5 20,1 14,4 C 7,7 0,2 -7,4 C -14,6 -20,1 -26,4 C -29,5 -31,2 -32,0 Z" stroke-width="1.5"/>
-    <path d="M -20,-4 C -20,-24 20,-24 20,-4" stroke-width="0.9"/>
-    <path d="M -10,-2 C -10,-20 10,-20 10,-2" stroke-width="0.9"/>
-    <path d="M 0,-26 L 0,2" stroke-width="0.9"/>
-    <path d="M -8,4 C -14,18 -4,30 -10,44 C -14,54 -6,64 -10,74" stroke-width="1.4"/>
-    <path d="M 0,4 C 6,20 -6,34 2,48 C 8,60 -2,72 2,82" stroke-width="1.5"/>
-    <path d="M 8,4 C 14,18 4,30 10,44 C 14,54 6,64 10,74" stroke-width="1.4"/>
-    <path d="M -26,4 C -32,26 -22,48 -28,70 C -34,90 -24,108 -28,124" stroke-width="1"/>
-    <path d="M 26,4 C 32,26 22,48 28,70 C 34,90 24,108 28,124" stroke-width="1"/>
-  </g>
-  <!-- Chambered Nautilus Drifting Diagonally -->
-  <g class="c-diag" style="animation-delay: 3s;" fill="none" stroke="#7dd3fc" stroke-linecap="round">
-    <path d="M 0,0 C 4,-4 10,-2 10,4 C 10,12 0,16 -8,12 C -18,6 -20,-8 -12,-18 C -2,-30 18,-28 26,-14 C 36,4 28,28 8,34 C -16,42 -40,26 -42,0 C -44,-28 -18,-48 10,-46 C 32,-44 46,-26 46,-6 L 26,-14" stroke-width="1.5"/>
-    <path d="M 10,4 Q 16,2 22,6 M -8,12 Q -10,20 -4,26 M -12,-18 Q -22,-18 -28,-10 M 8,-28 Q 10,-38 18,-42 M 26,-14 Q 36,-16 42,-10 M 8,34 Q 12,24 22,22 M -28,24 Q -20,18 -18,10" stroke-width="0.9"/>
-  </g>
-  <!-- Spiny Starfish Rising Left -->
-  <g class="c-rise-l" style="animation-delay: 2s;" fill="none" stroke="#bae6fd" stroke-linejoin="round">
-    <path d="M 0,-34 C 4,-20 7,-12 10,-10 C 14,-9 24,-12 34,-11 C 24,-3 16,2 14,6 C 13,10 18,20 22,30 C 12,23 5,17 0,17 C -5,17 -12,23 -22,30 C -18,20 -13,10 -14,6 C -16,2 -24,-3 -34,-11 C -24,-12 -14,-9 -10,-10 C -7,-12 -4,-20 0,-34 Z" stroke-width="1.5"/>
-    <polygon points="0,-6 6,-2 4,5 -4,5 -6,-2" stroke-width="0.9"/>
-    <circle cx="0" cy="-14" r="1.3" fill="#bae6fd" stroke="none"/><circle cx="0" cy="-22" r="1.2" fill="#bae6fd" stroke="none"/>
-    <circle cx="13" cy="-4" r="1.3" fill="#bae6fd" stroke="none"/><circle cx="22" cy="-7" r="1.2" fill="#bae6fd" stroke="none"/>
-    <circle cx="9" cy="11" r="1.3" fill="#bae6fd" stroke="none"/><circle cx="15" cy="19" r="1.2" fill="#bae6fd" stroke="none"/>
-    <circle cx="-9" cy="11" r="1.3" fill="#bae6fd" stroke="none"/><circle cx="-15" cy="19" r="1.2" fill="#bae6fd" stroke="none"/>
-    <circle cx="-13" cy="-4" r="1.3" fill="#bae6fd" stroke="none"/><circle cx="-22" cy="-7" r="1.2" fill="#bae6fd" stroke="none"/>
-  </g>
-  <!-- Jointed Crab Scuttling Along Floor -->
-  <g class="c-floor" style="animation-delay: 0s;" fill="none" stroke="#7dd3fc" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M -24,0 C -26,-14 26,-14 24,0 C 22,12 -22,12 -24,0 Z" stroke-width="1.6"/>
-    <path d="M -24,-2 L -28,-4 L -25,-6 L -28,-8 L -23,-9 M 24,-2 L 28,-4 L 25,-6 L 28,-8 L 23,-9" stroke-width="1.1"/>
-    <line x1="-8" y1="-10" x2="-10" y2="-16" stroke-width="1.3"/><circle cx="-10" cy="-17" r="1.8" fill="#7dd3fc"/>
-    <line x1="8" y1="-10" x2="10" y2="-16" stroke-width="1.3"/><circle cx="10" cy="-17" r="1.8" fill="#7dd3fc"/>
-    <path d="M -20,-6 L -34,-12 L -38,-22 C -46,-26 -48,-16 -40,-14 C -46,-10 -42,-4 -35,-10 L -24,-4" stroke-width="1.5"/>
-    <path d="M 20,-6 L 34,-12 L 38,-22 C 46,-26 48,-16 40,-14 C 46,-10 42,-4 35,-10 L 24,-4" stroke-width="1.5"/>
-    <path d="M -23,1 L -38,-2 L -46,6 M -21,4 L -36,5 L -44,14 M -18,7 L -31,11 L -36,20" stroke-width="1.4"/>
-    <path d="M 23,1 L 38,-2 L 46,6 M 21,4 L 36,5 L 44,14 M 18,7 L 31,11 L 36,20" stroke-width="1.4"/>
-  </g>
-  <!-- Second Octopus Swimming Left -->
-  <g class="c-left" style="animation-delay: 8s;" fill="none" stroke="#38bdf8" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M -22,-12 C -38,-48 18,-68 34,-34 C 42,-16 28,2 14,10" stroke-width="1.6"/>
-    <ellipse cx="-14" cy="-2" rx="4" ry="3" stroke-width="1.2"/>
-    <ellipse cx="2" cy="1" rx="3.8" ry="2.8" stroke-width="1.2"/>
-    <path d="M -18,9 C -42,14 -64,34 -86,24 C -98,18 -92,6 -80,12" stroke-width="1.5"/>
-    <path d="M -14,12 C -36,28 -52,56 -78,52 C -90,50 -86,38 -76,42" stroke-width="1.4"/>
-    <path d="M -8,14 C -22,38 -28,68 -52,74 C -62,76 -62,64 -52,64" stroke-width="1.4"/>
-    <path d="M 4,14 C 12,40 28,64 16,84 C 10,92 0,86 6,78" stroke-width="1.3"/>
-    <path d="M 10,12 C 28,32 52,48 48,70 C 46,80 34,76 38,66" stroke-width="1.4"/>
-    <path d="M 14,9 C 38,20 66,26 74,46 C 78,56 66,58 64,48" stroke-width="1.4"/>
-  </g>
+  <!-- Wave Tier 1 -->
+  <path class="s-up" style="animation-delay: 0s;" d="M-22 0 C-24-28 24-28 22 0 C17 4 12 0 7 3 C2 6-2 6-7 3 C-12 0-17 4-22 0 Z M-13-3 C-13-17 13-17 13-3 M-6-2 C-6-15 6-15 6-2 M-6 3 C-11 14-3 24-8 36 M0 3 C4 16-4 28 1 40 M6 3 C11 14 3 24 8 36 M-18 3 C-23 20-15 36-20 50 M18 3 C23 20 15 36 20 50"/>
+  <path class="s-down" style="animation-delay: 4s;" d="M-18 0 C-20-11 20-11 18 0 C16 9-16 9-18 0 Z M-15-5 L-26-10 L-29-18 C-35-21-37-13-30-11 C-35-8-32-3-26-8 L-18-3 M15-5 L26-10 L29-18 C35-21 37-13 30-11 C35-8 32-3 26-8 L18-3 M-17 1 L-29-1 L-35 5 M-16 3 L-27 4 L-33 11 M-13 5 L-23 9 L-27 16 M17 1 L29-1 L35 5 M16 3 L27 4 L33 11 M13 5 L23 9 L27 16 M-6-8 L-8-13 M6-8 L8-13"/>
+  <path class="s-left" style="animation-delay: 2s;" d="M-16-8 C-28-34 13-48 25-24 C31-11 20 2 10 7 M-16-8 C-19-1-14 6-7 9 M-10-1 A2.5 2 0 1 0-10-1.1 M2 1 A2.5 2 0 1 0 2 0.9 M-13 7 C-30 11-46 25-62 18 C-70 14-66 5-57 9 M-10 9 C-26 21-38 41-56 38 C-65 36-62 28-55 31 M-5 10 C-16 28-20 49-38 54 C-45 55-45 46-38 46 M3 10 C9 29 20 46 12 61 C7 67 0 62 4 56 M8 9 C21 23 38 35 35 51 C33 58 25 55 28 48 M11 7 C28 15 48 19 54 34 C57 41 48 42 46 35"/>
+  <path class="s-right" style="animation-delay: 6s;" d="M-16-8 C-28-34 13-48 25-24 C31-11 20 2 10 7 M-16-8 C-19-1-14 6-7 9 M-10-1 A2.5 2 0 1 0-10-1.1 M2 1 A2.5 2 0 1 0 2 0.9 M-13 7 C-30 11-46 25-62 18 C-70 14-66 5-57 9 M-10 9 C-26 21-38 41-56 38 C-65 36-62 28-55 31 M-5 10 C-16 28-20 49-38 54 C-45 55-45 46-38 46 M3 10 C9 29 20 46 12 61 C7 67 0 62 4 56 M8 9 C21 23 38 35 35 51 C33 58 25 55 28 48 M11 7 C28 15 48 19 54 34 C57 41 48 42 46 35"/>
+  <path class="s-ul" style="animation-delay: 3s;" d="M0-24 C3-14 5-8 7-7 C10-6 17-8 24-8 C17-2 11 1 10 4 C9 7 13 14 16 21 C9 16 4 12 0 12 C-4 12-9 16-16 21 C-13 14-9 7-10 4 C-11 1-17-2-24-8 C-17-8-10-6-7-7 C-5-8-3-14 0-24 Z M0-4 L4-1 L3 4 L-3 4 L-4-1 Z"/>
+  <path class="s-ur" style="animation-delay: 8s;" d="M0 0 C3-3 7-1 7 3 C7 9 0 12-6 9 C-13 4-15-6-9-13 C-1-22 13-20 19-10 C26 3 20 20 6 25 C-12 31-29 19-31 0 C-32-20-13-35 7-33 C23-32 33-19 33-4 L19-10 M7 3 Q12 1 16 4 M-6 9 Q-7 15-3 19 M-9-13 Q-16-13-20-7 M6-20 Q7-28 13-31 M19-10 Q26-12 31-7 M6 25 Q9 17 16 16"/>
+  <path class="s-dl" style="animation-delay: 1s;" d="M-22 0 C-24-28 24-28 22 0 C17 4 12 0 7 3 C2 6-2 6-7 3 C-12 0-17 4-22 0 Z M-13-3 C-13-17 13-17 13-3 M-6 3 C-11 14-3 24-8 36 M0 3 C4 16-4 28 1 40 M6 3 C11 14 3 24 8 36 M-18 3 C-23 20-15 36-20 50 M18 3 C23 20 15 36 20 50"/>
+  <path class="s-dr" style="animation-delay: 5s;" d="M-18 0 C-20-11 20-11 18 0 C16 9-16 9-18 0 Z M-15-5 L-26-10 L-29-18 C-35-21-37-13-30-11 C-35-8-32-3-26-8 L-18-3 M15-5 L26-10 L29-18 C35-21 37-13 30-11 C35-8 32-3 26-8 L18-3 M-17 1 L-29-1 L-35 5 M-16 3 L-27 4 L-33 11 M-13 5 L-23 9 L-27 16 M17 1 L29-1 L35 5 M16 3 L27 4 L33 11 M13 5 L23 9 L27 16 M-6-8 L-8-13 M6-8 L8-13"/>
+  <!-- Wave Tier 2 -->
+  <path class="s-up" style="animation-delay: 11s;" d="M0-24 C3-14 5-8 7-7 C10-6 17-8 24-8 C17-2 11 1 10 4 C9 7 13 14 16 21 C9 16 4 12 0 12 C-4 12-9 16-16 21 C-13 14-9 7-10 4 C-11 1-17-2-24-8 C-17-8-10-6-7-7 C-5-8-3-14 0-24 Z M0-4 L4-1 L3 4 L-3 4 L-4-1 Z"/>
+  <path class="s-down" style="animation-delay: 15s;" d="M0 0 C3-3 7-1 7 3 C7 9 0 12-6 9 C-13 4-15-6-9-13 C-1-22 13-20 19-10 C26 3 20 20 6 25 C-12 31-29 19-31 0 C-32-20-13-35 7-33 C23-32 33-19 33-4 L19-10 M7 3 Q12 1 16 4 M-6 9 Q-7 15-3 19 M-9-13 Q-16-13-20-7 M6-20 Q7-28 13-31"/>
+  <path class="s-left" style="animation-delay: 13s;" d="M-22 0 C-24-28 24-28 22 0 C17 4 12 0 7 3 C2 6-2 6-7 3 C-12 0-17 4-22 0 Z M-13-3 C-13-17 13-17 13-3 M-6 3 C-11 14-3 24-8 36 M0 3 C4 16-4 28 1 40 M6 3 C11 14 3 24 8 36"/>
+  <path class="s-right" style="animation-delay: 17s;" d="M-18 0 C-20-11 20-11 18 0 C16 9-16 9-18 0 Z M-15-5 L-26-10 L-29-18 C-35-21-37-13-30-11 C-35-8-32-3-26-8 L-18-3 M15-5 L26-10 L29-18 C35-21 37-13 30-11 C35-8 32-3 26-8 L18-3 M-17 1 L-29-1 L-35 5 M-16 3 L-27 4 L-33 11 M17 1 L29-1 L35 5 M16 3 L27 4 L33 11"/>
+  <path class="s-ul" style="animation-delay: 14s;" d="M-16-8 C-28-34 13-48 25-24 C31-11 20 2 10 7 M-16-8 C-19-1-14 6-7 9 M-10-1 A2.5 2 0 1 0-10-1.1 M2 1 A2.5 2 0 1 0 2 0.9 M-13 7 C-30 11-46 25-62 18 C-70 14-66 5-57 9 M-10 9 C-26 21-38 41-56 38 C-65 36-62 28-55 31 M3 10 C9 29 20 46 12 61 C7 67 0 62 4 56 M8 9 C21 23 38 35 35 51 C33 58 25 55 28 48 M11 7 C28 15 48 19 54 34 C57 41 48 42 46 35"/>
+  <path class="s-ur" style="animation-delay: 19s;" d="M-22 0 C-24-28 24-28 22 0 C17 4 12 0 7 3 C2 6-2 6-7 3 C-12 0-17 4-22 0 Z M-13-3 C-13-17 13-17 13-3 M-6 3 C-11 14-3 24-8 36 M0 3 C4 16-4 28 1 40 M6 3 C11 14 3 24 8 36"/>
+  <path class="s-dl" style="animation-delay: 12s;" d="M0-24 C3-14 5-8 7-7 C10-6 17-8 24-8 C17-2 11 1 10 4 C9 7 13 14 16 21 C9 16 4 12 0 12 C-4 12-9 16-16 21 C-13 14-9 7-10 4 C-11 1-17-2-24-8 C-17-8-10-6-7-7 C-5-8-3-14 0-24 Z M0-4 L4-1 L3 4 L-3 4 L-4-1 Z"/>
+  <path class="s-dr" style="animation-delay: 16s;" d="M-16-8 C-28-34 13-48 25-24 C31-11 20 2 10 7 M-16-8 C-19-1-14 6-7 9 M-10-1 A2.5 2 0 1 0-10-1.1 M2 1 A2.5 2 0 1 0 2 0.9 M-13 7 C-30 11-46 25-62 18 C-70 14-66 5-57 9 M-10 9 C-26 21-38 41-56 38 C-65 36-62 28-55 31 M3 10 C9 29 20 46 12 61 C7 67 0 62 4 56 M8 9 C21 23 38 35 35 51 C33 58 25 55 28 48 M11 7 C28 15 48 19 54 34 C57 41 48 42 46 35"/>
+</svg>
