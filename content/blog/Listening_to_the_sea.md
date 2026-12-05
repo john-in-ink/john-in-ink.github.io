@@ -211,13 +211,11 @@ image: "images/Sea.png"
         <rect x="0" y="0" width="720" height="260" fill="url(#scoreFade)"/>
       </mask>
     </defs>
-
     <g mask="url(#fadeMask)" color="#e5e7eb">
       <!-- Header -->
       <text x="360" y="22" text-anchor="middle" fill="currentColor" font-family="Georgia, serif" font-size="17" font-weight="bold">Morceau in D♭ Major — "To the Sea"</text>
       <text x="695" y="38" text-anchor="end" fill="#9ca3af" font-family="Georgia, serif" font-size="11" font-style="italic">Edward MacDowell, Op. 55 No. 1</text>
       <text x="48" y="48" fill="currentColor" font-family="Georgia, serif" font-size="11.5" font-weight="bold">With dignity and breadth</text>
-
       <!-- System 1 Brace & Staves -->
       <line x1="45" y1="60" x2="45" y2="152" stroke="currentColor" stroke-width="1.8"/>
       <path d="M 42 60 Q 31 83 40 106 Q 31 129 42 152" fill="none" stroke="currentColor" stroke-width="1.8"/>
@@ -225,7 +223,6 @@ image: "images/Sea.png"
         <line x1="45" y1="60" x2="695" y2="60"/><line x1="45" y1="67" x2="695" y2="67"/><line x1="45" y1="74" x2="695" y2="74"/><line x1="45" y1="81" x2="695" y2="81"/><line x1="45" y1="88" x2="695" y2="88"/>
         <line x1="45" y1="124" x2="695" y2="124"/><line x1="45" y1="131" x2="695" y2="131"/><line x1="45" y1="138" x2="695" y2="138"/><line x1="45" y1="145" x2="695" y2="145"/><line x1="45" y1="152" x2="695" y2="152"/>
       </g>
-
       <!-- System 1 Clefs, Key & Time Signature -->
       <text x="50" y="86" fill="currentColor" font-family="serif" font-size="33">𝄞</text>
       <text x="51" y="148" fill="currentColor" font-family="serif" font-size="28">𝄢</text>
@@ -237,42 +234,31 @@ image: "images/Sea.png"
       <text x="129" y="150" fill="currentColor" font-family="Georgia, serif" font-size="13" font-weight="bold">4</text>
       <text x="148" y="110" fill="currentColor" font-family="Georgia, serif" font-size="13" font-style="italic" font-weight="bold">ff</text>
       <text x="168" y="110" fill="#9ca3af" font-family="Georgia, serif" font-size="10.5" font-style="italic">well bound throughout</text>
-
       <!-- System 1 Barlines -->
       <line x1="345" y1="60" x2="345" y2="152" stroke="currentColor" stroke-width="1"/>
       <line x1="525" y1="60" x2="525" y2="152" stroke="currentColor" stroke-width="1"/>
       <line x1="695" y1="60" x2="695" y2="152" stroke="currentColor" stroke-width="1.2"/>
-
       <!-- System 1 Notes -->
       <g fill="currentColor" stroke="currentColor" stroke-width="1.2">
         <ellipse cx="164" cy="63.5" rx="4" ry="2.8"/><ellipse cx="164" cy="70.5" rx="4" ry="2.8"/><ellipse cx="164" cy="77.5" rx="4" ry="2.8"/><line x1="160" y1="63.5" x2="160" y2="98"/>
         <ellipse cx="164" cy="131" rx="4" ry="2.8"/><ellipse cx="164" cy="145" rx="4" ry="2.8"/><line x1="160" y1="131" x2="160" y2="162"/>
-
         <ellipse cx="212" cy="67" rx="4" ry="2.8"/><ellipse cx="212" cy="74" rx="4" ry="2.8"/><ellipse cx="212" cy="81" rx="4" ry="2.8"/><line x1="208" y1="67" x2="208" y2="101"/>
         <ellipse cx="212" cy="134.5" rx="4" ry="2.8"/><ellipse cx="212" cy="148.5" rx="4" ry="2.8"/><line x1="208" y1="134.5" x2="208" y2="164"/>
-
         <ellipse cx="260" cy="70.5" rx="4" ry="2.8"/><ellipse cx="260" cy="77.5" rx="4" ry="2.8"/><ellipse cx="260" cy="84.5" rx="4" ry="2.8"/><line x1="256" y1="70.5" x2="256" y2="104"/>
         <ellipse cx="260" cy="138" rx="4" ry="2.8"/><ellipse cx="260" cy="152" rx="4" ry="2.8"/><line x1="256" y1="138" x2="256" y2="166"/>
-
         <ellipse cx="306" cy="74" rx="4" ry="2.8"/><ellipse cx="306" cy="81" rx="4" ry="2.8"/><line x1="302" y1="74" x2="302" y2="106"/>
         <ellipse cx="306" cy="141.5" rx="4" ry="2.8"/><line x1="302" y1="141.5" x2="302" y2="166"/>
-
         <ellipse cx="368" cy="77.5" rx="4" ry="2.8"/><ellipse cx="368" cy="84.5" rx="4" ry="2.8"/><line x1="364" y1="77.5" x2="364" y2="108"/>
         <ellipse cx="368" cy="138" rx="4" ry="2.8"/><ellipse cx="368" cy="152" rx="4" ry="2.8"/><line x1="364" y1="138" x2="364" y2="165"/>
-
         <ellipse cx="422" cy="74" rx="4" ry="2.8"/><ellipse cx="422" cy="81" rx="4" ry="2.8"/><line x1="418" y1="74" x2="418" y2="105"/>
         <ellipse cx="422" cy="134.5" rx="4" ry="2.8"/><line x1="418" y1="134.5" x2="418" y2="163"/>
-
         <ellipse cx="476" cy="70.5" rx="4" ry="2.8"/><ellipse cx="476" cy="77.5" rx="4" ry="2.8"/><line x1="472" y1="70.5" x2="472" y2="102"/>
         <ellipse cx="476" cy="131" rx="4" ry="2.8"/><line x1="472" y1="131" x2="472" y2="160"/>
-
         <ellipse cx="550" cy="67" rx="4" ry="2.8"/><ellipse cx="550" cy="74" rx="4" ry="2.8"/><ellipse cx="550" cy="81" rx="4" ry="2.8"/><line x1="546" y1="67" x2="546" y2="100"/>
         <ellipse cx="550" cy="127.5" rx="4" ry="2.8"/><ellipse cx="550" cy="141.5" rx="4" ry="2.8"/><line x1="546" y1="127.5" x2="546" y2="158"/>
-
         <ellipse cx="622" cy="74" rx="4" ry="2.8"/><ellipse cx="622" cy="81" rx="4" ry="2.8"/><line x1="618" y1="74" x2="618" y2="105"/>
         <ellipse cx="622" cy="138" rx="4" ry="2.8"/><ellipse cx="622" cy="152" rx="4" ry="2.8"/><line x1="618" y1="138" x2="618" y2="165"/>
       </g>
-
       <!-- System 2 Brace & Complete 5-Line Staves -->
       <line x1="45" y1="172" x2="45" y2="252" stroke="currentColor" stroke-width="1.8"/>
       <path d="M 42 172 Q 31 192 40 212 Q 31 232 42 252" fill="none" stroke="currentColor" stroke-width="1.8"/>
@@ -280,35 +266,27 @@ image: "images/Sea.png"
         <line x1="45" y1="172" x2="695" y2="172"/><line x1="45" y1="179" x2="695" y2="179"/><line x1="45" y1="186" x2="695" y2="186"/><line x1="45" y1="193" x2="695" y2="193"/><line x1="45" y1="200" x2="695" y2="200"/>
         <line x1="45" y1="224" x2="695" y2="224"/><line x1="45" y1="231" x2="695" y2="231"/><line x1="45" y1="238" x2="695" y2="238"/><line x1="45" y1="245" x2="695" y2="245"/><line x1="45" y1="252" x2="695" y2="252"/>
       </g>
-
       <!-- System 2 Clefs & Key Signatures -->
       <text x="50" y="198" fill="currentColor" font-family="serif" font-size="33">𝄞</text>
       <text x="51" y="248" fill="currentColor" font-family="serif" font-size="28">𝄢</text>
       <text x="77" y="188" fill="currentColor" font-family="serif" font-size="12">♭♭♭♭♭</text>
       <text x="77" y="240" fill="currentColor" font-family="serif" font-size="12">♭♭♭♭♭</text>
-
       <!-- System 2 Barlines -->
       <line x1="345" y1="172" x2="345" y2="252" stroke="currentColor" stroke-width="1"/>
       <line x1="525" y1="172" x2="525" y2="252" stroke="currentColor" stroke-width="1"/>
       <line x1="695" y1="172" x2="695" y2="252" stroke="currentColor" stroke-width="1.2"/>
-
       <!-- System 2 Treble & Bass Notes -->
       <g fill="currentColor" stroke="currentColor" stroke-width="1.2">
         <ellipse cx="164" cy="179" rx="4" ry="2.8"/><ellipse cx="164" cy="186" rx="4" ry="2.8"/><line x1="160" y1="179" x2="160" y2="208"/>
         <ellipse cx="164" cy="231" rx="4" ry="2.8"/><ellipse cx="164" cy="245" rx="4" ry="2.8"/><line x1="160" y1="231" x2="160" y2="256"/>
-
         <ellipse cx="228" cy="182.5" rx="4" ry="2.8"/><ellipse cx="228" cy="189.5" rx="4" ry="2.8"/><line x1="224" y1="182.5" x2="224" y2="211"/>
         <ellipse cx="228" cy="234.5" rx="4" ry="2.8"/><line x1="224" y1="234.5" x2="224" y2="256"/>
-
         <ellipse cx="292" cy="186" rx="4" ry="2.8"/><line x1="288" y1="186" x2="288" y2="214"/>
         <ellipse cx="292" cy="238" rx="4" ry="2.8"/><ellipse cx="292" cy="252" rx="4" ry="2.8"/><line x1="288" y1="238" x2="288" y2="258"/>
-
         <ellipse cx="380" cy="189.5" rx="4" ry="2.8"/><ellipse cx="380" cy="196.5" rx="4" ry="2.8"/><line x1="376" y1="189.5" x2="376" y2="216"/>
         <ellipse cx="380" cy="231" rx="4" ry="2.8"/><line x1="376" y1="231" x2="376" y2="256"/>
-
         <ellipse cx="460" cy="186" rx="4" ry="2.8"/><line x1="456" y1="186" x2="456" y2="214"/>
         <ellipse cx="460" cy="238" rx="4" ry="2.8"/><line x1="456" y1="238" x2="456" y2="258"/>
-
         <ellipse cx="568" cy="182.5" rx="4" ry="2.8"/><ellipse cx="568" cy="189.5" rx="4" ry="2.8"/><line x1="564" y1="182.5" x2="564" y2="211"/>
         <ellipse cx="568" cy="231" rx="4" ry="2.8"/><ellipse cx="568" cy="245" rx="4" ry="2.8"/><line x1="564" y1="231" x2="564" y2="256"/>
       </g>
