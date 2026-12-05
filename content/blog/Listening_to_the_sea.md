@@ -223,8 +223,18 @@ image: "images/Sea.png"
           <line x1="45" y1="90" x2="712" y2="90"/><line x1="45" y1="97" x2="712" y2="97"/><line x1="45" y1="104" x2="712" y2="104"/><line x1="45" y1="111" x2="712" y2="111"/><line x1="45" y1="118" x2="712" y2="118"/>
           <line x1="45" y1="154" x2="712" y2="154"/><line x1="45" y1="161" x2="712" y2="161"/><line x1="45" y1="168" x2="712" y2="168"/><line x1="45" y1="175" x2="712" y2="175"/><line x1="45" y1="182" x2="712" y2="182"/>
         </g>
-        <text x="49" y="119" fill="currentColor" font-family="serif" font-size="33">𝄞</text>
-        <text x="50" y="181" fill="currentColor" font-family="serif" font-size="28">𝄢</text>
+                <!-- Large Vector G Clef & F Clef (System 1) -->
+        <g transform="translate(47, 80)" fill="currentColor" stroke="currentColor">
+          <circle cx="7.5" cy="46.5" r="2.2" stroke="none"/>
+          <path d="M 6.5 47 C 7 50.5, 13.5 51, 14 45 L 13 6 C 13 2, 18.5 3.5, 17.5 11 C 16.5 17.5, 5 24, 4.5 32.5 C 4 39, 10.5 42, 16.5 39.5 C 21.5 37.5, 21.5 30, 16 28.5 C 11.5 27.5, 8.5 31, 10 35" fill="none" stroke-width="2" stroke-linecap="round"/>
+        </g>
+        <g transform="translate(47, 153)" fill="currentColor" stroke="currentColor">
+          <circle cx="7.5" cy="8.5" r="3.2" stroke="none"/>
+          <path d="M 5.5 8.5 C 5.5 1.5, 18.5 1, 19.5 10 C 20.5 18, 12.5 24, 4.5 27.5" fill="none" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M 14.5 3 C 18 6, 18 14, 12.5 20" fill="none" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="23" cy="5" r="1.6" stroke="none"/><circle cx="23" cy="12" r="1.6" stroke="none"/>
+        </g>
+        <!-- Large Vector G Clef & F Clef (System 1) -->
         <g fill="currentColor" font-family="serif" font-size="13">
           <text x="74" y="107">♭</text><text x="81" y="96.5">♭</text><text x="88" y="110.5">♭</text><text x="95" y="100">♭</text><text x="102" y="114">♭</text>
           <text x="74" y="178">♭</text><text x="81" y="167.5">♭</text><text x="88" y="181.5">♭</text><text x="95" y="171">♭</text><text x="102" y="185">♭</text>
