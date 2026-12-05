@@ -97,11 +97,24 @@ image: "images/Sea.png"
   <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">
    {{< wave >}}"Sea's empty, but the market's full—gotta pay the diesel somehow."{{< /wave >}} </dd>
 
+<dt class="ocean-wave-bg" style="padding: 1.25rem 1rem; color: #f3f4f6; margin: 0; text-align: left;">
+    <strong>{{< wave >}}The Immortal Jellyfish{{< /wave >}}</strong><br>
+  </dt>
+
+  <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;"> {{< wave >}}"It’s home. And your greed is scarring it."{{< /wave >}}
+  </dd>    
+
+
+
+
+
 </dl>
 
 
-  <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>Crab Fisherman</strong></dt>
-  <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;">"Sea's empty, but the market's full—gotta pay the diesel somehow."</dd>
+
+
+
+
 
   <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;"><strong>The Immortal Jellyfish</strong></dt>
   <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(interjects)</em> "It’s home. And your greed is scarring it."</dd>
