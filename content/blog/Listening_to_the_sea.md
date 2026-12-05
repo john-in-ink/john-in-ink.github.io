@@ -154,17 +154,22 @@ image: "images/Sea.png"
 
   <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">
     <em style="color: #9ca3af;">{{< wave >}}(turning on the Tycoon){{< /wave >}}</em>
-   {{< wave >}}"Borders and data don’t matter when you’re suspended in the crushing, dark abyss."{{< /wave >}} </dd>
+   {{< wave >}}"Shhh!"{{< /wave >}} </dd>
 
+<dt class="ocean-wave-bg" style="padding: 1.25rem 1rem; color: #f3f4f6; margin: 0; text-align: left;">
+    <strong>{{< wave >}}The Oceanographer{{< /wave >}}</strong><br>
+    <em style="color: #9ca3af; font-size: 0.9em;">{{< wave >}}(obsessed with the works of Walter Munk){{< /wave >}}</em>
+  </dt>
+
+  <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;">
+    {{< wave >}}"The data proves the world is drowning. The ocean—an immense library of deep time holding the planetary memory of past eras, a thermal regulator, a carbon sink, a giant lung for the Earth—has absorbed too much of our excess."{{< /wave >}}
+  </dd>
 
 </dl>
 
 
 
 
-
-  <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;"><strong>All</strong></dt>
-  <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;"><em style="color: #9ca3af;">(turning on the Tycoon)</em> "Shhh!"</dd>
 
   <dt style="padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #f3f4f6; margin: 0; text-align: left;"><strong>The Oceanographer</strong><br><em style="color: #9ca3af; font-size: 0.9em;">(obsessed with the works of Walter Munk)</em></dt>
   <dd style="margin: 0; padding: 1rem; background-color: rgba(255, 255, 255, 0.06); color: #e5e7eb; text-align: left;">"The data proves the world is drowning. The ocean—an immense library of deep time holding the planetary memory of past eras, a thermal regulator, a carbon sink, a giant lung for the Earth—has absorbed too much of our excess."</dd>
