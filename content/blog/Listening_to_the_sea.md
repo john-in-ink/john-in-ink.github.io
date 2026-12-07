@@ -10,7 +10,7 @@ image: "images/crab.webp"
 
 <!-- This clean CSS block forces the theme's default top hero banner to disappear on this page -->
 <style>
-  img[src*="crab.JPG"] {
+  img[src*="crab.webp"] {
     display: none !important;
   }
   .post-header img, .featured-image, .hero-image {
