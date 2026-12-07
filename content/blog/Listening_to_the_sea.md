@@ -5,7 +5,7 @@ layout: "post"
 type: "post"
 draft: false
 toc: false
-image: "images/crab.JPG"
+image: "images/crab.webp"
 ---
 
 <!-- This clean CSS block forces the theme's default top hero banner to disappear on this page -->
