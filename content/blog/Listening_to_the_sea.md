@@ -64,7 +64,7 @@ image: "images/crab.webp"
   </dt>
 
   <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">
-    "{{< wave >}}—a massive, dynamic fluid governed by physical laws, from Ekman spirals to Sverdrup balance. And entirely indifferent to the poetic whims of Lord Byron.{{< /wave >}}"
+    "{{< wave >}}—a massive, dynamic fluid governed by physical laws, from Ekman spirals to Sverdrup balance. And entirely indifferent to the poetic whims of Lord Byron{{< /wave >}}"
   </dd>
 
   <dt class="ocean-wave-bg" style="padding: 1.25rem 1rem; color: #f3f4f6; margin: 0; text-align: left;">
@@ -72,7 +72,7 @@ image: "images/crab.webp"
   </dt>
 
   <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;">
-    {{< wave >}}"Not physics! The waters rise and fall solely by my command—and that of my kin: Roman Luna, Japanese Tsukuyomi, Egyptian Khonsu, and Greek Selene.{{< /wave >}}"
+    {{< wave >}}"Not physics! The waters rise and fall solely by my command—and that of my kin: Roman Luna, Japanese Tsukuyomi, Egyptian Khonsu, and Greek Selene{{< /wave >}}"
   </dd>
 
   <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;">
@@ -80,7 +80,7 @@ image: "images/crab.webp"
   </dt>
 
   <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">
-    {{< wave >}}<em style="color: #9ca3af;">(whispers)</em>{{< /wave >}} {{< wave >}}"The ocean is a taut string, plucked by the silver hand of the moon, its vibrations echoing as tides on a semidiurnal frequency."{{< /wave >}}
+    {{< wave >}}<em style="color: #9ca3af;">(whispers)</em>{{< /wave >}} {{< wave >}}"The ocean is a taut string, plucked by the silver hand of the moon, its vibrations echoing as tides on a semidiurnal frequency"{{< /wave >}}
   </dd>
 
  <dt class="ocean-wave-bg" style="padding: 1.25rem 1rem; color: #f3f4f6; margin: 0; text-align: left;">
@@ -88,7 +88,7 @@ image: "images/crab.webp"
   </dt>
 
   <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;">
-    <em style="color: #9ca3af;">{{< wave >}}(scoffs){{< /wave >}}</em> {{< wave >}}"You tally abstractions while I monetize the abyss. Incidentally, this painting is for sale—pure capital for my portfolio, much like the trillion-dollar potential of deep-sea mining waiting to be unlocked."{{< /wave >}}</dd>
+    <em style="color: #9ca3af;">{{< wave >}}(scoffs){{< /wave >}}</em> {{< wave >}}"You tally abstractions while I monetize the abyss. Incidentally, this painting is for sale—pure capital for my portfolio, much like the trillion-dollar potential of deep-sea mining waiting to be unlocked"{{< /wave >}}</dd>
 
  <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;">
     <strong>{{< wave >}}Greta’s disciple{{< /wave >}}</strong><br>
@@ -103,7 +103,7 @@ image: "images/crab.webp"
     <em style="color: #9ca3af; font-size: 0.9em;">{{< wave >}}(possessed by the ghost of Lord Byron){{< /wave >}}</em>
   </dt>
 
-  <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;"> {{< wave >}}<em style="color: #9ca3af;">(reclaiming the moment)</em>{{< /wave >}} {{< wave >}}"Map the depths and monetize the peril if you must, but you cannot cage the sublime. The sea remains an untamable monument to freedom."{{< /wave >}}
+  <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;"> {{< wave >}}<em style="color: #9ca3af;">(reclaiming the moment)</em>{{< /wave >}} {{< wave >}}"Map the depths and monetize the peril if you must, but you cannot cage the sublime. The sea remains an untamable monument to freedom"{{< /wave >}}
   </dd>    
 
 <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;">
@@ -117,7 +117,7 @@ image: "images/crab.webp"
     <strong>{{< wave >}}The Immortal Jellyfish{{< /wave >}}</strong><br>
   </dt>
 
-  <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;"> {{< wave >}}"It’s home. And your greed is scarring it."{{< /wave >}}
+  <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;"> {{< wave >}}"It’s home. And your greed is scarring it"{{< /wave >}}
   </dd>    
 
 <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;">
@@ -147,7 +147,7 @@ image: "images/crab.webp"
     <strong>{{< wave >}}Measurement Sensor{{< /wave >}}</strong><br>
   </dt>
 
-  <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;"> {{< wave >}}"Surface temperature anomaly: +1.2&nbsp;&deg;C"{{< /wave >}}
+  <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;"> {{< wave >}}"Temperature anomaly = +1.2&nbsp;&deg;C"{{< /wave >}}
   </dd>    
 
 <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;">
@@ -155,7 +155,7 @@ image: "images/crab.webp"
   </dt>
 
   <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">
-   {{< wave >}}"Borders and data don’t matter when you’re suspended in the crushing, dark abyss."{{< /wave >}} </dd>
+   {{< wave >}}"Borders and data don’t matter when you’re suspended in the crushing, dark abyss"{{< /wave >}} </dd>
 
 <dt class="ocean-wave-bg" style="padding: 1.25rem 1rem; color: #f3f4f6; margin: 0; text-align: left;">
     <strong>{{< wave >}}The Tycoon{{< /wave >}}</strong><br>
@@ -178,7 +178,7 @@ image: "images/crab.webp"
   </dt>
 
   <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;">
-    {{< wave >}}"The data proves the world is drowning. The ocean—an immense library of deep time holding the planetary memory of past eras, a thermal regulator, a carbon sink, a giant lung for the Earth—has absorbed too much of our excess."{{< /wave >}}
+    {{< wave >}}"The data proves the world is drowning. The ocean—an immense library of deep time holding the planetary memory of past eras, a thermal regulator, a carbon sink, a giant lung for the Earth—has absorbed too much of our excesses"{{< /wave >}}
   </dd>
 
   <dt style="padding: 1rem; background-color: transparent; color: #f3f4f6; margin: 0; text-align: left;">
@@ -186,7 +186,7 @@ image: "images/crab.webp"
   </dt>
 
   <dd style="margin: 0; padding: 1rem; background-color: transparent; color: #e5e7eb; text-align: left;">
-   {{< wave >}}"Aye. Atlantis is no longer a legend—it’s our future."{{< /wave >}} </dd>
+   {{< wave >}}"Aye. Atlantis is no longer a legend—it’s our future"{{< /wave >}} </dd>
 
 <dt class="ocean-wave-bg" style="padding: 1.25rem 1rem; color: #f3f4f6; margin: 0; text-align: left;">
     <strong>{{< wave >}}The Indigenous Elder{{< /wave >}}</strong><br>
@@ -194,11 +194,11 @@ image: "images/crab.webp"
   </dt>
 
   <dd class="ocean-wave-bg" style="margin: 0; padding: 1.25rem 1rem; color: #e5e7eb; text-align: left;">
-    {{< wave >}}"The abyss is not only a victim, but a judge of our past actions, holding a mirror to our hubris rather than dictating our end. The rising sea levels are a demanding call for accountability." <em style="color: #9ca3af;">(turns away from the crowd, walking silently toward <a href="https://artsandculture.google.com/asset/monk-by-the-sea-caspar-david-friedrich/KwEv_TMiJhn5kA?hl=en)" target="_blank" rel="noopener">Caspar David Friedrich’s 1810 painting, Monk by the Sea</a>)</em>{{< /wave >}}
+    {{< wave >}}"The abyss is not only a victim, but a judge of our past actions, holding a mirror to our hubris rather than dictating our end. The rising sea levels are a demanding call for accountability" <em style="color: #9ca3af;">(turns away from the crowd, walking silently toward <a href="https://artsandculture.google.com/asset/monk-by-the-sea-caspar-david-friedrich/KwEv_TMiJhn5kA?hl=en)" target="_blank" rel="noopener">Caspar David Friedrich’s 1810 painting, Monk by the Sea</a>)</em>{{< /wave >}}
   </dd>
 
   <dd style="grid-column: 1 / -1; background-color: transparent; color: #e5e7eb; text-align: centre;">
-   {{< wave >}}<em>(Everyone speaks at once: The Tycoon frantically calculates the devaluation of coastal real estate, while Máni, the Norse Moon God threatens to invoke Poseidon to create a wrathful storm over the Atlantic.)</em>{{< /wave >}} </dd>
+   {{< wave >}}<em>(Everyone speaks at once: The Tycoon frantically calculates the devaluation of coastal real estate, while Máni, the Norse Moon God threatens to invoke Poseidon to create a wrathful storm over the Atlantic)</em>{{< /wave >}} </dd>
 
 <dt class="ocean-wave-bg" style="padding: 1.25rem 1rem; color: #f3f4f6; margin: 0; text-align: left;">
     <strong>{{< wave >}}Random Child{{< /wave >}}</strong><br>
